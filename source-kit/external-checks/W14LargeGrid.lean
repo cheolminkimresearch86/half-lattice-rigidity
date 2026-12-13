@@ -1,5 +1,9 @@
-import W14LargeProbe
-import Work2.W14TensorProbes
+module
+
+public import W14LargeProbe
+public import Work2.W14TensorProbes
+
+@[expose] public section
 
 /-! A rational margin and finite grid for the remaining large-epsilon test. -/
 namespace Work2.Arithmetic.CountBridge

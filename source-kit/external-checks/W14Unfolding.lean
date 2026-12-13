@@ -1,4 +1,8 @@
-import W14Cumulative
+module
+
+public import W14Cumulative
+
+@[expose] public section
 
 /-! A quantitative nonlinear unfolding estimate. Coordinatewise order-six
 envelopes for F and its derivative suffice at every arity. The proof uses

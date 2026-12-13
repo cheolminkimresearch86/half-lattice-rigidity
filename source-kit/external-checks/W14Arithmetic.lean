@@ -1,7 +1,11 @@
-import Work2.W13OccurrenceFinal
-import Work2.W13PhysicalExtension
-import Work2.W13PhysicalUniform
-import W14ActualCountTransfer
+module
+
+public import Work2.W13OccurrenceFinal
+public import Work2.W13PhysicalExtension
+public import Work2.W13PhysicalUniform
+public import W14ActualCountTransfer
+
+@[expose] public section
 
 /-! End-to-end arithmetic conclusions for the actual zero occurrences.
 The parameter is the standard Mathlib RH proposition. Quantitative

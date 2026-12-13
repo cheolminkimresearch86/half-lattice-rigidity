@@ -1,5 +1,9 @@
-import W12CountTransport
-import Zeta23.Statement.SeamClosed
+module
+
+public import W12CountTransport
+public import Zeta23.Statement.SeamClosed
+
+@[expose] public section
 
 namespace Work2.Arithmetic.CountBridge
 

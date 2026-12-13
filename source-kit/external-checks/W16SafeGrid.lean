@@ -1,4 +1,8 @@
-import W16SafeN
+module
+
+public import W16SafeN
+
+@[expose] public section
 
 /-! A structurally recursive maximum on the full integer box. The grid is
 visited by coordinate and filtered at the leaves. No list of grid points

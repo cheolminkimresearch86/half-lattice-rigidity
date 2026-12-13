@@ -1,6 +1,10 @@
-import Work2.W14BumpRate
-import Work2.W9MomentMajorant
-import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+module
+
+public import Work2.W14BumpRate
+public import Work2.W9MomentMajorant
+public import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+
+@[expose] public section
 
 noncomputable section
 open MeasureTheory Set

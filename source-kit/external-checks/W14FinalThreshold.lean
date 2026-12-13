@@ -1,6 +1,10 @@
-import W14SmallProbe
-import W14LargeProbe
-import Work2.W14ProbeDecay
+module
+
+public import W14SmallProbe
+public import W14LargeProbe
+public import Work2.W14ProbeDecay
+
+@[expose] public section
 
 /-! The rational period floor as a total function of the as-yet-uncomputed
 higher-order signed convergence rates. The statement makes the residual

@@ -1,4 +1,10 @@
-import W14Unfolding
+module
+
+public import W14Unfolding
+
+meta import W14Unfolding
+
+@[expose] public section
 
 /-! An executable bound for change of coordinates and cumulative averaging,
 with the order-six envelopes and physical estimates as numerical inputs.

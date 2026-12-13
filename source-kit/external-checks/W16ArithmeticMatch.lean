@@ -1,7 +1,11 @@
-import W16ArithmeticSpec
-import Work2.W12CountTotal
-import W14Spacing
-import W14Subsequence
+module
+
+public import W16ArithmeticSpec
+public import Work2.W12CountTotal
+public import W14Spacing
+public import W14Subsequence
+
+@[expose] public section
 
 /-! Exact finite identities and manuscript-facing arithmetic bridges. -/
 noncomputable section

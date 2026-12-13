@@ -1,4 +1,8 @@
-import W14Arithmetic
+module
+
+public import W14Arithmetic
+
+@[expose] public section
 
 /-! The precise short-spacing part of ESH in §6.3, with the strict positive
 lower endpoint, as a consequence of the stronger fixed-cutoff pair bound. -/

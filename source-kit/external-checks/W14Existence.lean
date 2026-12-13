@@ -1,4 +1,8 @@
-import W14DyadicRows
+module
+
+public import W14DyadicRows
+
+@[expose] public section
 
 /-! This proof uses choice. It provides no execution of the required modulus. -/
 open Filter MeasureTheory

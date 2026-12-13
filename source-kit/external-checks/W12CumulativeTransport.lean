@@ -1,8 +1,12 @@
-import Mathlib.Analysis.Real.Pi.Bounds
-import Mathlib.Analysis.Complex.ExponentialBounds
-import Zeta23.RvM.Defs
-import Zeta23.RvM.NcountWindow
-import Work2.W12StirlingPrimitive
+module
+
+public import Mathlib.Analysis.Real.Pi.Bounds
+public import Mathlib.Analysis.Complex.ExponentialBounds
+public import Zeta23.RvM.Defs
+public import Zeta23.RvM.NcountWindow
+public import Work2.W12StirlingPrimitive
+
+@[expose] public section
 
 /-! Cumulative remainder from fixed-endpoint contour data and the Stirling field. -/
 noncomputable section

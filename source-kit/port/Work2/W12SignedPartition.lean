@@ -1,5 +1,9 @@
-import Mathlib.Data.Real.Basic
-import Mathlib.Logic.Equiv.Basic
+module
+
+public import Mathlib.Data.Real.Basic
+public import Mathlib.Logic.Equiv.Basic
+
+@[expose] public section
 /-! Separate strictly positive and strictly negative labels by a height-reversing involution. -/
 noncomputable section
 namespace Work2.Arithmetic.Weil.Native

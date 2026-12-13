@@ -1,4 +1,8 @@
-import W14ExplicitPeriod
+module
+
+public import W14ExplicitPeriod
+
+@[expose] public section
 
 /-! Explicit pointwise scaled cell counts. All signs, low labels, analytic
 multiplicities and both possible physical endpoints are included by

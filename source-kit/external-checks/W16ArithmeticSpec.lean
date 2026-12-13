@@ -1,6 +1,10 @@
-import W12ActualCount
-import Work2.ArithmeticPhysicalBase
-import Work2.Model
+module
+
+public import W12ActualCount
+public import Work2.ArithmeticPhysicalBase
+public import Work2.Model
+
+@[expose] public section
 
 /-!
 Independent transcription of the arithmetic claims of v0.9.4, lines 85–124,

@@ -1,6 +1,10 @@
-import SelectedAnalysis.W2Mertens
-import SelectedAnalysis.W2PrimeWords
-import SelectedAnalysis.W2GaussianMoments
+module
+
+public import SelectedAnalysis.W2Mertens
+public import SelectedAnalysis.W2PrimeWords
+public import SelectedAnalysis.W2GaussianMoments
+
+@[expose] public section
 
 #check SelectedEnergy.Mertens.prime_mertens
 #print axioms SelectedEnergy.Mertens.prime_mertens

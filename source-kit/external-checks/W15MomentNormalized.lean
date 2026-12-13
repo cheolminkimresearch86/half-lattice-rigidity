@@ -1,4 +1,8 @@
-import W15Moment
+module
+
+public import W15Moment
+
+@[expose] public section
 
 /-! Real normalized version of the broad eighth moment, and the sharp
 power saving of the hard cutoff before discarding the decay. -/

@@ -1,4 +1,8 @@
-import W15PrimeConstants
+module
+
+public import W15PrimeConstants
+
+@[expose] public section
 
 /-! Quantitative smoothing for every selected subset with the same rational
 bandwidth cap D, including the empty family and every singleton. -/

@@ -1,3 +1,6 @@
+/- MODIFIED FILE. This branch converts the source to Lean modules and exposes its interface. -/
+module
+
 /-
 Copyright (c) 2026 Anthropic, PBC. All rights reserved.
 Released under Apache 2.0 license as described in the file LICENSE.
@@ -28,14 +31,16 @@ The two [eq:cheb2] asymptotics need Mertens' first theorem
 Everything else comes from Mathlib (NumberTheory.Chebyshev ψ-bounds +
 elementary induction/splitting arguments).
 -/
-import Mathlib.NumberTheory.Chebyshev
-import Mathlib.NumberTheory.AbelSummation
-import Mathlib.Analysis.SpecialFunctions.Log.Basic
-import Mathlib.Analysis.PSeries
-import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
-import Mathlib.Analysis.Complex.ExponentialBounds
-import Zeta23.FromPNTPlus.Mertens
-import Zeta23.Hypotheses
+public import Mathlib.NumberTheory.Chebyshev
+public import Mathlib.NumberTheory.AbelSummation
+public import Mathlib.Analysis.SpecialFunctions.Log.Basic
+public import Mathlib.Analysis.PSeries
+public import Mathlib.Analysis.SpecialFunctions.Integrals.Basic
+public import Mathlib.Analysis.Complex.ExponentialBounds
+public import Zeta23.FromPNTPlus.Mertens
+public import Zeta23.Hypotheses
+
+@[expose] public section
 
 namespace Zeta23
 namespace Cheb

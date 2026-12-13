@@ -1,4 +1,8 @@
-import EP1UpperPublic
+module
+
+public import EP1UpperPublic
+
+@[expose] public section
 #check EP1Upper.transform_spec
 #print axioms EP1Upper.transform_spec
 #check EP1Upper.Admissible

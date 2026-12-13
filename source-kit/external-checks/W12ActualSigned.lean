@@ -1,5 +1,9 @@
-import W12ActualCount
-import Work2.W12SignedTerminal
+module
+
+public import W12ActualCount
+public import Work2.W12SignedTerminal
+
+@[expose] public section
 namespace Work2.Arithmetic.Weil.Native
 
 noncomputable def actualSignedEquiv (rh : RiemannHypothesis) :

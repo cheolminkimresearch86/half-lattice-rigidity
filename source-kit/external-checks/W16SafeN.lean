@@ -1,4 +1,8 @@
-import W15Code
+module
+
+public import W15Code
+
+@[expose] public section
 
 /-! A second executable route for the W15 rate. Two structural recursions
 replace the bandwidth sum and the finite sum of prime block bounds. All

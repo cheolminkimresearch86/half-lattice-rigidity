@@ -1,7 +1,11 @@
-import Work2.W13SineSplitPair
-import Work2.W13SineMomentAssembly
-import Work2.W13SingletonOnly
-import Work2.W13RestrictEquiv
+module
+
+public import Work2.W13SineSplitPair
+public import Work2.W13SineMomentAssembly
+public import Work2.W13SingletonOnly
+public import Work2.W13RestrictEquiv
+
+@[expose] public section
 set_option pp.fullNames true
 #check Work2.Arithmetic.sinePicked
 #print axioms Work2.Arithmetic.sinePicked

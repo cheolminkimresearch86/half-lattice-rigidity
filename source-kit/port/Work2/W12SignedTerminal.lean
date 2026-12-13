@@ -1,5 +1,9 @@
-import Work2.W12IndexedSigned
-import Work2.ArithmeticPhysicalBase
+module
+
+public import Work2.W12IndexedSigned
+public import Work2.ArithmeticPhysicalBase
+
+@[expose] public section
 
 /-! Actual Work2 signed occurrences, including both signs of the low-height copies and
 the ordered multiplicity copies above height one, biject with the true Zeta23 carrier. -/

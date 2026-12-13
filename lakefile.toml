@@ -1,0 +1,32 @@
+name = "Work2Lean"
+version = "0.1.0"
+defaultTargets = ["Solution", "Challenge"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "Work2"
+srcDir = "source-kit/port"
+
+# Local arithmetic libraries
+[[lean_lib]]
+name = "Zeta23"
+srcDir = "source-kit/external/zeta436"
+
+[[lean_lib]]
+name = "Zeta"
+srcDir = "source-kit/external/realzeros436"
+
+[[lean_lib]]
+name = "Work2Adapters"
+srcDir = "source-kit/external-checks"
+roots = ["W12ActualCount", "W12ActualSigned", "W12ActualSignedCells", "W12ConcreteCount", "W12CountEndpoints", "W12CountTransport", "W12CumulativeRvM", "W12CumulativeTransport", "W12ExplicitCount", "W12RationalThreshold", "W12UnitWindow", "W14ActualCountTransfer", "W14Annulus", "W14Arithmetic", "W14CellCounts", "W14CellIntegral", "W14CellProbe", "W14CellShift", "W14CertificateBridge", "W14Cumulative", "W14DyadicRows", "W14Existence", "W14ExplicitEndpoint", "W14ExplicitPeriod", "W14FinalThreshold", "W14LargeGrid", "W14LargeProbe", "W14OnePoint", "W14PeriodCode", "W14PeriodDecay", "W14PhysicalCutoff", "W14RateExistence", "W14SingleRate", "W14SmallProbe", "W14Spacing", "W14StrictCutoff", "W14Subsequence", "W14TensorThreshold", "W14Unfolding", "W15Code", "W15DiagCap", "W15DiagConstants", "W15DiagPair", "W15DiagRate", "W15DiagWick", "W15Envelope", "W15Final", "W15Fourier", "W15FourierMoment", "W15FourierWeil", "W15Height", "W15Moment", "W15MomentConstants", "W15MomentNormalized", "W15MomentPrime", "W15MomentTransfer", "W15Occ", "W15OccBase", "W15OccFiber", "W15OccInvert", "W15OccMerge", "W15Ordinary", "W15PrimeAssembly", "W15PrimeConstants", "W15PrimeRate", "W15PrimeSubset", "W15Product", "W15Smooth", "W15SmoothRemoval", "W16ArithmeticMatch", "W16ArithmeticSpec", "W16EffectiveMatch", "W16EffectiveSpec", "W16ProcessMatch", "W16ProcessSpec", "W16SafeGrid", "W16SafeN", "W16SafeV"]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"

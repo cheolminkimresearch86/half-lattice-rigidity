@@ -1,6 +1,10 @@
-import Zeta23.RvM.Statement
-import Zeta23.GammaFacts.Complete
-import W12CumulativeTransport
+module
+
+public import Zeta23.RvM.Statement
+public import Zeta23.GammaFacts.Complete
+public import W12CumulativeTransport
+
+@[expose] public section
 
 /-! Cumulative Riemann–von Mangoldt at arbitrary endpoint, including zero ordinates. -/
 noncomputable section

@@ -1,5 +1,9 @@
-import Work2.W13SineTraceDeterminant
-import Work2.W13ActualUnsmooth
+module
+
+public import Work2.W13SineTraceDeterminant
+public import Work2.W13ActualUnsmooth
+
+@[expose] public section
 
 /-! Dyadic ordinary moments of the actual linear statistics, with the
 right hand side expressed directly as the sum of determinantal sine

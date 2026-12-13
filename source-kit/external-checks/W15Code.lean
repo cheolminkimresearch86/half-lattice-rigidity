@@ -1,7 +1,16 @@
-import W15Envelope
-import W15MomentConstants
-import W15Smooth
-import W14SingleRate
+module
+
+public import W15Envelope
+public import W15MomentConstants
+public import W15Smooth
+public import W14SingleRate
+
+meta import W15Envelope
+meta import W15MomentConstants
+meta import W15Smooth
+meta import W14SingleRate
+
+@[expose] public section
 
 /-! Numerical definitions are total and use exact rational arithmetic.
 Only invalid-domain guard branches are evaluated in this file. -/

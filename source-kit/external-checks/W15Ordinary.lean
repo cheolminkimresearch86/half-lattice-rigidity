@@ -1,7 +1,11 @@
-import W15Height
-import W15Moment
-import W15SmoothRemoval
-import W15PrimeRate
+module
+
+public import W15Height
+public import W15Moment
+public import W15SmoothRemoval
+public import W15PrimeRate
+
+@[expose] public section
 
 /-! Effective ordinary statistics at fixed physical scale. The proof
 uses the independent eighth moment only for norms. No frequency doubling

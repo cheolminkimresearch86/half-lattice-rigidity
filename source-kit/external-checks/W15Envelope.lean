@@ -1,5 +1,9 @@
-import W15Product
-import W15PrimeConstants
+module
+
+public import W15Product
+public import W15PrimeConstants
+
+@[expose] public section
 
 /-! Bound the unsmoothed mean itself. This allows us to absorb the cost
 of centering without first estimating the limiting diagrams. -/

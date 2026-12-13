@@ -1,4 +1,8 @@
-import W15Code
+module
+
+public import W15Code
+
+@[expose] public section
 
 /-! Exact scheduling inequalities. All large powers stay symbolic. -/
 namespace Work2.Arithmetic.Rate

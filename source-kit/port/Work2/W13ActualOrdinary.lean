@@ -1,5 +1,9 @@
-import Work2.W13PhysicalOrdinary
-import Work2.W13PhysicalUniform
+module
+
+public import Work2.W13PhysicalOrdinary
+public import Work2.W13PhysicalUniform
+
+@[expose] public section
 
 /-! The actual zeta specialization of the height-smoothed ordinary moment
 statement. The zero order is included so that no nonempty-label convention

@@ -1,7 +1,11 @@
-import W16EffectiveSpec
-import W16ArithmeticMatch
-import W16SafeV
-import W12ActualSigned
+module
+
+public import W16EffectiveSpec
+public import W16ArithmeticMatch
+public import W16SafeV
+public import W12ActualSigned
+
+@[expose] public section
 
 /-! Relate the independent, open-strip formulation to the arithmetic API.
 The equivalences are uniform in a proposed rate and a proposed height. -/

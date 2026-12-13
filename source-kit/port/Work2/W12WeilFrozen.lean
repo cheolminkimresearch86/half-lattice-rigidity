@@ -1,6 +1,10 @@
-import Work2.W12WeilSignedExternal
-import Work2.ArithmeticWeilBase
-import W12ActualCount
+module
+
+public import Work2.W12WeilSignedExternal
+public import Work2.ArithmeticWeilBase
+public import W12ActualCount
+
+@[expose] public section
 
 /-! The actual analytic contour formula and Riemann–von Mangoldt theorem discharge
 the two frozen Work2 explicit-formula predicates under Mathlib's RH. -/

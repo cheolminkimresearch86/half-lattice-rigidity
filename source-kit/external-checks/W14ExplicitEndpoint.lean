@@ -1,7 +1,16 @@
-import W12ActualSignedCells
-import Zeta23.WeilEF.Effective
-import Work2.W9EndpointThreshold
-import Work2.W9SharpUniform
+module
+
+public import W12ActualSignedCells
+public import Zeta23.WeilEF.Effective
+public import Work2.W9EndpointThreshold
+public import Work2.W9SharpUniform
+
+meta import W12ActualSignedCells
+meta import Zeta23.WeilEF.Effective
+meta import Work2.W9EndpointThreshold
+meta import Work2.W9SharpUniform
+
+@[expose] public section
 
 /-! A numerical signed-cell constant and an executable endpoint cutoff.
 The prefix estimate absorbs the exceptional small heights in the unfolding.

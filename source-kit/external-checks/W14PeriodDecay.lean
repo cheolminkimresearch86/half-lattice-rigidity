@@ -1,6 +1,10 @@
-import W14CertificateBridge
-import Work2.W9TensorRates
-import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+module
+
+public import W14CertificateBridge
+public import Work2.W9TensorRates
+public import Mathlib.Analysis.SpecialFunctions.ImproperIntegrals
+
+@[expose] public section
 
 /-! Numerical coefficient in the sec. 6 periodization estimate. The only
 test input is an order-six decay constant. The low signed labels and the

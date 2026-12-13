@@ -1,4 +1,8 @@
-import W12ExplicitCount
+module
+
+public import W12ExplicitCount
+
+@[expose] public section
 
 /-! A direct integer cutoff from a positive rational accuracy. The polynomial
 part handles the explicit counting error. The exponential part handles the

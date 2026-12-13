@@ -1,6 +1,10 @@
-import W15MomentTransfer
-import W15DiagCap
-import W15FourierMoment
+module
+
+public import W15MomentTransfer
+public import W15DiagCap
+public import W15FourierMoment
+
+@[expose] public section
 
 /-! Independent eighth moment and weighted physical bounds. The use of
 the log scale in physicalZeroStatistic and primeSeries is fixed at T. -/

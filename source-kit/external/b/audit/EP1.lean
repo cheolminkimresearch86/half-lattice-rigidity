@@ -1,4 +1,8 @@
-import Solution
+module
+
+public import Solution
+
+@[expose] public section
 
 #check EP1Upper.transform_spec
 #print axioms EP1Upper.transform_spec

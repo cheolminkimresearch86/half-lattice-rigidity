@@ -1,5 +1,9 @@
-import Work2.W14BumpRate
-import Work2.W13DyadicCutoff
+module
+
+public import Work2.W14BumpRate
+public import Work2.W13DyadicCutoff
+
+@[expose] public section
 
 /-! Effective smoothing on the unit dyadic shell. Translation of the W8
 window preserves every L1 norm. The derivative estimate is uniform in

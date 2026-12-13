@@ -1,4 +1,8 @@
-import Work2.W13PrimeSchwartz
+module
+
+public import Work2.W13PrimeSchwartz
+
+@[expose] public section
 set_option pp.fullNames true
 #check Work2.Arithmetic.prime_series_schwartz_wick
 #print axioms Work2.Arithmetic.actual_single_pair_mass

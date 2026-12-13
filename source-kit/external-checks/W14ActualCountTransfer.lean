@@ -1,5 +1,9 @@
-import Work2.W10FromSigned
-import W12ActualSignedCells
+module
+
+public import Work2.W10FromSigned
+public import W12ActualSignedCells
+
+@[expose] public section
 
 /-! Replace the printed counting input by the concrete theorem for zeta.
 The signed correlations of orders 2 through 4 remain explicit hypotheses. -/

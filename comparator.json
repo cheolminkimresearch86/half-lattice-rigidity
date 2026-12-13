@@ -1,0 +1,28 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Work2.Palomar.T1",
+    "Work2.Palomar.T2",
+    "Work2.Palomar.P1",
+    "Work2.Palomar.C2",
+    "Work2.Palomar.C1",
+    "Work2.Palomar.T3_ESH",
+    "Work2.Palomar.C1Effective",
+    "Work2.Palomar.TensorAccuracy",
+    "Work2.Palomar.L1",
+    "Work2.Palomar.L2",
+    "Work2.Palomar.L3",
+    "Work2.Palomar.C1Subsequence",
+    "Work2.Palomar.AHPairs"
+  ],
+  "definition_names": [
+    "Work2.Palomar.height",
+    "Work2.Palomar.Tensor.modulus"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

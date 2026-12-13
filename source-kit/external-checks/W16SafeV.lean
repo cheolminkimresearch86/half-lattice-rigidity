@@ -1,5 +1,9 @@
-import W16SafeGrid
-import W15Final
+module
+
+public import W16SafeGrid
+public import W15Final
+
+@[expose] public section
 
 /-! The alternative evaluator retains the W14 schedules. Its two traversals
 use primitive recursion on the arity and the bounded integer index. -/

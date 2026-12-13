@@ -1,7 +1,11 @@
-import W15MomentPrime
-import W15MomentConstants
-import W14CellShift
-import W14CellIntegral
+module
+
+public import W15MomentPrime
+public import W15MomentConstants
+public import W14CellShift
+public import W14CellIntegral
+
+@[expose] public section
 
 /-! Transfer an explicit eighth-moment estimate on the wide interval
 to every required physical polynomial weight on the ordinary interval. -/

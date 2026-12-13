@@ -1,5 +1,9 @@
-import W15PrimeAssembly
-import W15DiagRate
+module
+
+public import W15PrimeAssembly
+public import W15DiagRate
+
+@[expose] public section
 
 /-! Quantitative ordinary prime statistics from all signed prime powers.
 The arithmetic diagonal bound and off-diagonal estimate are internal. -/

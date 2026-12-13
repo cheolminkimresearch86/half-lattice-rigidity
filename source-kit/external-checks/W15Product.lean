@@ -1,5 +1,9 @@
-import Work2.W13PhysicalUnsmooth
-import W15OccBase
+module
+
+public import Work2.W13PhysicalUnsmooth
+public import W15OccBase
+
+@[expose] public section
 
 /-! Uniform finite-height zero statistics. The scalar error and the
 positive mass envelope are kept separate. -/

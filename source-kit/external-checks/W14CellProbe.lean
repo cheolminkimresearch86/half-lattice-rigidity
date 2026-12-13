@@ -1,4 +1,8 @@
-import W14TensorThreshold
+module
+
+public import W14TensorThreshold
+
+@[expose] public section
 
 /-! The zero-centred member of the tensor family controls the physical
 factorial count on a unit cell. A single call at accuracy one suffices. -/

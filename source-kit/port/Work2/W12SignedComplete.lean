@@ -1,6 +1,10 @@
-import Work2.W12EulerCentral
-import Work2.W12SignedZeta
-import Zeta23.Statement.SeamClosed
+module
+
+public import Work2.W12EulerCentral
+public import Work2.W12SignedZeta
+public import Zeta23.Statement.SeamClosed
+
+@[expose] public section
 
 /-! Each physical signed positive occurrence corresponds to exactly one true strip-zero copy. -/
 noncomputable section

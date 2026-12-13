@@ -1,5 +1,9 @@
-import W14Arithmetic
-import Work2.W10AHPairs
+module
+
+public import W14Arithmetic
+public import Work2.W10AHPairs
+
+@[expose] public section
 
 /-! Two consequences of the arithmetic results for the actual occurrences.
 The AH window is at large height. The ordered positive unfolded sequence

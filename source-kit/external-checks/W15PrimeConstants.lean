@@ -1,4 +1,8 @@
-import W15DiagConstants
+module
+
+public import W15DiagConstants
+
+@[expose] public section
 
 /-! Constants uniform in each subset of a family of at most four labels.
 D is the rational upper bound on the original aggregate bandwidth.

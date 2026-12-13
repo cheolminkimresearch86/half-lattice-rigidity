@@ -1,4 +1,8 @@
-import W15OccInvert
+module
+
+public import W15OccInvert
+
+@[expose] public section
 
 /-! Uniform finite-height tensor estimate. The underlying embeddings are
 embeddings of occurrence labels, never embeddings of locations. -/

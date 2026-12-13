@@ -1,5 +1,9 @@
-import W12ActualCount
-import Work2.W12CountPhysical
+module
+
+public import W12ActualCount
+public import Work2.W12CountPhysical
+
+@[expose] public section
 
 namespace Work2.Arithmetic.CountBridge
 theorem actual_signedCellGrowth (rh : RiemannHypothesis) :

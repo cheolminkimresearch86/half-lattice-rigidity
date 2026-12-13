@@ -1,0 +1,154 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: Half-Lattice Rigidity and a Stability Criterion for the Zeros of the Riemann Zeta Function
+  description: >-
+    For stationary point processes of unit intensity supported on a random
+    translate of the half-integers, finite local fourth moments and agreement
+    with the sine process in restricted factorial correlations through order
+    four force simplicity and determine the reduced pair measure. The Fourier
+    support lies strictly inside the open region where the sum of absolute
+    frequencies is less than two. Order three suffices under ergodicity,
+    whereas a nonergodic example with multiple points agrees through order
+    three. A quantitative stability estimate bounds the short-pair density
+    away from exact lattice support. Under the Riemann hypothesis, the
+    arithmetic results transfer stability to zeta zeros counted with analytic
+    multiplicity. For positive rational accuracy the height bound is
+    computable and uniform over the allowed real separation parameters.
+    With an additional density-one condition on consecutive gaps, the
+    arithmetic conclusions include density-one simplicity and control of
+    small positive spacings. Ordinary AH-Pairs supplies this gap condition.
+  authors: ["Cheolmin Kim"]
+  responsible_maintainers: ["Cheolmin Kim"]
+  license: Apache-2.0
+
+sources:
+  - title: Half-Lattice Rigidity and a Stability Criterion for the Zeros of the Riemann Zeta Function
+    authors: ["Cheolmin Kim"]
+    id: "https://doi.org/10.5281/zenodo.25139613"
+    type: paper
+    location: "Version 1.0.1, Theorems 1–3, Corollaries 1–2, Proposition 1, Lemmas 1–3 and supplement Theorems S1–S2"
+    relationship: formalizes
+    author_endorsement: participated
+    license: CC-BY-4.0
+    note: >-
+      The archival record covers the paper, supplement and proof distribution.
+      The source license here refers to the author's manuscript. The proof
+      code and upstream components have separate terms.
+
+  - title: The alternative hypothesis for zeros of the Riemann zeta-function
+    authors:
+      - "Siegfred Alan C. Baluyot"
+      - "Daniel Alan Goldston"
+      - "Ade Irma Suriajaya"
+      - "Caroline L. Turnage-Butterbaugh"
+    id: "https://arxiv.org/abs/2508.10857v1"
+    type: paper
+    relationship: background
+    location: "Section 1, AH-Pairs and Strong AH-Pairs"
+    note: >-
+      Source of the pair hypotheses used for comparison in the Work 2
+      application. The implications to the consecutive-gap condition
+      are taken from the Work 2 paper.
+
+related_formalizations:
+  - id: "https://github.com/cheolminkimresearch86/half-lattice-rigidity/tree/c0d12a27d91376a8c1851b61a2c43a5083df6793"
+    relationship: builds-on
+    note: >-
+      Original Work 2 release. This branch reuses the Lean development and
+      its independent specifications. Commit f24abd8ef3d1b674b869ef7713b277d2ffa408cc
+      records the DOI. Historical independent checks refer to the release.
+  - id: "https://github.com/anthropics/formal-math/tree/6bb031d7ecd6f25331359cd20e5d4333f389da9b/zeta23"
+    relationship: adapts
+    note: >-
+      Work 2 ports selected Zeta23 sources by Anthropic, PBC for the zeta
+      explicit formula and zero counts, including contributions from
+      PrimeNumberTheoremAnd and Mathlib.
+  - id: "https://github.com/smmercuri/zeta/tree/4704234df2d97563936adcaf0b89e2f8955389f9"
+    relationship: adapts
+    note: >-
+      The arithmetic development includes four modules from Salvatore
+      Mercuri's zeta project with a compatibility change in the
+      Euler–Maclaurin continuation file.
+  - id: "https://github.com/cheolminkimresearch86/dirichlet-simple-zeros/tree/1e8621ea3dfd6de2f103681c368395cca5504579"
+    relationship: other
+    note: >-
+      Earlier related work inspected for techniques and compatible tooling.
+      No specialization of a nonprincipal Dirichlet L-function theorem
+      supplies the zeta explicit formula.
+  - id: "https://github.com/cheolminkimresearch86/ep1-upper-bound/tree/ad04520bb8a70795c480197c07c9dd8fd3c363bd"
+    relationship: other
+    note: Earlier related development inspected for reusable material and dependency pins.
+
+classification:
+  arxiv: ["math.NT", "math.PR"]
+  msc2020: ["11M26", "60G55"]
+
+status:
+  scope: >-
+    The source formalization includes stationary-process rigidity and
+    stability, the order-three example, conditional arithmetic applications
+    and effective witnesses. The Comparator configuration identifies the
+    selected comparison targets. The probabilistic statements do not assume
+    RH. The zeta applications take RH as a hypothesis. Theorem 3 additionally
+    assumes the consecutive-gap condition. Neither hypothesis is a new axiom
+    of the development. The explicit AH-Pairs comparison explains one
+    sufficient hypothesis for the gap condition and asserts no converse.
+    The comparison concerns selected theorem statements and their two
+    computational witnesses. Historical checks do not certify this port.
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+
+automation:
+  methods:
+    - method: agent
+      framework: "OpenAI ChatGPT"
+      tool_setup: >-
+        Substantial AI assistance with mathematical arguments, Lean proof
+        implementation, compilation, diagnostics, verification scripts and
+        manuscript drafting and revisions.
+      prompting_notes: >-
+        The researcher directed successive stages with explicit mathematical
+        targets, preservation requirements and verification criteria.
+    - method: other
+      models: ["Claude", "Gemini"]
+      tool_setup: >-
+        AI critiques of the earlier v1.0.0 manuscript informed the v1.0.1
+        revision. Their review had limited access to the verification
+        artifacts.
+    - method: agent
+      framework: "OpenAI ChatGPT / Codex"
+      tool_setup: >-
+        Inspection of the frozen release, preparation of the Challenge and
+        Solution, comparison configuration, metadata and local checks.
+  notes: >-
+    Automated systems contributed substantively. The named human author
+    retains responsibility. Exact model revisions and historical compute
+    costs are not asserted.
+
+fidelity:
+  divergences: >-
+    Factorial tuples exclude repeated occurrence labels while permitting
+    coincident locations. The reduced pair measure includes the self-pair
+    diagonal. The arithmetic results use unfolded or physical ordinates as
+    specified in the relevant statement. The effective tensor estimate
+    concerns orders two to four. The rational height bound works for every
+    real d strictly between zero and one half and every real V at or above
+    the same threshold. No practical evaluation of that threshold is claimed.
+    The spacing conclusion distinguishes density-one simplicity from
+    control of nonzero small gaps and permits a zero-density exceptional set.
+
+review:
+  status: agent-reviewed
+  reviewers: ["Claude", "Gemini"]
+  notes: >-
+    This status describes the earlier manuscript critiques only. The
+    historical release records Lean checks, independent proof-data checks
+    on selected declarations and separate statement bridges. They do not
+    certify this registration branch. No independent human reproduction,
+    journal peer review or approval of the revision by those systems is claimed.
+
+acknowledgements: >-
+  Lean, Mathlib, Zeta23 and the Mercuri zeta development supplied essential
+  infrastructure and proofs. Upstream notices and terms remain applicable.
+  See NOTICE.md and LICENSING_SCOPE.md.

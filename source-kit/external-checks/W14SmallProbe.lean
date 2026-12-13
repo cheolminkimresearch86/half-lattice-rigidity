@@ -1,5 +1,9 @@
-import W14OnePoint
-import W14PeriodDecay
+module
+
+public import W14OnePoint
+public import W14PeriodDecay
+
+@[expose] public section
 
 /-! The two order-one tags use the absolute zeta counting theorem.
 The only remaining signed moduli are at orders two, three and four. -/

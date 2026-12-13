@@ -1,5 +1,9 @@
-import Work2.W14ProbeDecay
-import Work2.W14ProbeMargin
+module
+
+public import Work2.W14ProbeDecay
+public import Work2.W14ProbeMargin
+
+@[expose] public section
 
 /-! Execution smoke test. No proof depends on the evaluator or these results.
 Use two rational input scales and check the integer/rational computations

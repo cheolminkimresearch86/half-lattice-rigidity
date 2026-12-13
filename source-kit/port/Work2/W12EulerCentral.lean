@@ -1,5 +1,9 @@
-import Zeta23.FromPNTPlus.ZetaBounds
-import Mathlib.Tactic
+module
+
+public import Zeta23.FromPNTPlus.ZetaBounds
+public import Mathlib.Tactic
+
+@[expose] public section
 /-! The midpoint of the critical strip has nonvanishing zeta value. -/
 noncomputable section
 open Complex Set MeasureTheory

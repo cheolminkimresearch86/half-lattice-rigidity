@@ -1,4 +1,8 @@
-import Zeta.EulerMaclaurin.Continuation
+module
+
+public import Zeta.EulerMaclaurin.Continuation
+
+@[expose] public section
 
 /-! Nonvanishing of the midpoint follows from the strict real-strip sign theorem. -/
 namespace Work2.Arithmetic.Weil

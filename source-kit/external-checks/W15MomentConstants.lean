@@ -1,5 +1,9 @@
-import W15DiagConstants
-import Work2.W14BumpRate
+module
+
+public import W15DiagConstants
+public import Work2.W14BumpRate
+
+@[expose] public section
 
 /-! The narrow-test constants for the independent physical moment estimate. -/
 namespace Work2.Arithmetic.CountBridge

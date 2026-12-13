@@ -1,496 +1,500 @@
-import W12ActualCount
-import W12ActualSigned
-import W12ActualSignedCells
-import W12ConcreteCount
-import W12CountEndpoints
-import W12CountTransport
-import W12CumulativeRvM
-import W12CumulativeTransport
-import W12ExplicitCount
-import W12RationalThreshold
-import W14ActualCountTransfer
-import W14Annulus
-import W14Arithmetic
-import W14CertificateBridge
-import W14Cumulative
-import W14ExplicitEndpoint
-import W14ExplicitPeriod
-import W14LargeProbe
-import W14OnePoint
-import W14PeriodDecay
-import W14SmallProbe
-import W14Spacing
-import W14Subsequence
-import Work2.ActiveVariance
-import Work2.AlternatingGrid
-import Work2.AlternatingPlane
-import Work2.AnchorBump
-import Work2.Anchoring
-import Work2.ArithmeticCountBase
-import Work2.ArithmeticObligations
-import Work2.ArithmeticOrdinatesBase
-import Work2.ArithmeticPhysicalBase
-import Work2.ArithmeticPrefixBound
-import Work2.ArithmeticTranslatedBase
-import Work2.ArithmeticWeilBase
-import Work2.Averages
-import Work2.BandSynthesis
-import Work2.BoundaryAtom
-import Work2.BoxArea
-import Work2.Bump
-import Work2.Cardinal
-import Work2.CardinalDecay
-import Work2.CardinalLimit
-import Work2.CardinalSynthesis
-import Work2.Cells
-import Work2.ChebyshevBound
-import Work2.CircleUniqueness
-import Work2.CollisionBounds
-import Work2.Conclusion
-import Work2.ConditionalCollision
-import Work2.ConditionalEdge
-import Work2.ConditionalGram
-import Work2.ConditionalMass
-import Work2.ConditionalPair
-import Work2.ConditionalPairing
-import Work2.ConditionalQuarter
-import Work2.ConditionalReference
-import Work2.ConditionalSampling
-import Work2.ConditionalScale
-import Work2.Confinement
-import Work2.Core
-import Work2.CountingPresentation
-import Work2.CutoffApplication
-import Work2.CutoffEnergy
-import Work2.Dilate
-import Work2.EffectiveBounds
-import Work2.EndpointCounts
-import Work2.ErgodicConclusion
-import Work2.FactorialExpectation
-import Work2.FactorialFibers
-import Work2.FactorialPartition
-import Work2.FactorialStatistics
-import Work2.FactorialSummability
-import Work2.FirstMatching
-import Work2.Formulation
-import Work2.FourLabelChart
-import Work2.FourierTrace
-import Work2.FrequencyCutoff
-import Work2.FrequencyPartition
-import Work2.FrequencySlice
-import Work2.GeneralOccurrence
-import Work2.GridAnchoring
-import Work2.GridComparison
-import Work2.GridPartition
-import Work2.Intensity
-import Work2.LocalMoments
-import Work2.MainReduction
-import Work2.MangoldtMertens
-import Work2.Marginal
-import Work2.MarkedAveraging
-import Work2.MimicComponents
-import Work2.MimicCovariance
-import Work2.MimicFactorial
-import Work2.MimicFourth
-import Work2.MimicInvariant
-import Work2.MimicPairs
-import Work2.MimicReference
-import Work2.MimicTriples
-import Work2.MimicTwo
-import Work2.Model
-import Work2.ModulatedPoisson
-import Work2.Nyquist
-import Work2.OccupationLaw
-import Work2.Occurrences
-import Work2.OrderThree
-import Work2.OrderTwo
-import Work2.Pair
-import Work2.PairAveraging
-import Work2.PairExpectation
-import Work2.PairInversion
-import Work2.PairMarginal
-import Work2.PairMatched
-import Work2.PairMeasurability
-import Work2.PairMoment
-import Work2.PairPatterns
-import Work2.PairProduct
-import Work2.PairQuadrature
-import Work2.PairReference
-import Work2.PairSpectralMeasure
-import Work2.PairTest
-import Work2.PeriodPairs
-import Work2.PeriodicMoments
-import Work2.PeriodicOccurrences
-import Work2.PeriodicZeta
-import Work2.Phase
-import Work2.PhysicalPairMeasure
-import Work2.PlanarCubature
-import Work2.Poisson
-import Work2.PositiveBand
-import Work2.PrimeBlockFactor
-import Work2.PrimeCollision
-import Work2.PrimeGroupWeight
-import Work2.PrimeGroups
-import Work2.PrimeModeGroups
-import Work2.PrimePairCoefficient
-import Work2.PrimePartition
-import Work2.PrimePowerCorrection
-import Work2.PrimeSeparation
-import Work2.PrimeStieltjes
-import Work2.PrimeSums
-import Work2.PrintedPairMeasure
-import Work2.PrintedStability
-import Work2.PropositionOne
-import Work2.QuantUpperBudget
-import Work2.QuantitativeTarget
-import Work2.RealErgodic
-import Work2.ReducedPairInversion
-import Work2.ReducedPairs
-import Work2.ReferenceNull
-import Work2.RiemannCellReduction
-import Work2.RiemannCountReduction
-import Work2.RobustClosure
-import Work2.SelfAveraging
-import Work2.SelfAveragingGeneral
-import Work2.Sharpness
-import Work2.SharpnessBlocks
-import Work2.SharpnessGrid
-import Work2.SharpnessMatched
-import Work2.SharpnessPhysical
-import Work2.ShortDefect
-import Work2.SincCubature
-import Work2.SincSampling
-import Work2.Sine
-import Work2.SineBandDefinition
-import Work2.SineFourier
-import Work2.SineMixedPair
-import Work2.SinePermutationIntegral
-import Work2.SineReference
-import Work2.SmoothSchwartz
-import Work2.SpatialPair
-import Work2.SpectralSmooth
-import Work2.Spectrum
-import Work2.SquareTest
-import Work2.SquareTransfer
-import Work2.StrictPairInversion
-import Work2.StrictPlanarCubature
-import Work2.StrictRegion
-import Work2.SuspendedOccupation
-import Work2.SuspendedPairStatistic
-import Work2.Suspension
-import Work2.SuspensionFactorial
-import Work2.TensorApproximation
-import Work2.TensorCellApproximation
-import Work2.TensorCellError
-import Work2.TensorLimit
-import Work2.TensorStrict
-import Work2.TheoremOne
-import Work2.ThreeLabelLimit
-import Work2.TriangleClosure
-import Work2.TripleBand
-import Work2.TripleEnvelope
-import Work2.TripleExpectation
-import Work2.TripleLimit
-import Work2.TripleMarginal
-import Work2.TripleMatched
-import Work2.TripleMoments
-import Work2.TripleProduct
-import Work2.TripleSupport
-import Work2.TwoLabelLimit
-import Work2.UnitEvent
-import Work2.W10AH
-import Work2.W10AHPairs
-import Work2.W10AHWindow
-import Work2.W10Arithmetic
-import Work2.W10Bin
-import Work2.W10Contrapositive
-import Work2.W10FromSigned
-import Work2.W10FullHeight
-import Work2.W10Gaps
-import Work2.W10Height
-import Work2.W10Limits
-import Work2.W10Moment
-import Work2.W10MomentFromTests
-import Work2.W10TranslatedMoment
-import Work2.W10ZetaOrder
-import Work2.W12CentralValue
-import Work2.W12Count
-import Work2.W12CountCells
-import Work2.W12CountLabels
-import Work2.W12CountPhysical
-import Work2.W12CountTotal
-import Work2.W12EulerCentral
-import Work2.W12IndexedSigned
-import Work2.W12SignedComplete
-import Work2.W12SignedPartition
-import Work2.W12SignedTerminal
-import Work2.W12SignedZeta
-import Work2.W12StirlingPrimitive
-import Work2.W12WeilEffective
-import Work2.W12WeilExternal
-import Work2.W12WeilFrozen
-import Work2.W12WeilKernel
-import Work2.W12WeilOccurrences
-import Work2.W12WeilRHS
-import Work2.W12WeilSignedExternal
-import Work2.W12WeilZetaSource
-import Work2.W13ActualOrdinary
-import Work2.W13ActualUnsmooth
-import Work2.W13CenteredRelabel
-import Work2.W13DyadicCutoff
-import Work2.W13FiberBundle
-import Work2.W13FiniteWick
-import Work2.W13FrequencyMoment
-import Work2.W13Occurrence
-import Work2.W13OccurrenceFinal
-import Work2.W13OccurrenceLimit
-import Work2.W13OccurrenceReference
-import Work2.W13PartialMatching
-import Work2.W13PhysicalBroad
-import Work2.W13PhysicalDensity
-import Work2.W13PhysicalExtension
-import Work2.W13PhysicalIntegrable
-import Work2.W13PhysicalOrdinary
-import Work2.W13PhysicalPrime
-import Work2.W13PhysicalProduct
-import Work2.W13PhysicalUniform
-import Work2.W13PhysicalUnsmooth
-import Work2.W13PrimeLocal
-import Work2.W13PrimeMoment
-import Work2.W13PrimeOrdinary
-import Work2.W13PrimePairs
-import Work2.W13PrimeRowTotal
-import Work2.W13PrimeRows
-import Work2.W13PrimeSchwartz
-import Work2.W13PrimeThird
-import Work2.W13PrimeWick
-import Work2.W13PrimeWickClosure
-import Work2.W13PrimeWickLimits
-import Work2.W13RestrictEquiv
-import Work2.W13SineAssembly
-import Work2.W13SineCoefficients
-import Work2.W13SineConnected
-import Work2.W13SineConnectedIntegral
-import Work2.W13SineCycle
-import Work2.W13SineDiagram
-import Work2.W13SineDiagramIntegral
-import Work2.W13SineMerge
-import Work2.W13SineMomentAssembly
-import Work2.W13SineOrderCycles
-import Work2.W13SineOrders
-import Work2.W13SineOrdinary
-import Work2.W13SinePartitions
-import Work2.W13SinePermutation
-import Work2.W13SineRange
-import Work2.W13SineRotation
-import Work2.W13SineSplit
-import Work2.W13SineSplitCancel
-import Work2.W13SineSplitPair
-import Work2.W13SineSplitSymm
-import Work2.W13SineThird
-import Work2.W13SineTrace
-import Work2.W13SineTraceActual
-import Work2.W13SineTraceAnchor
-import Work2.W13SineTraceConnected
-import Work2.W13SineTraceCycle
-import Work2.W13SineTraceDeterminant
-import Work2.W13SineTraceDiagonal
-import Work2.W13SineTracePeak
-import Work2.W13SineTracePhysical
-import Work2.W13SineTraceRelabel
-import Work2.W13SineTraceSingle
-import Work2.W13SineTraceSlice
-import Work2.W13SineWick
-import Work2.W13SingletonExpansion
-import Work2.W13SingletonOnly
-import Work2.W14BumpRate
-import Work2.W14ProbeDecay
-import Work2.W14ProbeFactors
-import Work2.W14TensorBounds
-import Work2.W8AbsoluteCells
-import Work2.W8AlignedSnap
-import Work2.W8AlignmentUpper
-import Work2.W8AllCertificates
-import Work2.W8Anchor
-import Work2.W8AnchorDiagonal
-import Work2.W8AnchorIntensity
-import Work2.W8AnchorLattice
-import Work2.W8AnchorProduct
-import Work2.W8AnchorRaw
-import Work2.W8AnchorSymmetry
-import Work2.W8AnchorTest
-import Work2.W8BumpDerivatives
-import Work2.W8CellBounds
-import Work2.W8CellL4
-import Work2.W8CellMajorant
-import Work2.W8CellMoment
-import Work2.W8CellTensor
-import Work2.W8CentralCertificate
-import Work2.W8CutoffCellMass
-import Work2.W8CutoffDerivative
-import Work2.W8CutoffEnvelope
-import Work2.W8CutoffFourier
-import Work2.W8CutoffReference
-import Work2.W8Cutoffs
-import Work2.W8DensityCertificate
-import Work2.W8DensityPhysical
-import Work2.W8DensityReference
-import Work2.W8EdgeSnap
-import Work2.W8EffectiveTaper
-import Work2.W8EffectiveTransfer
-import Work2.W8EnvelopeIntegral
-import Work2.W8Exact
-import Work2.W8ExactAtoms
-import Work2.W8ExactCutoffBounds
-import Work2.W8ExactEvent
-import Work2.W8ExactIntensity
-import Work2.W8ExactMatching
-import Work2.W8ExactMixture
-import Work2.W8ExactPairing
-import Work2.W8ExactPhase
-import Work2.W8ExactWindows
-import Work2.W8ExplicitCutoff
-import Work2.W8ExplicitVariance
-import Work2.W8FiniteVariance
-import Work2.W8InnerNorms
-import Work2.W8IntensityWitness
-import Work2.W8KernelDecay
-import Work2.W8LinearCertificate
-import Work2.W8LinearCertificateBand
-import Work2.W8NearCorrelation
-import Work2.W8NearMoment
-import Work2.W8NearTail
-import Work2.W8Nyquist
-import Work2.W8NyquistCells
-import Work2.W8NyquistCentral
-import Work2.W8NyquistComparison
-import Work2.W8NyquistField
-import Work2.W8NyquistMass
-import Work2.W8NyquistScales
-import Work2.W8PhysicalCutoff
-import Work2.W8PolynomialKernel
-import Work2.W8PolynomialL1
-import Work2.W8PolynomialWeak
-import Work2.W8Positive
-import Work2.W8PositiveAutocorrelation
-import Work2.W8PositiveCells
-import Work2.W8PositiveProcess
-import Work2.W8PositiveSine
-import Work2.W8PositiveSquare
-import Work2.W8PositiveWeights
-import Work2.W8PositiveWindow
-import Work2.W8ProductBand
-import Work2.W8QuantOverlap
-import Work2.W8QuantPhysical
-import Work2.W8QuantTransfer
-import Work2.W8QuantVarScale
-import Work2.W8QuantVariance
-import Work2.W8QuantVarianceFinal
-import Work2.W8QuantWindows
-import Work2.W8RadialCells
-import Work2.W8RationalAccuracy
-import Work2.W8RationalCertificate
-import Work2.W8RationalParameters
-import Work2.W8RationalProbes
-import Work2.W8RefMeanGap
-import Work2.W8RobustBadCell
-import Work2.W8RobustDefects
-import Work2.W8RobustDensity
-import Work2.W8RobustEvents
-import Work2.W8RobustGeometry
-import Work2.W8RobustGram
-import Work2.W8RobustGridTail
-import Work2.W8RobustNegative
-import Work2.W8RobustParity
-import Work2.W8RobustPartition
-import Work2.W8RobustQuadratic
-import Work2.W8RobustQuartic
-import Work2.W8RobustSevenQuadratic
-import Work2.W8RobustSevenUpper
-import Work2.W8RobustSincIntegral
-import Work2.W8RobustTripleEnvelope
-import Work2.W8RobustTripleMass
-import Work2.W8RobustVariance
-import Work2.W8RobustWindow
-import Work2.W8RobustWitnessCount
-import Work2.W8SharpPairMass
-import Work2.W8SharpSinc
-import Work2.W8SincTaylor
-import Work2.W8SmallMass
-import Work2.W8SpecifiedBump
-import Work2.W8SpectralSpread
-import Work2.W8Taper
-import Work2.W8TaperRates
-import Work2.W8TheoremTwo
-import Work2.W8TripleCriterion
-import Work2.W8TripleErrorGrid
-import Work2.W8TripleLocalError
-import Work2.W8TripleParameters
-import Work2.W8TripleWitness
-import Work2.W8UniversalCertificates
-import Work2.W8VarianceCertificate
-import Work2.W8WeightedMoments
-import Work2.W8WindowBand
-import Work2.W8WindowCorrelation
-import Work2.W8WindowCutoffTransfer
-import Work2.W8WindowDerivative
-import Work2.W8WindowMoments
-import Work2.W8WindowReference
-import Work2.W8WindowTailScale
-import Work2.W8WindowTails
-import Work2.W9Archimedean
-import Work2.W9CellWeights
-import Work2.W9CertificateApplication
-import Work2.W9CertificateCutoff
-import Work2.W9CommonPeriod
-import Work2.W9CorollaryTransfer
-import Work2.W9Digamma
-import Work2.W9DigammaBounds
-import Work2.W9DyadicAverage
-import Work2.W9EndpointThreshold
-import Work2.W9ExplicitAssembly
-import Work2.W9FirstPeriod
-import Work2.W9FullCorollary
-import Work2.W9HeightChange
-import Work2.W9LargeEpsilon
-import Work2.W9LocalMoments
-import Work2.W9LowPartnerThreshold
-import Work2.W9MomentMajorant
-import Work2.W9OffDiagonal
-import Work2.W9OnePoint
-import Work2.W9OnePointFull
-import Work2.W9OnePointLimit
-import Work2.W9PeriodSharp
-import Work2.W9PeriodicCells
-import Work2.W9PhaseChange
-import Work2.W9PhysicalBudget
-import Work2.W9PhysicalCell
-import Work2.W9PhysicalCellMoments
-import Work2.W9PhysicalSum
-import Work2.W9PhysicalTransfer
-import Work2.W9PhysicalTuples
-import Work2.W9PoleEstimate
-import Work2.W9PrimeBalancedPair
-import Work2.W9PrimeModes
-import Work2.W9PrimeOffDiagonal
-import Work2.W9RationalApplication
-import Work2.W9RationalCoefficients
-import Work2.W9SchwartzOverlap
-import Work2.W9SchwartzThreshold
-import Work2.W9SchwartzTransfer
-import Work2.W9SchwartzUnfold
-import Work2.W9SharpLimit
-import Work2.W9SharpTransfer
-import Work2.W9SharpUniform
-import Work2.W9SignedPhysical
-import Work2.W9SignedTest
-import Work2.W9SignedWindows
-import Work2.W9TensorRates
-import Work2.W9TupleIntegrable
-import Work2.W9TupleTail
-import Work2.W9TwoModeSine
-import Work2.W9Unfolding
-import Work2.WeightedCells
-import Work2.WeightedMangoldt
-import Work2.Windows
-import Work2.ZetaOccurrences
+module
+
+public import W12ActualCount
+public import W12ActualSigned
+public import W12ActualSignedCells
+public import W12ConcreteCount
+public import W12CountEndpoints
+public import W12CountTransport
+public import W12CumulativeRvM
+public import W12CumulativeTransport
+public import W12ExplicitCount
+public import W12RationalThreshold
+public import W14ActualCountTransfer
+public import W14Annulus
+public import W14Arithmetic
+public import W14CertificateBridge
+public import W14Cumulative
+public import W14ExplicitEndpoint
+public import W14ExplicitPeriod
+public import W14LargeProbe
+public import W14OnePoint
+public import W14PeriodDecay
+public import W14SmallProbe
+public import W14Spacing
+public import W14Subsequence
+public import Work2.ActiveVariance
+public import Work2.AlternatingGrid
+public import Work2.AlternatingPlane
+public import Work2.AnchorBump
+public import Work2.Anchoring
+public import Work2.ArithmeticCountBase
+public import Work2.ArithmeticObligations
+public import Work2.ArithmeticOrdinatesBase
+public import Work2.ArithmeticPhysicalBase
+public import Work2.ArithmeticPrefixBound
+public import Work2.ArithmeticTranslatedBase
+public import Work2.ArithmeticWeilBase
+public import Work2.Averages
+public import Work2.BandSynthesis
+public import Work2.BoundaryAtom
+public import Work2.BoxArea
+public import Work2.Bump
+public import Work2.Cardinal
+public import Work2.CardinalDecay
+public import Work2.CardinalLimit
+public import Work2.CardinalSynthesis
+public import Work2.Cells
+public import Work2.ChebyshevBound
+public import Work2.CircleUniqueness
+public import Work2.CollisionBounds
+public import Work2.Conclusion
+public import Work2.ConditionalCollision
+public import Work2.ConditionalEdge
+public import Work2.ConditionalGram
+public import Work2.ConditionalMass
+public import Work2.ConditionalPair
+public import Work2.ConditionalPairing
+public import Work2.ConditionalQuarter
+public import Work2.ConditionalReference
+public import Work2.ConditionalSampling
+public import Work2.ConditionalScale
+public import Work2.Confinement
+public import Work2.Core
+public import Work2.CountingPresentation
+public import Work2.CutoffApplication
+public import Work2.CutoffEnergy
+public import Work2.Dilate
+public import Work2.EffectiveBounds
+public import Work2.EndpointCounts
+public import Work2.ErgodicConclusion
+public import Work2.FactorialExpectation
+public import Work2.FactorialFibers
+public import Work2.FactorialPartition
+public import Work2.FactorialStatistics
+public import Work2.FactorialSummability
+public import Work2.FirstMatching
+public import Work2.Formulation
+public import Work2.FourLabelChart
+public import Work2.FourierTrace
+public import Work2.FrequencyCutoff
+public import Work2.FrequencyPartition
+public import Work2.FrequencySlice
+public import Work2.GeneralOccurrence
+public import Work2.GridAnchoring
+public import Work2.GridComparison
+public import Work2.GridPartition
+public import Work2.Intensity
+public import Work2.LocalMoments
+public import Work2.MainReduction
+public import Work2.MangoldtMertens
+public import Work2.Marginal
+public import Work2.MarkedAveraging
+public import Work2.MimicComponents
+public import Work2.MimicCovariance
+public import Work2.MimicFactorial
+public import Work2.MimicFourth
+public import Work2.MimicInvariant
+public import Work2.MimicPairs
+public import Work2.MimicReference
+public import Work2.MimicTriples
+public import Work2.MimicTwo
+public import Work2.Model
+public import Work2.ModulatedPoisson
+public import Work2.Nyquist
+public import Work2.OccupationLaw
+public import Work2.Occurrences
+public import Work2.OrderThree
+public import Work2.OrderTwo
+public import Work2.Pair
+public import Work2.PairAveraging
+public import Work2.PairExpectation
+public import Work2.PairInversion
+public import Work2.PairMarginal
+public import Work2.PairMatched
+public import Work2.PairMeasurability
+public import Work2.PairMoment
+public import Work2.PairPatterns
+public import Work2.PairProduct
+public import Work2.PairQuadrature
+public import Work2.PairReference
+public import Work2.PairSpectralMeasure
+public import Work2.PairTest
+public import Work2.PeriodPairs
+public import Work2.PeriodicMoments
+public import Work2.PeriodicOccurrences
+public import Work2.PeriodicZeta
+public import Work2.Phase
+public import Work2.PhysicalPairMeasure
+public import Work2.PlanarCubature
+public import Work2.Poisson
+public import Work2.PositiveBand
+public import Work2.PrimeBlockFactor
+public import Work2.PrimeCollision
+public import Work2.PrimeGroupWeight
+public import Work2.PrimeGroups
+public import Work2.PrimeModeGroups
+public import Work2.PrimePairCoefficient
+public import Work2.PrimePartition
+public import Work2.PrimePowerCorrection
+public import Work2.PrimeSeparation
+public import Work2.PrimeStieltjes
+public import Work2.PrimeSums
+public import Work2.PrintedPairMeasure
+public import Work2.PrintedStability
+public import Work2.PropositionOne
+public import Work2.QuantUpperBudget
+public import Work2.QuantitativeTarget
+public import Work2.RealErgodic
+public import Work2.ReducedPairInversion
+public import Work2.ReducedPairs
+public import Work2.ReferenceNull
+public import Work2.RiemannCellReduction
+public import Work2.RiemannCountReduction
+public import Work2.RobustClosure
+public import Work2.SelfAveraging
+public import Work2.SelfAveragingGeneral
+public import Work2.Sharpness
+public import Work2.SharpnessBlocks
+public import Work2.SharpnessGrid
+public import Work2.SharpnessMatched
+public import Work2.SharpnessPhysical
+public import Work2.ShortDefect
+public import Work2.SincCubature
+public import Work2.SincSampling
+public import Work2.Sine
+public import Work2.SineBandDefinition
+public import Work2.SineFourier
+public import Work2.SineMixedPair
+public import Work2.SinePermutationIntegral
+public import Work2.SineReference
+public import Work2.SmoothSchwartz
+public import Work2.SpatialPair
+public import Work2.SpectralSmooth
+public import Work2.Spectrum
+public import Work2.SquareTest
+public import Work2.SquareTransfer
+public import Work2.StrictPairInversion
+public import Work2.StrictPlanarCubature
+public import Work2.StrictRegion
+public import Work2.SuspendedOccupation
+public import Work2.SuspendedPairStatistic
+public import Work2.Suspension
+public import Work2.SuspensionFactorial
+public import Work2.TensorApproximation
+public import Work2.TensorCellApproximation
+public import Work2.TensorCellError
+public import Work2.TensorLimit
+public import Work2.TensorStrict
+public import Work2.TheoremOne
+public import Work2.ThreeLabelLimit
+public import Work2.TriangleClosure
+public import Work2.TripleBand
+public import Work2.TripleEnvelope
+public import Work2.TripleExpectation
+public import Work2.TripleLimit
+public import Work2.TripleMarginal
+public import Work2.TripleMatched
+public import Work2.TripleMoments
+public import Work2.TripleProduct
+public import Work2.TripleSupport
+public import Work2.TwoLabelLimit
+public import Work2.UnitEvent
+public import Work2.W10AH
+public import Work2.W10AHPairs
+public import Work2.W10AHWindow
+public import Work2.W10Arithmetic
+public import Work2.W10Bin
+public import Work2.W10Contrapositive
+public import Work2.W10FromSigned
+public import Work2.W10FullHeight
+public import Work2.W10Gaps
+public import Work2.W10Height
+public import Work2.W10Limits
+public import Work2.W10Moment
+public import Work2.W10MomentFromTests
+public import Work2.W10TranslatedMoment
+public import Work2.W10ZetaOrder
+public import Work2.W12CentralValue
+public import Work2.W12Count
+public import Work2.W12CountCells
+public import Work2.W12CountLabels
+public import Work2.W12CountPhysical
+public import Work2.W12CountTotal
+public import Work2.W12EulerCentral
+public import Work2.W12IndexedSigned
+public import Work2.W12SignedComplete
+public import Work2.W12SignedPartition
+public import Work2.W12SignedTerminal
+public import Work2.W12SignedZeta
+public import Work2.W12StirlingPrimitive
+public import Work2.W12WeilEffective
+public import Work2.W12WeilExternal
+public import Work2.W12WeilFrozen
+public import Work2.W12WeilKernel
+public import Work2.W12WeilOccurrences
+public import Work2.W12WeilRHS
+public import Work2.W12WeilSignedExternal
+public import Work2.W12WeilZetaSource
+public import Work2.W13ActualOrdinary
+public import Work2.W13ActualUnsmooth
+public import Work2.W13CenteredRelabel
+public import Work2.W13DyadicCutoff
+public import Work2.W13FiberBundle
+public import Work2.W13FiniteWick
+public import Work2.W13FrequencyMoment
+public import Work2.W13Occurrence
+public import Work2.W13OccurrenceFinal
+public import Work2.W13OccurrenceLimit
+public import Work2.W13OccurrenceReference
+public import Work2.W13PartialMatching
+public import Work2.W13PhysicalBroad
+public import Work2.W13PhysicalDensity
+public import Work2.W13PhysicalExtension
+public import Work2.W13PhysicalIntegrable
+public import Work2.W13PhysicalOrdinary
+public import Work2.W13PhysicalPrime
+public import Work2.W13PhysicalProduct
+public import Work2.W13PhysicalUniform
+public import Work2.W13PhysicalUnsmooth
+public import Work2.W13PrimeLocal
+public import Work2.W13PrimeMoment
+public import Work2.W13PrimeOrdinary
+public import Work2.W13PrimePairs
+public import Work2.W13PrimeRowTotal
+public import Work2.W13PrimeRows
+public import Work2.W13PrimeSchwartz
+public import Work2.W13PrimeThird
+public import Work2.W13PrimeWick
+public import Work2.W13PrimeWickClosure
+public import Work2.W13PrimeWickLimits
+public import Work2.W13RestrictEquiv
+public import Work2.W13SineAssembly
+public import Work2.W13SineCoefficients
+public import Work2.W13SineConnected
+public import Work2.W13SineConnectedIntegral
+public import Work2.W13SineCycle
+public import Work2.W13SineDiagram
+public import Work2.W13SineDiagramIntegral
+public import Work2.W13SineMerge
+public import Work2.W13SineMomentAssembly
+public import Work2.W13SineOrderCycles
+public import Work2.W13SineOrders
+public import Work2.W13SineOrdinary
+public import Work2.W13SinePartitions
+public import Work2.W13SinePermutation
+public import Work2.W13SineRange
+public import Work2.W13SineRotation
+public import Work2.W13SineSplit
+public import Work2.W13SineSplitCancel
+public import Work2.W13SineSplitPair
+public import Work2.W13SineSplitSymm
+public import Work2.W13SineThird
+public import Work2.W13SineTrace
+public import Work2.W13SineTraceActual
+public import Work2.W13SineTraceAnchor
+public import Work2.W13SineTraceConnected
+public import Work2.W13SineTraceCycle
+public import Work2.W13SineTraceDeterminant
+public import Work2.W13SineTraceDiagonal
+public import Work2.W13SineTracePeak
+public import Work2.W13SineTracePhysical
+public import Work2.W13SineTraceRelabel
+public import Work2.W13SineTraceSingle
+public import Work2.W13SineTraceSlice
+public import Work2.W13SineWick
+public import Work2.W13SingletonExpansion
+public import Work2.W13SingletonOnly
+public import Work2.W14BumpRate
+public import Work2.W14ProbeDecay
+public import Work2.W14ProbeFactors
+public import Work2.W14TensorBounds
+public import Work2.W8AbsoluteCells
+public import Work2.W8AlignedSnap
+public import Work2.W8AlignmentUpper
+public import Work2.W8AllCertificates
+public import Work2.W8Anchor
+public import Work2.W8AnchorDiagonal
+public import Work2.W8AnchorIntensity
+public import Work2.W8AnchorLattice
+public import Work2.W8AnchorProduct
+public import Work2.W8AnchorRaw
+public import Work2.W8AnchorSymmetry
+public import Work2.W8AnchorTest
+public import Work2.W8BumpDerivatives
+public import Work2.W8CellBounds
+public import Work2.W8CellL4
+public import Work2.W8CellMajorant
+public import Work2.W8CellMoment
+public import Work2.W8CellTensor
+public import Work2.W8CentralCertificate
+public import Work2.W8CutoffCellMass
+public import Work2.W8CutoffDerivative
+public import Work2.W8CutoffEnvelope
+public import Work2.W8CutoffFourier
+public import Work2.W8CutoffReference
+public import Work2.W8Cutoffs
+public import Work2.W8DensityCertificate
+public import Work2.W8DensityPhysical
+public import Work2.W8DensityReference
+public import Work2.W8EdgeSnap
+public import Work2.W8EffectiveTaper
+public import Work2.W8EffectiveTransfer
+public import Work2.W8EnvelopeIntegral
+public import Work2.W8Exact
+public import Work2.W8ExactAtoms
+public import Work2.W8ExactCutoffBounds
+public import Work2.W8ExactEvent
+public import Work2.W8ExactIntensity
+public import Work2.W8ExactMatching
+public import Work2.W8ExactMixture
+public import Work2.W8ExactPairing
+public import Work2.W8ExactPhase
+public import Work2.W8ExactWindows
+public import Work2.W8ExplicitCutoff
+public import Work2.W8ExplicitVariance
+public import Work2.W8FiniteVariance
+public import Work2.W8InnerNorms
+public import Work2.W8IntensityWitness
+public import Work2.W8KernelDecay
+public import Work2.W8LinearCertificate
+public import Work2.W8LinearCertificateBand
+public import Work2.W8NearCorrelation
+public import Work2.W8NearMoment
+public import Work2.W8NearTail
+public import Work2.W8Nyquist
+public import Work2.W8NyquistCells
+public import Work2.W8NyquistCentral
+public import Work2.W8NyquistComparison
+public import Work2.W8NyquistField
+public import Work2.W8NyquistMass
+public import Work2.W8NyquistScales
+public import Work2.W8PhysicalCutoff
+public import Work2.W8PolynomialKernel
+public import Work2.W8PolynomialL1
+public import Work2.W8PolynomialWeak
+public import Work2.W8Positive
+public import Work2.W8PositiveAutocorrelation
+public import Work2.W8PositiveCells
+public import Work2.W8PositiveProcess
+public import Work2.W8PositiveSine
+public import Work2.W8PositiveSquare
+public import Work2.W8PositiveWeights
+public import Work2.W8PositiveWindow
+public import Work2.W8ProductBand
+public import Work2.W8QuantOverlap
+public import Work2.W8QuantPhysical
+public import Work2.W8QuantTransfer
+public import Work2.W8QuantVarScale
+public import Work2.W8QuantVariance
+public import Work2.W8QuantVarianceFinal
+public import Work2.W8QuantWindows
+public import Work2.W8RadialCells
+public import Work2.W8RationalAccuracy
+public import Work2.W8RationalCertificate
+public import Work2.W8RationalParameters
+public import Work2.W8RationalProbes
+public import Work2.W8RefMeanGap
+public import Work2.W8RobustBadCell
+public import Work2.W8RobustDefects
+public import Work2.W8RobustDensity
+public import Work2.W8RobustEvents
+public import Work2.W8RobustGeometry
+public import Work2.W8RobustGram
+public import Work2.W8RobustGridTail
+public import Work2.W8RobustNegative
+public import Work2.W8RobustParity
+public import Work2.W8RobustPartition
+public import Work2.W8RobustQuadratic
+public import Work2.W8RobustQuartic
+public import Work2.W8RobustSevenQuadratic
+public import Work2.W8RobustSevenUpper
+public import Work2.W8RobustSincIntegral
+public import Work2.W8RobustTripleEnvelope
+public import Work2.W8RobustTripleMass
+public import Work2.W8RobustVariance
+public import Work2.W8RobustWindow
+public import Work2.W8RobustWitnessCount
+public import Work2.W8SharpPairMass
+public import Work2.W8SharpSinc
+public import Work2.W8SincTaylor
+public import Work2.W8SmallMass
+public import Work2.W8SpecifiedBump
+public import Work2.W8SpectralSpread
+public import Work2.W8Taper
+public import Work2.W8TaperRates
+public import Work2.W8TheoremTwo
+public import Work2.W8TripleCriterion
+public import Work2.W8TripleErrorGrid
+public import Work2.W8TripleLocalError
+public import Work2.W8TripleParameters
+public import Work2.W8TripleWitness
+public import Work2.W8UniversalCertificates
+public import Work2.W8VarianceCertificate
+public import Work2.W8WeightedMoments
+public import Work2.W8WindowBand
+public import Work2.W8WindowCorrelation
+public import Work2.W8WindowCutoffTransfer
+public import Work2.W8WindowDerivative
+public import Work2.W8WindowMoments
+public import Work2.W8WindowReference
+public import Work2.W8WindowTailScale
+public import Work2.W8WindowTails
+public import Work2.W9Archimedean
+public import Work2.W9CellWeights
+public import Work2.W9CertificateApplication
+public import Work2.W9CertificateCutoff
+public import Work2.W9CommonPeriod
+public import Work2.W9CorollaryTransfer
+public import Work2.W9Digamma
+public import Work2.W9DigammaBounds
+public import Work2.W9DyadicAverage
+public import Work2.W9EndpointThreshold
+public import Work2.W9ExplicitAssembly
+public import Work2.W9FirstPeriod
+public import Work2.W9FullCorollary
+public import Work2.W9HeightChange
+public import Work2.W9LargeEpsilon
+public import Work2.W9LocalMoments
+public import Work2.W9LowPartnerThreshold
+public import Work2.W9MomentMajorant
+public import Work2.W9OffDiagonal
+public import Work2.W9OnePoint
+public import Work2.W9OnePointFull
+public import Work2.W9OnePointLimit
+public import Work2.W9PeriodSharp
+public import Work2.W9PeriodicCells
+public import Work2.W9PhaseChange
+public import Work2.W9PhysicalBudget
+public import Work2.W9PhysicalCell
+public import Work2.W9PhysicalCellMoments
+public import Work2.W9PhysicalSum
+public import Work2.W9PhysicalTransfer
+public import Work2.W9PhysicalTuples
+public import Work2.W9PoleEstimate
+public import Work2.W9PrimeBalancedPair
+public import Work2.W9PrimeModes
+public import Work2.W9PrimeOffDiagonal
+public import Work2.W9RationalApplication
+public import Work2.W9RationalCoefficients
+public import Work2.W9SchwartzOverlap
+public import Work2.W9SchwartzThreshold
+public import Work2.W9SchwartzTransfer
+public import Work2.W9SchwartzUnfold
+public import Work2.W9SharpLimit
+public import Work2.W9SharpTransfer
+public import Work2.W9SharpUniform
+public import Work2.W9SignedPhysical
+public import Work2.W9SignedTest
+public import Work2.W9SignedWindows
+public import Work2.W9TensorRates
+public import Work2.W9TupleIntegrable
+public import Work2.W9TupleTail
+public import Work2.W9TwoModeSine
+public import Work2.W9Unfolding
+public import Work2.WeightedCells
+public import Work2.WeightedMangoldt
+public import Work2.Windows
+public import Work2.ZetaOccurrences
+
+@[expose] public section

@@ -1,5 +1,12 @@
-import W14PhysicalCutoff
-import Work2.W14TensorBounds
+module
+
+public import W14PhysicalCutoff
+public import Work2.W14TensorBounds
+
+meta import W14PhysicalCutoff
+meta import Work2.W14TensorBounds
+
+@[expose] public section
 
 /-! Replacing the derivative envelope by a strict-band estimate. Split the
 scaled physical tuple at radius m. Inside, Fourier recovery gives a uniform

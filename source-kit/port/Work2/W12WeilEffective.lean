@@ -1,5 +1,9 @@
-import Work2.W12WeilFrozen
-import Mathlib.Analysis.Complex.ExponentialBounds
+module
+
+public import Work2.W12WeilFrozen
+public import Mathlib.Analysis.Complex.ExponentialBounds
+
+@[expose] public section
 
 /-! A test-dependent computable height from a rational certificate for the
 explicit seminorm budget. The logarithmic estimate itself has no unspecified

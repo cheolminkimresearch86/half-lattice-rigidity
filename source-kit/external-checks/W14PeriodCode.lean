@@ -1,4 +1,10 @@
-import W14FinalThreshold
+module
+
+public import W14FinalThreshold
+
+meta import W14FinalThreshold
+
+@[expose] public section
 
 /-! Exact symbolic output for effective periodization. Even modest inputs
 produce enormous exponents in the one-point count threshold. The integer pair

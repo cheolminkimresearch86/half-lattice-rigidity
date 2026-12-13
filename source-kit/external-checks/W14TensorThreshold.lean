@@ -1,7 +1,11 @@
-import W14LargeGrid
-import W14StrictCutoff
-import W14Existence
-import Work2.W14TensorFloor
+module
+
+public import W14LargeGrid
+public import W14StrictCutoff
+public import W14Existence
+public import Work2.W14TensorFloor
+
+@[expose] public section
 
 /-! Fully specified reduction to rational tensor moduli and effective moment caps.
 The moduli are explicit parameters of a bridge, never implicit global inputs. -/

@@ -1,4 +1,8 @@
-import W15DiagCap
+module
+
+public import W15DiagCap
+
+@[expose] public section
 
 /-! A finite comparison with independent pair rows. The named-prime collision
 term is charged once for each ordered pair, retaining the repeated-prime loss. -/

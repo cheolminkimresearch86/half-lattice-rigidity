@@ -1,6 +1,10 @@
-import Work2.W12SignedTerminal
-import Work2.W12SignedComplete
-import Work2.W12WeilZetaSource
+module
+
+public import Work2.W12SignedTerminal
+public import Work2.W12SignedComplete
+public import Work2.W12WeilZetaSource
+
+@[expose] public section
 
 /-! Specialize the normalized source identity to distinct positive and negative
 occurrence labels. Repeated zeros at the same height are counted separately. -/

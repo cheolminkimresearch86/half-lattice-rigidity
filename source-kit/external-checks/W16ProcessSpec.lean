@@ -1,8 +1,12 @@
-import Work2.Model
-import Mathlib.Topology.Bornology.Real
-import Mathlib.Topology.MetricSpace.HausdorffDistance
-import Mathlib.MeasureTheory.Function.LpSpace.Indicator
-import Mathlib.Analysis.Fourier.FourierTransform
+module
+
+public import Work2.Model
+public import Mathlib.Topology.Bornology.Real
+public import Mathlib.Topology.MetricSpace.HausdorffDistance
+public import Mathlib.MeasureTheory.Function.LpSpace.Indicator
+public import Mathlib.Analysis.Fourier.FourierTransform
+
+@[expose] public section
 
 /-! Independent process statements from the v0.9.4 manuscript. Only the
 configuration data model is shared with the development. The six targets

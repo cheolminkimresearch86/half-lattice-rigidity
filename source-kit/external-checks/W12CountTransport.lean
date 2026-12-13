@@ -1,5 +1,9 @@
-import Zeta23.Statement
-import Work2.W12Count
+module
+
+public import Zeta23.Statement
+public import Work2.W12Count
+
+@[expose] public section
 
 /-! The count identity is independent of RH. RH enters only when the positive
 critical-line labels are identified with all positive strip zeros. -/

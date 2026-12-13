@@ -1,4 +1,8 @@
-import W15DiagConstants
+module
+
+public import W15DiagConstants
+
+@[expose] public section
 
 /-! The absolute bound uses the actual finite prime rows. The row estimates
 retain prime powers and the reduction to unrestricted assignments is only

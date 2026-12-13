@@ -1,5 +1,9 @@
-import W16ArithmeticSpec
-import Work2.W8ExplicitCutoff
+module
+
+public import W16ArithmeticSpec
+public import Work2.W8ExplicitCutoff
+
+@[expose] public section
 
 /-! A manuscript-side contract. No reference to a candidate threshold,
 rate, its proof, or the implementation of the transfer. The probe and

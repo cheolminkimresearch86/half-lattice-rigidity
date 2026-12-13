@@ -1,4 +1,8 @@
-import W14SingleRate
+module
+
+public import W14SingleRate
+
+@[expose] public section
 /-! The classical selection here is deliberately isolated from the algorithm.
 In particular there is no computable definition of the tensor modulus here. -/
 open Filter MeasureTheory

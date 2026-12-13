@@ -1,6 +1,10 @@
-import Work2.W13OccurrenceLimit
-import Work2.W13SineOrdinary
-import Work2.W14BumpRate
+module
+
+public import Work2.W13OccurrenceLimit
+public import Work2.W13SineOrdinary
+public import Work2.W14BumpRate
+
+@[expose] public section
 
 /-! A uniform ordinary moment estimate on a class stable under identifying
 occurrences. The loss uses the number of all binary relations on four labels

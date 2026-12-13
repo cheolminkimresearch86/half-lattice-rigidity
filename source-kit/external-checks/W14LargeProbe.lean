@@ -1,5 +1,12 @@
-import W14PeriodDecay
-import Work2.W14BumpRate
+module
+
+public import W14PeriodDecay
+public import Work2.W14BumpRate
+
+meta import W14PeriodDecay
+meta import Work2.W14BumpRate
+
+@[expose] public section
 
 /-! Large-epsilon branch of the periodization certificate.
 An integral-one anchor built from the specified bump has a computable decay

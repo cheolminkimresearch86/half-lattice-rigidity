@@ -1,5 +1,9 @@
-import Work2.W13PrimeMoment
-import Work2.W13PhysicalProduct
+module
+
+public import Work2.W13PrimeMoment
+public import Work2.W13PhysicalProduct
+
+@[expose] public section
 
 /-! Uniform executable constants for the prime diagonal bounds, using a
 single partition estimate for all orders up to eight. -/

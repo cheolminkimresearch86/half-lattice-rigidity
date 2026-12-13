@@ -1,5 +1,12 @@
-import W14ExplicitPeriod
-import Work2.W9RationalApplication
+module
+
+public import W14ExplicitPeriod
+public import Work2.W9RationalApplication
+
+meta import W14ExplicitPeriod
+meta import Work2.W9RationalApplication
+
+@[expose] public section
 
 /-! Numerical certificate assembly for Corollary 1. The analytic bounds on D
 and N for the signed tests are explicit input obligations in both branches.

@@ -1,5 +1,9 @@
-import Work2.W12WeilOccurrences
-import Work2.W12WeilExternal
+module
+
+public import Work2.W12WeilOccurrences
+public import Work2.W12WeilExternal
+
+@[expose] public section
 
 /-! The native terminal Weil identity indexed by signed, multiplicity-aware zeta occurrences. -/
 noncomputable section

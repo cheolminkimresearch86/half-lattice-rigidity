@@ -1,6 +1,10 @@
-import W15OccBase
-import W15OccFiber
-import Mathlib.Data.Fintype.Powerset
+module
+
+public import W15OccBase
+public import W15OccFiber
+public import Mathlib.Data.Fintype.Powerset
+
+@[expose] public section
 
 /-! Quantitative triangular inversion over partitions of occurrence labels.
 An induction on the maximum admissible cardinality permits the same

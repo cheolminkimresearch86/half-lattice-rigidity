@@ -1,4 +1,8 @@
-import W15Smooth
+module
+
+public import W15Smooth
+
+@[expose] public section
 
 /-! Remove the effective cutoff at a fixed height. The main term is
 centered before bounding the difference, keeping the exact missing mass. -/

@@ -1,5 +1,9 @@
-import W15DiagWick
-import W15DiagPair
+module
+
+public import W15DiagWick
+public import W15DiagPair
+
+@[expose] public section
 
 /-! Uniform diagonal approximation. The product comparison uses the same
 row and covariance budgets for every merged family and every subset. -/

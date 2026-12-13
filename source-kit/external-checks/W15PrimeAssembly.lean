@@ -1,4 +1,8 @@
-import W15PrimeSubset
+module
+
+public import W15PrimeSubset
+
+@[expose] public section
 
 /-! The finite mean expansion at the original total bandwidth. The diagonal
 input below is instantiated by the actual estimate in W15PrimeRate. -/

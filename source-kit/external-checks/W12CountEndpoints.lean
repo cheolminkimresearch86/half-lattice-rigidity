@@ -1,6 +1,10 @@
-import W12CumulativeRvM
-import W12ActualSignedCells
-import Work2.W12CountTotal
+module
+
+public import W12CumulativeRvM
+public import W12ActualSignedCells
+public import Work2.W12CountTotal
+
+@[expose] public section
 
 /-! Arithmetic count statements at the migrated Work2 declarations. -/
 noncomputable section

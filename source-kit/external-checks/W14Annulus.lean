@@ -1,4 +1,8 @@
-import W14Arithmetic
+module
+
+public import W14Arithmetic
+
+@[expose] public section
 
 /-! The near-zero annulus observation following Corollary 1, and the first
 upper-density contrapositive from §6.3. All positive partner heights count. -/

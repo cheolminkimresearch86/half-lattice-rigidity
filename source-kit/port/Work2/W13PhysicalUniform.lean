@@ -1,7 +1,11 @@
-import Work2.W12WeilFrozen
-import Work2.W13PhysicalBroad
-import Work2.W9PhysicalTransfer
-import W12ActualSignedCells
+module
+
+public import Work2.W12WeilFrozen
+public import Work2.W13PhysicalBroad
+public import Work2.W9PhysicalTransfer
+public import W12ActualSignedCells
+
+@[expose] public section
 
 /-! Uniform physical moments for all positive integer orders, conditional
 only on RH. The proof uses the actual local counting theorem, including

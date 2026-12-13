@@ -1,5 +1,9 @@
-import Work2.W13PhysicalUnsmooth
-import Work2.W13ActualOrdinary
+module
+
+public import Work2.W13PhysicalUnsmooth
+public import Work2.W13ActualOrdinary
+
+@[expose] public section
 
 /-! The unweighted dyadic average of a finite product of linear statistics
 of the actual zeta occurrences under RH. The target is a frequency moment,

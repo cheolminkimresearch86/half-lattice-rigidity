@@ -1,11 +1,15 @@
+module
+
 /-
 The proof of the pointwise Stirling bound is adapted from
 Zeta23/GammaFacts/StirlingVert.lean, copyright 2026 Anthropic, PBC,
 licensed under Apache-2.0. The witness is kept explicit for numerical use.
 -/
-import W12CumulativeRvM
-import W12CountEndpoints
-import Zeta23.WeilEF.Effective
+public import W12CumulativeRvM
+public import W12CountEndpoints
+public import Zeta23.WeilEF.Effective
+
+@[expose] public section
 
 noncomputable section
 open Set Filter MeasureTheory Complex

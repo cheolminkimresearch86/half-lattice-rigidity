@@ -1,4 +1,8 @@
-import W14ExplicitEndpoint
+module
+
+public import W14ExplicitEndpoint
+
+@[expose] public section
 
 /-! Two-sided bound in the requested logarithmic convention. The interval
 (t,t+1] counts analytic orders at all nontrivial zeros, before applying RH. -/

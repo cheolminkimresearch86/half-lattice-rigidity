@@ -1,5 +1,12 @@
-import W14PeriodDecay
-import Work2.W13PhysicalExtension
+module
+
+public import W14PeriodDecay
+public import Work2.W13PhysicalExtension
+
+meta import W14PeriodDecay
+meta import Work2.W13PhysicalExtension
+
+@[expose] public section
 
 /-! An integer cutoff for passage from a dyadic estimate to the full signed
 average. The input N certifies a dyadic error for every height T at least N.

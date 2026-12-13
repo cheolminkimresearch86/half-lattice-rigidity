@@ -1,5 +1,9 @@
-import W14CellCounts
-import Work2.W9PhysicalCellMoments
+module
+
+public import W14CellCounts
+public import Work2.W9PhysicalCellMoments
+
+@[expose] public section
 
 /-! Translate a single centered physical count estimate to all integer cells.
 For a nearby translate, only the part leaving the original interval needs

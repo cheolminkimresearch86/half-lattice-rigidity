@@ -1,9 +1,13 @@
-import W16ProcessSpec
-import Work2.PrintedPairMeasure
-import Work2.PrintedStability
-import Work2.PropositionOne
-import Work2.SelfAveragingGeneral
-import Work2.OrderThree
+module
+
+public import W16ProcessSpec
+public import Work2.PrintedPairMeasure
+public import Work2.PrintedStability
+public import Work2.PropositionOne
+public import Work2.SelfAveragingGeneral
+public import Work2.OrderThree
+
+@[expose] public section
 
 /-! Connect the process targets to the existing proofs at the level of
 the mean measure, the topological support and actual occurrence sums. -/

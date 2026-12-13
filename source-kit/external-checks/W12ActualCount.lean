@@ -1,6 +1,10 @@
-import Zeta23.GammaFacts.Complete
-import Zeta23.RvM.Statement
-import W12CountTransport
+module
+
+public import Zeta23.GammaFacts.Complete
+public import Zeta23.RvM.Statement
+public import W12CountTransport
+
+@[expose] public section
 
 /-! Application of the proved external RvM theorem on the actual zeta zeros. -/
 namespace Work2.Arithmetic.CountBridge

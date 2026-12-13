@@ -1,7 +1,16 @@
-import W14ExplicitEndpoint
-import Work2.W12CountTotal
-import Work2.W9FullCorollary
-import Work2.W9LowPartnerThreshold
+module
+
+public import W14ExplicitEndpoint
+public import Work2.W12CountTotal
+public import Work2.W9FullCorollary
+public import Work2.W9LowPartnerThreshold
+
+meta import W14ExplicitEndpoint
+meta import Work2.W12CountTotal
+meta import Work2.W9FullCorollary
+meta import Work2.W9LowPartnerThreshold
+
+@[expose] public section
 
 /-! Effective error estimates for the real zeta law before the test hypotheses.
 The constants do not need the separate PrintedZeroCount predicate. -/

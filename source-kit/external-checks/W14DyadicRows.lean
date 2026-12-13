@@ -1,6 +1,10 @@
-import W14Unfolding
-import W14FinalThreshold
-import W14Arithmetic
+module
+
+public import W14Unfolding
+public import W14FinalThreshold
+public import W14Arithmetic
+
+@[expose] public section
 
 /-! The remaining quantitative obligation can be confined to dyadic averages.
 The program below requires only finite natural cutoff data, not a rate for each V.

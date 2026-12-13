@@ -1,5 +1,9 @@
-import W15Ordinary
-import W15Occ
+module
+
+public import W15Ordinary
+public import W15Occ
+
+@[expose] public section
 
 /-! Effective strict tensors and the arithmetic stability threshold.
 The convergence specification applies to every real height beyond

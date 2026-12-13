@@ -1,6 +1,10 @@
-import W14PeriodDecay
-import W12RationalThreshold
-import Work2.W8IntensityWitness
+module
+
+public import W14PeriodDecay
+public import W12RationalThreshold
+public import Work2.W8IntensityWitness
+
+@[expose] public section
 /-! Effective unrestricted one-point theorem from the exact periodic
 intensity. The supplied rational seminorm bound does not depend on V. -/
 open Set MeasureTheory

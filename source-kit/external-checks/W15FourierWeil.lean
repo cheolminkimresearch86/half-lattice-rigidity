@@ -1,5 +1,9 @@
-import W15Fourier
-import Work2.W12WeilEffective
+module
+
+public import W15Fourier
+public import Work2.W12WeilEffective
+
+@[expose] public section
 
 /-! Uniform residue and gamma error on a fixed compact range of physical heights.
 The radius in the translated formula is enlarged before taking its ceiling. -/

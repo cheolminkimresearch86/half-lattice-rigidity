@@ -1,8 +1,12 @@
-import Work2.W13SineOrderCycles
-import Work2.W13OccurrenceFinal
-import W14Subsequence
-import W14Spacing
-import W14Annulus
+module
+
+public import Work2.W13SineOrderCycles
+public import Work2.W13OccurrenceFinal
+public import W14Subsequence
+public import W14Spacing
+public import W14Annulus
+
+@[expose] public section
 
 /-! Focused type and transitive axiom audit of occurrence inversion and
 arithmetic conclusions. -/

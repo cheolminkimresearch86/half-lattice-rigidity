@@ -1,8 +1,12 @@
-import W14CellCounts
-import W14CellShift
-import W14CellProbe
-import W14CellIntegral
-import Work2.W14CellFactorial
+module
+
+public import W14CellCounts
+public import W14CellShift
+public import W14CellProbe
+public import W14CellIntegral
+public import Work2.W14CellFactorial
+
+@[expose] public section
 
 /-! The finite-height moment bound itself follows from one zero-frequency
 instance of the very same tensor modulus. No numerical moment oracle. -/

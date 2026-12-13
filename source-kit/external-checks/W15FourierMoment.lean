@@ -1,4 +1,8 @@
-import W15FourierWeil
+module
+
+public import W15FourierWeil
+
+@[expose] public section
 
 /-! A uniform real-axis and gamma error for the eighth-moment test.
 The majorant has narrower support than the radius 1/2 used for this error.

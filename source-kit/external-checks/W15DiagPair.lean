@@ -1,4 +1,8 @@
-import W15DiagConstants
+module
+
+public import W15DiagConstants
+
+@[expose] public section
 
 /-! A uniform two-factor diagonal estimate. The Fourier half-width of either
 factor is at most two, so the fixed outer comparison interval is [-3,3]. -/
