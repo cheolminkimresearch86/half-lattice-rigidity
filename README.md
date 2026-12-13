@@ -8,6 +8,16 @@ First public distribution of the unchanged mathematical manuscript, effectivity 
 
 The paper proves finite-order rigidity for stationary half-lattice point processes, a nonsimple three-order example, an ergodic refinement, and quantitative stability. Arithmetic transfer and effective thresholds assume RH where stated. The density-one essential-simplicity conclusion additionally assumes the stated gap condition (or ordinary AH-Pairs, which supplies that condition). Neither RH nor the simplicity of every zeta zero is proved. Numerical constants are not optimized.
 
+## Citation and archival record
+
+Kim, C. (2026). *Half-Lattice Rigidity and a Stability Criterion for the Zeros of the Riemann Zeta Function* (v1.0.1). Zenodo. [10.5281/zenodo.25139613](https://doi.org/10.5281/zenodo.25139613).
+
+- [Zenodo record](https://zenodo.org/records/25139613)
+- [Concept DOI (all versions)](https://doi.org/10.5281/zenodo.25139612)
+- [Immutable v1.0.1 GitHub snapshot](https://github.com/cheolminkimresearch86/half-lattice-rigidity/tree/c0d12a27d91376a8c1851b61a2c43a5083df6793)
+
+The archival record includes the paper, supplement, and complete distribution ZIP. Subsequent citation metadata commits do not change that frozen mathematical release.
+
 ## Download
 
 - [Manuscript PDF (26 pages)](paper/manuscript.pdf)
@@ -40,4 +50,4 @@ The recorded W17 and R9 exports cover all 115 specified manuscript-mapped declar
 
 ## License
 
-Author-owned licensable proof code and reproduction programs: Apache-2.0. Author-owned licensable paper and explanatory documentation: CC BY 4.0. Third-party materials retain their original licenses and notices. See LICENSE.md and the license texts and notices inside the reconstructed distribution. No DOI is asserted until an actual deposit is registered.
+Author-owned licensable proof code and reproduction programs: Apache-2.0. Author-owned licensable paper and explanatory documentation: CC BY 4.0. Third-party materials retain their original licenses and notices. See LICENSE.md and the license texts and notices inside the reconstructed distribution.
