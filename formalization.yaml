@@ -14,7 +14,12 @@ project:
     three. A quantitative stability estimate bounds the short-pair density
     away from exact lattice support. Under the Riemann hypothesis, the
     arithmetic results transfer stability to zeta zeros counted with analytic
-    multiplicity. For positive rational accuracy the height bound is
+    multiplicity. Under RH, L3 establishes the qualitative convergence of
+    signed unfolded, translation-averaged factorial correlations to the
+    restricted sine-determinant correlations at each fixed order.
+    Separately, the specified rational tensor probes of orders two
+    through four admit computable finite-height error thresholds in the
+    dyadic physical-height formulation. For positive rational accuracy the height bound is
     computable and uniform over the allowed real separation parameters.
     With an additional density-one condition on consecutive gaps, the
     arithmetic conclusions include density-one simplicity and control of
@@ -34,8 +39,10 @@ sources:
     license: CC-BY-4.0
     note: >-
       The archival record covers the paper, supplement and proof distribution.
-      The source license here refers to the author's manuscript. The proof
-      code and upstream components have separate terms.
+      The source license here refers to the separately published author's
+      manuscript, not included in the submission snapshot. The project
+      license covers all included author-owned licensable material; upstream
+      components retain their original terms.
 
   - title: The alternative hypothesis for zeros of the Riemann zeta-function
     authors:
@@ -51,6 +58,38 @@ sources:
       Source of the pair hypotheses used for comparison in the Work 2
       application. The implications to the consecutive-gap condition
       are taken from the Work 2 paper.
+
+  - title: Higher correlations and the alternative hypothesis
+    authors: ["Jeffrey C. Lagarias", "Brad Rodgers"]
+    id: "https://doi.org/10.1093/qmathj/haz043"
+    type: paper
+    relationship: background
+    location: "Theorem 4.7, randomly translated half-integer discrete sine process"
+    note: >-
+      The authors construct a simple half-lattice process matching the
+      restricted sine correlations at all orders. T1 instead proves
+      finite-order simplicity and reduced pair measure rigidity for
+      arbitrary processes under its hypotheses. P1 gives a nonsimple
+      example through order three; C2 gives simplicity through order
+      three with ergodicity and the stated third moments. No uniqueness
+      of the full process law or exclusion of AH is claimed.
+
+  - title: Zeros of principal L-functions and random matrix theory
+    authors: ["Zeev Rudnick", "Peter Sarnak"]
+    id: "https://doi.org/10.1215/S0012-7094-96-08115-6"
+    type: paper
+    relationship: background
+    location: "Restricted-support higher correlations, zeta specialization"
+    note: >-
+      Classical qualitative correlation asymptotics. L3 recovers the
+      restricted sine limit under RH in the signed unfolded coordinates
+      and translation average used by the stationary-process argument.
+      The qualitative asymptotics are not claimed as new. TensorAccuracy
+      supplies computable finite-height error thresholds only for the
+      specified rational tensor probes of orders two through four;
+      C1Effective supplies a uniform unfolded-height threshold for
+      positive rational tolerance. These are distinct from the
+      qualitative all-orders statement.
 
 related_formalizations:
   - id: "https://github.com/cheolminkimresearch86/half-lattice-rigidity/tree/c0d12a27d91376a8c1851b61a2c43a5083df6793"

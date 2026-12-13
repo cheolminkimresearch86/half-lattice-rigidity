@@ -13,8 +13,8 @@ identifiers:
 repository-code: "https://github.com/cheolminkimresearch86/half-lattice-rigidity"
 url: "https://github.com/cheolminkimresearch86/half-lattice-rigidity"
 license: Apache-2.0
-license-url: "https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/main/LICENSE.md"
-abstract: "Distribution of the unchanged v1.0.1 mathematical manuscript, source restoration kit, and formal-verification evidence including W18-R9. The software license applies to author-owned code; the paper and author-owned documentation are CC BY 4.0."
+license-url: "https://github.com/cheolminkimresearch86/half-lattice-rigidity/blob/palomar/v1.0.1-r2/LICENSE"
+abstract: "Palomar submission snapshot of the Lean formalization accompanying the v1.0.1 paper. All included author-owned licensable material, including documentation, is provided under Apache-2.0. Third-party terms are preserved. The separately published manuscript and original archival distribution retain their existing licenses."
 keywords:
   - Riemann zeta function
   - point processes

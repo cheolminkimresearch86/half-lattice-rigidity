@@ -1,21 +1,34 @@
-# License scope for distribution v1.0.1
+# License of the Palomar submission snapshot
 
-Copyright 2026 Cheolmin Kim, for the author's licensable contributions only.
+Copyright 2026 Cheolmin Kim, to the extent of rights actually held.
 
-| Material | License |
-|---|---|
-| Author-owned original Lean proof code and reproduction programs (including those enclosed in the frozen source archives) | [Apache License, Version 2.0](LICENSES/Apache-2.0.txt) (SPDX: Apache-2.0) |
-| Author-owned manuscript, supplementary manuscript and explanatory documentation, including author-owned portions enclosed in the frozen archives | [Creative Commons Attribution 4.0 International](LICENSES/CC-BY-4.0.txt) (SPDX: CC-BY-4.0) |
-| Upstream code, dependency notices, third-party contributions, prior works, and material with its own license | Existing license and attribution; no new license is granted by this release |
+**SPDX: Apache-2.0**
 
-The grants above apply only to rights actually held by the author. They do not claim ownership of mathematical facts, third-party material, third-party numerical input, or AI-generated material beyond any rights the author actually holds. Preserve original upstream copyright and attribution, license files, change notices and required acknowledgments. The distribution does not relicense third-party works. Earlier private-stage statements in the unchanged historical archives are preserved as provenance; this document states the scope of the present author-authorized distribution.
+The repository-root LICENSE and project.license in formalization.yaml both
+identify Apache-2.0. By the author's authorization, **all author-owned
+licensable material included in this submission snapshot** is available under
+the Apache License, Version 2.0, including original proof code, scripts,
+explanatory documentation, metadata and author-owned portions of retained
+historical records and attribution documents. This grant applies to the
+submitted snapshot, not to third-party material.
 
-Official texts: https://www.apache.org/licenses/LICENSE-2.0 and https://creativecommons.org/licenses/by/4.0/legalcode .
+The separately published manuscript, supplement, LaTeX sources, original
+mixed-license distribution and historical verification archives are not
+included in this snapshot. Their existing licenses and previous grants remain
+unchanged. They are available at https://doi.org/10.5281/zenodo.25139613 and the
+[immutable original release](https://github.com/cheolminkimresearch86/half-lattice-rigidity/tree/c0d12a27d91376a8c1851b61a2c43a5083df6793).
+The CC-BY-4.0 texts and references in retained upstream and historical notices
+document existing terms and provenance; they do not restrict the Apache-2.0
+grant for included author-owned licensable contributions. Where earlier
+author-owned documentation has also been offered under CC BY 4.0, those
+permissions remain available; this snapshot's Apache-2.0 grant covers such
+included author-owned material as well.
 
-## Registration branch
+Third-party copyright, applicable license terms, attribution and modification
+notices remain intact. No grant is made over third-party works, numerical
+input, mathematical facts or AI-generated content beyond rights actually held.
+See [NOTICE.md](NOTICE.md), [LICENSES/](LICENSES/), and the upstream license
+and notice files in source-kit/. Nothing in this declaration changes the
+terms of external cited papers or dependencies.
 
-The repository-root `LICENSE` reproduces the software license in
-`LICENSES/Apache-2.0.txt`. The SPDX identifier in `formalization.yaml` refers
-to the formalization code. The software designation does not change the
-terms for manuscripts, documentation or third-party material. See
-[NOTICE.md](NOTICE.md) for attribution and the history of upstream ports.
+Apache License 2.0: https://www.apache.org/licenses/LICENSE-2.0

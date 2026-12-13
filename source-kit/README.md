@@ -3,14 +3,12 @@
 Use the [root project](../README.md) for the comparison. The project draws its
 sources from this directory. Legacy sources now use Lean modules and public
 imports. The two signed-zero equivalence files expose supporting declarations
-needed by their transparent definitions. The upstream notice wrappers are kept
-alongside compilable source files. The project uses the root Lake configuration
-and manifest. The historical audit scripts and documentation refer to the
-archived layout.
+needed by their transparent definitions. Upstream notice wrappers are retained
+alongside compilable source files. Use the root Lake configuration and manifest.
 
-For the unmodified source, reconstruct the original distribution with
-`python3 assemble_release.py --extract release-v1.0.1` at repository root,
-then run `python3 scripts/restore_release.py ../work2-restored` inside the
-extracted directory. See [license scope](../LICENSING_SCOPE.md),
+The historical audit scripts and documentation refer to the archived layout.
+For the original unchanged source, consult the [frozen distribution](https://github.com/cheolminkimresearch86/half-lattice-rigidity/tree/c0d12a27d91376a8c1851b61a2c43a5083df6793)
+or the [Zenodo deposit](https://doi.org/10.5281/zenodo.25139613). The original restoration package is intentionally
+not included in this submission. See [license scope](../LICENSING_SCOPE.md),
 [notices](../verification/w18r/PORT_NOTICES.tsv) and
-[original verification scope](../VERIFICATION.md).
+[historical verification scope](../VERIFICATION.md).

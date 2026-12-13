@@ -19,6 +19,12 @@ Take a locally finite counting process on the real line, stationary under all tr
 | L1 | On the half-lattice, the third moment and order-three agreement force occupation at most two at every site almost surely. A double site excludes all opposite-parity sites. |
 | L2 | With fourth moments and agreement at orders 2–4, a weighted factorial pair average converges in $L^2$ to the integral of $f(1-S^2)$. The real Schwartz window is nonnegative, has mass one and bounded Fourier support. The even real Schwartz test $f$ has Fourier support strictly inside $(-1/2,1/2)$. |
 
+### Relation to prior work
+
+[Lagarias and Rodgers, *Higher correlations and the alternative hypothesis* (2020)](https://doi.org/10.1093/qmathj/haz043) construct a simple, randomly translated half-integer discrete sine process that matches the restricted sine-process correlations at all orders. This establishes compatibility of half-integer spacing with the known restricted correlations. T1 asks the converse finite-order rigidity question for arbitrary stationary unit-intensity half-lattice counting processes, allowing coincident occurrences and assuming the stated local fourth moments. It forces almost-sure simplicity and fixes the reduced pair measure, not the entire process law. P1 gives a nonsimple nonergodic example matching through order three with ordered collision intensity 1/16; C2 shows that orders two and three suffice for simplicity with ergodicity and finite local third moments. The example therefore shows sharpness of the order-four sufficient condition in the general class, not in the ergodic subclass. These claims do not rule out the Alternative Hypothesis.
+
+[Rudnick and Sarnak, *Zeros of principal L-functions and random matrix theory* (1996)](https://doi.org/10.1215/S0012-7094-96-08115-6) establish the classical restricted-support higher-correlation asymptotics. L3 recovers their qualitative sine-determinant limit for zeta zeros in the signed unfolded coordinates and translation average used in this development, under RH, at each fixed order. The signed unfolding and translation averaging reformulate the classical limit for the stationary-process transfer; the qualitative correlation asymptotics themselves are not claimed as new. Separately, TensorAccuracy (supplement S1) supplies a computable finite-height error threshold for the specified rational modulated tensor probes of orders two through four, using the physical dyadic average at scale log(T)/(2π). C1Effective (S2) gives the computable unfolded-height threshold uniform in the short-gap radius for positive rational tolerance. The effective tensor bound is not a rate for arbitrary Schwartz tests or all orders of L3.
+
 ### Arithmetic and effective bounds
 
 All seven targets here assume RH. Zero labels include analytic multiplicity. The six catalogue-based claims assert existence of the ordered enumeration and apply to every such enumeration. They keep positive heights up to one available as partners. TensorAccuracy labels zeros directly in the critical strip. Put $\phi(t)=t\log\lvert t\rvert/(2\pi)$ and $y_i=\phi(\gamma_i)$. For the short and defect densities count ordered pairs of distinct labels divided by $V$, anchoring $0<y_i\le V$ and allowing partners at all positive physical heights. The short window is $\lvert y_j-y_i\rvert\le d$. The defect window uses the two displacement tests in T2.
@@ -39,7 +45,7 @@ The two Challenge definition holes are natural-valued functions. The Solution su
 
 ### Evidence and scope
 
-The v1.0.1 distribution records the earlier Lean checks, independent replays on selected declarations and the W18-R9 extension. Its 115 mapped entries include definitions. Those results predate the module port and cannot establish Comparator acceptance of this branch. The [source and automation disclosures](formalization.yaml) distinguish AI assistance in proving, checking and writing from the two AI critiques of an earlier manuscript. No human peer review, third-party reproduction or priority claim is implied. The author-owned code is Apache-2.0 and the author-owned paper and explanatory documents are CC BY 4.0. See [license scope](LICENSING_SCOPE.md) and [upstream credits](NOTICE.md).
+The v1.0.1 distribution records the earlier Lean checks, independent replays on selected declarations and the W18-R9 extension. Its 115 mapped entries include definitions. Those results predate the module port and cannot establish Comparator acceptance of this branch. The [source and automation disclosures](formalization.yaml) distinguish AI assistance in proving, checking and writing from the two AI critiques of an earlier manuscript. No human peer review, third-party reproduction or priority claim is implied. All author-owned licensable material included in this submission snapshot, including code and explanatory documentation, is provided under Apache-2.0. The separately published paper and original mixed-license release are not included here and retain their existing terms. See [license scope](LICENSING_SCOPE.md) and [upstream credits](NOTICE.md).
 
 
 ### Reproduce the registration targets
@@ -64,57 +70,13 @@ to `Work2.Arithmetic.GapCondition` is `Work2.W16.Arith.gap_iff` at the actual en
 The order isomorphism and finite prefixes in `Catalogue` provide only indexing.
 The proofs construct the catalogue under RH and prove its uniqueness.
 
-The following release notes concern the original distribution. To inspect
-the original sources byte for byte, use its separate restoration commands.
-
-## Archived v1.0.1 release
-
-First public distribution of the unchanged mathematical manuscript, effectivity supplement, frozen Lean source and reproducibility records, including the W18-R9 independent-coverage addendum.
-
-## Mathematical scope
-
-The paper proves finite-order rigidity for stationary half-lattice point processes, a nonsimple three-order example, an ergodic refinement, and quantitative stability. Arithmetic transfer and effective thresholds assume RH where stated. The density-one essential-simplicity conclusion additionally assumes the stated gap condition (or ordinary AH-Pairs, which supplies that condition). Neither RH nor the simplicity of every zeta zero is proved. Numerical constants are not optimized.
-
-## Citation and archival record
+## Paper, archival release and historical verification
 
 Kim, C. (2026). *Half-Lattice Rigidity and a Stability Criterion for the Zeros of the Riemann Zeta Function* (v1.0.1). Zenodo. [10.5281/zenodo.25139613](https://doi.org/10.5281/zenodo.25139613).
 
-- [Zenodo record](https://zenodo.org/records/25139613)
-- [Concept DOI (all versions)](https://doi.org/10.5281/zenodo.25139612)
-- [Immutable v1.0.1 GitHub snapshot](https://github.com/cheolminkimresearch86/half-lattice-rigidity/tree/c0d12a27d91376a8c1851b61a2c43a5083df6793)
+- [Zenodo record and original complete distribution](https://doi.org/10.5281/zenodo.25139613)
+- [Immutable original GitHub release snapshot](https://github.com/cheolminkimresearch86/half-lattice-rigidity/tree/c0d12a27d91376a8c1851b61a2c43a5083df6793)
+- [Historical verification scope](VERIFICATION.md)
 
-The archival record includes the paper, supplement, and complete distribution ZIP. Subsequent citation metadata commits do not change that frozen mathematical release.
+The paper PDFs, LaTeX sources, original archives and split release bytes, and archived verification reports are deliberately not bundled in this registration snapshot. They remain available in the original archival record and frozen GitHub commit under their existing terms. The submitted Lean module port, Challenge and Solution, pinned build configuration, and third-party license and notice files are retained. See LICENSING_SCOPE.md for the grant applying to this snapshot.
 
-## Download
-
-- [Manuscript PDF (26 pages)](paper/manuscript.pdf)
-- [Effectivity supplement PDF (16 pages)](paper/supplementary_material.pdf)
-- [LaTeX source and bibliography](paper/)
-- [Lean module port](source-kit/) — submission sources and upstream notices.
-- [Original manuscript archive](archives/RH_Work2_W18R_Final_Manuscript_v1.0.1_20261212.zip)
-- [Theorem–declaration map](verification/w18r/FINAL_THEOREM_DECLARATION_MAP.md)
-- [Complete mapped coverage](verification/r9/COVERAGE_115.csv)
-- [Verification scope](VERIFICATION.md)
-- [Citation](CITATION.cff)
-- [Complete frozen distribution checksum](RELEASE_SHA256.txt)
-
-The complete original 22,812,792-byte distribution is stored as 20 consecutive binary parts under [release-parts/](release-parts/). This transport layout preserves the original ZIP byte for byte. It is not a GitHub Release asset.
-
-## Restore the archived release
-
-Clone this repository or download its GitHub-generated source archive and extract it. With Python 3.11 or later, run:
-
-```sh
-python3 assemble_release.py --extract release-v1.0.1
-cd release-v1.0.1
-python3 scripts/verify_release.py
-python3 scripts/restore_release.py ../work2-restored
-```
-
-The first command reconstructs the exact original ZIP and verifies every transport part and the complete SHA-256. The second checks the original 64-file manifest, all three archived manifests and unchanged paper copies. The third restores the exact W17 source kit. Follow the included QUICKSTART.md and the restored guides for the pinned Lean 4.36.0 environment and W17/R9 kernel runs. These integrity checks are not a new kernel verification. The two large proof streams are excluded and can be regenerated with the archived workflows.
-
-The recorded W17 and R9 exports cover all 115 specified manuscript-mapped declarations (66 theorems, 49 definitions), including 82 explicit export targets. See VERIFICATION.md for the precise scope, assumptions, and limitations. No independent human reproduction or journal acceptance is claimed.
-
-## License
-
-Author-owned licensable proof code and reproduction programs: Apache-2.0. Author-owned licensable paper and explanatory documentation: CC BY 4.0. Third-party materials retain their original licenses and notices. See [license scope](LICENSING_SCOPE.md) and the license texts and notices inside the reconstructed distribution.

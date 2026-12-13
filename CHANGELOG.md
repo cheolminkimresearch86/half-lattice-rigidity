@@ -1,12 +1,7 @@
-# Changelog
+# Submission revision — v1.0.1
 
-## v1.0.1 — initial public release package (2026-12-13)
-
-- Preserve the v1.0.1 final manuscript, effectivity supplement, and all original Lean proof bytes.
-- Include the separately frozen W18-R9 coverage addendum, with 115 mapped declarations covered by the two checked exports.
-- Declare author-owned code Apache-2.0 and author-owned manuscript and explanatory materials CC BY 4.0, with upstream notices preserved.
-- Supply source-restoration instructions, citation metadata and a release-level checksum inventory.
-- Exclude separate private work directories and both raw common proof-data ZIPs.
-- Historical evidence archives remain byte-identical. No new proof claim, theorem change or new kernel run is implied by this release packaging.
-
-The release package was reconstructed from the identified frozen research inputs. No earlier public release is asserted.
+- Keep the v1.0.1 mathematical release and its archival DOI unchanged.
+- Align the submission's root Apache-2.0 license with all included author-owned licensable material; retain third-party terms and notices.
+- Omit the separately published manuscript and original mixed-license archive from this submission snapshot; link to the immutable original instead.
+- Explain the relation to Lagarias–Rodgers and Rudnick–Sarnak; include the qualitative restricted correlation limit and specific effective tensor thresholds in the project description.
+- No change to Lean sources, Comparator targets, permitted axioms or pinned build inputs. A new external mechanical check is required for this commit.
