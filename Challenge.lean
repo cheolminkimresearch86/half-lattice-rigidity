@@ -1,6 +1,7 @@
 module
 
 public import Mathlib.Analysis.Analytic.Order
+public import Mathlib.Analysis.CStarAlgebra.Classes
 public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
 public import Mathlib.Analysis.Fourier.FourierTransform
 public import Mathlib.Analysis.SpecialFunctions.SmoothTransition
@@ -72,7 +73,7 @@ end
 noncomputable section
 open MeasureTheory Set Filter
 open scoped Topology FourierTransform ENNReal
-namespace Work2.W16.Process
+namespace Work2.Palomar.Process
 open Model (Config)
 
 /-- The normalized sine kernel with continuous extension one at zero. -/
@@ -94,10 +95,17 @@ def halfTranslate (C : Config) : Prop :=
 def noRepeats (C : Config) : Prop :=
   Function.Injective (fun l : (x : ℝ) × Fin (C.mult x) => l.1)
 
+/-- Associativity of the usual extended nonnegative real action. -/
+theorem weightTower : IsScalarTower ℝ≥0∞ ℝ≥0∞ ℝ≥0∞ := IsScalarTower.right
+
+/-- A point mass with a nonnegative weight, using the standard measure action. -/
+def weightedAtom (w : ℝ≥0∞) (x : ℝ) : Measure ℝ :=
+  @SMul.smul ℝ≥0∞ (Measure ℝ) (@Measure.instSMul ℝ ℝ≥0∞ _ _ weightTower) w (Measure.dirac x)
+
 /-- The predicted reduced pair measure, with one self-pair atom at zero. -/
 def pairLaw : Measure ℝ :=
   Measure.dirac 0 + Measure.sum fun j : ℤ =>
-    ENNReal.ofReal ((1-S ((j : ℝ)/2)^2)/2) • Measure.dirac ((j : ℝ)/2)
+    weightedAtom (ENNReal.ofReal ((1-S ((j : ℝ)/2)^2)/2)) ((j : ℝ)/2)
 
 /-- Displacements of magnitude at most M and distance at least δ from the half-integers. -/
 def defectWindow (M δ : ℝ) : Set ℝ :=
@@ -150,7 +158,7 @@ def site (C : Config) (j : ℤ) : ℕ :=
 def pairAverage (w f : SchwartzMap ℝ ℂ) (L : ℝ) (C : Config) : ℝ :=
   ((∑' l : Fin 2 ↪ C.Label, w ((l 0).1 / L) * f ((l 1).1 - (l 0).1)) / (L : ℂ)).re
 
-end Work2.W16.Process
+end Work2.Palomar.Process
 end
 
 noncomputable section
@@ -158,7 +166,7 @@ open MeasureTheory Set Filter
 open scoped Topology FourierTransform ENNReal
 namespace Work2.Palomar
 open Model (Config)
-open W16.Process
+open Work2.Palomar.Process
 
 /-- Half-lattice simplicity with the full reduced pair measure, including its diagonal. -/
 theorem T1 {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P]

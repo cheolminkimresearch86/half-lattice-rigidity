@@ -1,6 +1,7 @@
 module
 
 public import Mathlib.Analysis.Analytic.Order
+public import Mathlib.Analysis.CStarAlgebra.Classes
 public import Mathlib.Analysis.Distribution.SchwartzSpace.Basic
 public import Mathlib.Analysis.SpecialFunctions.Trigonometric.Basic
 public import Mathlib.LinearAlgebra.Matrix.Determinant.Basic
@@ -17,9 +18,88 @@ public import W16ProcessMatch
 noncomputable section
 open MeasureTheory Set Filter
 open scoped Topology FourierTransform ENNReal
+namespace Work2.Palomar.Process
+open Model (Config)
+
+def S (x : ℝ) : ℝ :=
+  if x = 0 then 1 else Real.sin (Real.pi * x) / (Real.pi * x)
+
+def band {n : ℕ} (F : SchwartzMap (Fin n → ℝ) ℂ) : Prop :=
+  let transform := fun ξ : Fin n → ℝ => ∫ x : Fin n → ℝ,
+    F x * Complex.exp (((-2 * Real.pi * ∑ i, x i * ξ i : ℝ) : ℂ) * Complex.I)
+  IsCompact (tsupport transform) ∧ ∀ ξ ∈ tsupport transform, ∑ i, |ξ i| < 2
+
+def halfTranslate (C : Config) : Prop :=
+  ∃ t : ℝ, ∀ x : ℝ, (∀ U : Set ℝ, IsOpen U → x ∈ U → 0 < C.countingMeasure U) →
+    ∃ j : ℤ, x = t + (j : ℝ)/2
+
+def noRepeats (C : Config) : Prop :=
+  Function.Injective (fun l : (x : ℝ) × Fin (C.mult x) => l.1)
+
+/-- Associativity of the usual extended nonnegative real action. -/
+theorem weightTower : IsScalarTower ℝ≥0∞ ℝ≥0∞ ℝ≥0∞ := IsScalarTower.right
+
+/-- A point mass with a nonnegative weight, using the standard measure action. -/
+def weightedAtom (w : ℝ≥0∞) (x : ℝ) : Measure ℝ :=
+  @SMul.smul ℝ≥0∞ (Measure ℝ) (@Measure.instSMul ℝ ℝ≥0∞ _ _ weightTower) w (Measure.dirac x)
+
+/-- The predicted reduced pair measure, with one self-pair atom at zero. -/
+def pairLaw : Measure ℝ :=
+  Measure.dirac 0 + Measure.sum fun j : ℤ =>
+    weightedAtom (ENNReal.ofReal ((1-S ((j : ℝ)/2)^2)/2)) ((j : ℝ)/2)
+
+def defectWindow (M δ : ℝ) : Set ℝ :=
+  {u | |u| ≤ M ∧ δ ≤ Metric.infDist u (Set.range fun j : ℤ => (j : ℝ)/2)}
+
+variable {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) (X : Ω → Config)
+
+/-- All real translates preserve the law and the mean measure is Lebesgue. -/
+def baseline : Prop :=
+  Measurable X ∧ (∀ t : ℝ, P.map X = P.map (fun ω => (X ω).translate t)) ∧
+    P.bind (fun ω => (X ω).countingMeasure) = volume
+
+def finiteMoment (k : ℕ) : Prop :=
+  ∀ A : Set ℝ, MeasurableSet A → Bornology.IsBounded A →
+    Integrable (fun ω => ((X ω).realCount A)^k) P
+
+def correlation (n : ℕ) : Prop :=
+  ∀ F : SchwartzMap (Fin n → ℝ) ℂ, band F →
+    (∫ ω, ∑' l : Fin n ↪ (X ω).Label, F (fun i => (l i).1) ∂P) =
+      ∫ x : Fin n → ℝ, F x * (Matrix.det (fun i j : Fin n => S (x i - x j)) : ℂ)
+
+def through (k : ℕ) : Prop := ∀ n : ℕ, 2 ≤ n → n ≤ k → correlation P X n
+
+def raw (A : Set ℝ) : ℝ≥0∞ := by
+  classical
+  exact ∫⁻ ω, ∑' p : (X ω).Label × (X ω).Label,
+    if p.1.1 ∈ Ico (0:ℝ) 1 ∧ p.2.1-p.1.1 ∈ A then (1 : ℝ≥0∞) else 0 ∂P
+
+def factorial (A : Set ℝ) : ℝ := by
+  classical
+  exact (∫⁻ ω, ∑' l : Fin 2 ↪ (X ω).Label,
+    if (l 0).1 ∈ Ico (0:ℝ) 1 ∧ (l 1).1-(l 0).1 ∈ A then (1 : ℝ≥0∞) else 0 ∂P).toReal
+
+def ergodicity : Prop :=
+  ∀ E : Set Config, MeasurableSet E →
+    (∀ t : ℝ, (fun C : Config => C.translate t) ⁻¹' E =ᵐ[P.map X] E) →
+    (P.map X) E = 0 ∨ (P.map X) E = 1
+
+/-- With phase in [0,1/2), each cell contains only its own potential site. -/
+def site (C : Config) (j : ℤ) : ℕ :=
+  ⌊C.realCount (Ico ((j : ℝ)/2) ((j : ℝ)/2 + 1/2))⌋₊
+
+def pairAverage (w f : SchwartzMap ℝ ℂ) (L : ℝ) (C : Config) : ℝ :=
+  ((∑' l : Fin 2 ↪ C.Label, w ((l 0).1 / L) * f ((l 1).1 - (l 0).1)) / (L : ℂ)).re
+
+end Work2.Palomar.Process
+end
+
+noncomputable section
+open MeasureTheory Set Filter
+open scoped Topology FourierTransform ENNReal
 namespace Work2.Palomar
 open Model (Config)
-open W16.Process
+open Work2.Palomar.Process
 
 /-- Half-lattice simplicity with the full reduced pair measure, including its diagonal. -/
 theorem T1 {Ω : Type*} [MeasurableSpace Ω] (P : Measure Ω) [IsProbabilityMeasure P]
