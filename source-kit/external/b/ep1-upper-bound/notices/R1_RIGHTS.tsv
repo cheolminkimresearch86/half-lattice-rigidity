@@ -1,0 +1,70 @@
+Path	SHA256	Treatment
+.gitignore	891f0279aa6ae9a9cabb869e17f16f7a674a3ebe9f9380666303d6c2660559f1	Author-owned software configuration Apache-2.0; third-party input digest is identification only
+HISTORICAL-VERIFICATION.json	d1bd833853863fff89cebb7b6b13843f339b48965d716d4b14e67429f78e9330	Author-owned explanatory record or metadata CC BY 4.0, subject to retained third-party rights
+LICENSE	cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30	Original license or attribution record; upstream terms retained; historical parent narrative is not this edition inventory
+NOTICE	9f425e72b232981614bfdfe89d1ac918403340647d3cd8934df8d8aa5aac0a0b	Author-owned explanatory record or metadata CC BY 4.0, subject to retained third-party rights
+README.md	035f7bea75148a9debed0ad29fdb700c7b197162616e0b3db9512add6cf597c3	Author-owned explanatory record or metadata CC BY 4.0, subject to retained third-party rights
+formalization-draft.yaml	135a226d47bc8f4908520ddb72aae52136329e0d8b6b7ad0bd77be8df56c3d12	Author-owned explanatory record or metadata CC BY 4.0, subject to retained third-party rights
+notices/CC-BY-4.0.txt	9ba9550ad48438d0836ddab3da480b3b69ffa0aac7b7878b5a0039e7ab429411	Original license or attribution record; upstream terms retained; historical parent narrative is not this edition inventory
+notices/DEPENDENCY-LICENSES.tsv	5640b84d3bcef37e5f2e0b60261402c59eb41c38f1cc716687f97af26c752608	Original license or attribution record; upstream terms retained; historical parent narrative is not this edition inventory
+notices/MATHLIB-LOCK.tsv	ccffbc25c8f3647e054350231d91f9a39c6df2c5cdefe93bf16b961ba672fbc5	Original license or attribution record; upstream terms retained; historical parent narrative is not this edition inventory
+notices/PARENT-THIRD_PARTY.md	2028819f1a7f6b938ea0ee9a4ebc58e61380f8d4ced466abf8a7eabc807af859	Original license or attribution record; upstream terms retained; historical parent narrative is not this edition inventory
+notices/lean-LICENSE	8b28515ffffc5c0fe2807d8ae3735b00b324d9b7ce807dd63ff6ac8922fbce7e	Original license or attribution record; upstream terms retained; historical parent narrative is not this edition inventory
+notices/mathlib-LICENSE	b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1	Original license or attribution record; upstream terms retained; historical parent narrative is not this edition inventory
+scripts/cgl/emit_fourier.py	746d78f8a26a3f950beadd1b04a334b12e2b9abe3f198f2903bf0ed2555cd04d	Author-owned software / generator configuration Apache-2.0; third-party data not licensed by this grant
+scripts/cgl/exact_cgl.py	58ba4d3f4ee98e6814095a8a335e4ffe1abbfa30129bf569f616bd068f7366c5	Author-owned software / generator configuration Apache-2.0; third-party data not licensed by this grant
+scripts/cgl/lean_cgl.py	ea2107dec3ba8446692cd03e40787c676b7e37c1b08f0a544c26fe0932983ccb	Author-owned software / generator configuration Apache-2.0; third-party data not licensed by this grant
+scripts/cgl/output-sha256.json	4f5dc7cc93a84828ed54689a31008cb8075069ef1af5ba6db13c4b1595fa4f60	Author-owned software / generator configuration Apache-2.0; third-party data not licensed by this grant
+scripts/cgl/split.py	0c253043ba418b8816f694462e3208b4d80bbba7466e2e704f82845d56ef7060	Author-owned software / generator configuration Apache-2.0; third-party data not licensed by this grant
+scripts/cgl/templates/W10CGLIntegralBound.in	7406527bdc69a0ae80821bc460cc9d631f931fbfb5188f3d12658c63598aafce	Author-owned software / generator configuration Apache-2.0; third-party data not licensed by this grant
+scripts/cgl/templates/W10CGLMomentData.in	92e4acc44b32656c7b64f8b7066a4ef02e7bd62658ae4829d4a9795266be497f	Author-owned software / generator configuration Apache-2.0; third-party data not licensed by this grant
+scripts/cgl/templates/W10CGLPencil.in	52cfa5a1fa79fe1089f3d8b12379b67451513b91efa968d03ac34c33837271f2	Author-owned software / generator configuration Apache-2.0; third-party data not licensed by this grant
+scripts/prepare_cgl.py	c91a7e16d375e2a988dc380a647abe728c8c3a4ec5778377a8bb6ccd21ad0cb0	Author-owned software / generator configuration Apache-2.0; third-party data not licensed by this grant
+scripts/replay_local.py	a8f068dde6115c78e8290a0e57510d9701e379e25a08d0ad1b48a23aa8b76a15	Author-owned software / generator configuration Apache-2.0; third-party data not licensed by this grant
+scripts/verify_frozen.py	f1b0ad6b98645c2d5f9871070090a72847a2e98df19a6331a4c46e68d48f2f36	Author-owned software / generator configuration Apache-2.0; third-party data not licensed by this grant
+source/Challenge.lean	bfc3c2d111ac420ab6fc5a0bd4ccaf348b8c36c0ede64dc7c12cf2be5e8349fe	Review adapter or changed source; author-owned code only Apache-2.0, preserve any port notices
+source/EP1UpperPublic.lean	91f117542fd46d368e13b1519fe2a005ef9c5b6b43e5340b5a9bc09d8f310fe5	Review adapter or changed source; author-owned code only Apache-2.0, preserve any port notices
+source/SHA256SUMS	5809ff7cc2320823de2442f41f997c74cc9fed2511d866a77f91254b90a55013	Author-owned software configuration Apache-2.0; third-party input digest is identification only
+source/Solution.lean	6a639b05a0a4edfe51fd598b65fe83bfca6c083834705aa8161c8152cd92273d	Review adapter or changed source; author-owned code only Apache-2.0, preserve any port notices
+source/W10CGLActualFourier.lean	c70f6d13e8ab78b15fa08ab60bd6fc4a5487cc0a427d7cab811e7a61d78ae37b	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLGramFourier.lean	ebec73a03dbba7970b9bb27065749314ded3ef42c0159946119ec6c33e788c6f	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLMatrixFourier.lean	5bf496c77de99f0e793d70ddf4379e64f66b05e05eef19c8ddcc73bf1e0e7b50	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLMomentIntegral.lean	f5984ea8045345d6a6c93139090fb28d568f7c05cd559cf5994028676bc316e1	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLNorm.lean	bec34adb6066da463fbfba1609e41b63d91f63f74918ea903e9882fc9fbfb607	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLNormalizedForm.lean	7d4017246aa52b55b4ce9dac5128d60f439f80c1bbf167920c5083ae69b67997	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLPhysicalIdentity.lean	1af4873ee629aac3339397493283e88921c8f613fbb5d425347783c2e2e425c5	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLRealSigns.lean	22a41ad333dda113b4ae7815bd829ad60f6094121acb2cc246ba80480bff4009	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLSchwartz.lean	6d8e2e88bb7a31164d93041ef2c292b7c9868f810295ca82f17d4055741b0223	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLSignProfile.lean	bf1f14dea9f9b1efed244295b615807ede96ddba6172b7b9d81975d10a5604c0	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLSlackIdentity.lean	0fb45d1aafa3b838e6728e42d82d51f98590483e87b26d7a3826c4ee67c3a246	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLStrictCost.lean	34355e0130694a7be928e26c2140bf250c73345de3e73965a463f9a442765ab0	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLUpper.lean	e04c7d44cbfb157bde48ee8a4f0497a598f38b375a67604a4b5232910e074057	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLWave.lean	4c161418be486d967a27d9006ab30e23bbf6ab98ef53f170b2073a547becf643	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLWitness.lean	68d2676e61bc4369cfa02b67ef14c9f1d41c43a781a6b73c11b2533e5b5a2ab0	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10CGLWitnessIntegrability.lean	6c59247a57f310bfda3649cdc4b55d368deb6c1f5c629c39ae16169a0e5d9fb4	Apache-2.0 | Project Lean code using locally regenerated CGL modules
+source/W10EPApprox.lean	0fd2ed51430338295a8195c64afe23734eb8e832aa641184b6c0ff9e8b5a2911	Apache-2.0 | Project Lean code
+source/W10EPBandCost.lean	05f50d2a8314a74690eaef88053f307e4c526557d88232ece2d75de0fffb129b	Apache-2.0 | Project Lean code
+source/W10EPDensity.lean	9f752648794739e24f9d258831892c4ae4fd68ea675a4faafa1a28f5af463e6f	Apache-2.0 | Project Lean code
+source/W10EPFirstStage.lean	4cb491ad410cdf1f3e8dba0fa31193d138562ad76d38c247d263031f3a47e004	Apache-2.0 | Project Lean code
+source/W10EPFourCore.lean	95f4f7d698762b5c37217a610ac273db6851cd092d317de9145645a3186331c1	Apache-2.0 | Project Lean code
+source/W10EPInfimum.lean	4a4c4350390390629f17ddfac72c9df3476f74ff6d45841d430f97daf957ced3	Apache-2.0 | Project Lean code
+source/W10EPKernels.lean	105fb420370c555e5def4a59ff8d80ca211e2cb11810f9829b1f19b4760ef205	Apache-2.0 | Project Lean code
+source/W10EPSecondCost.lean	0679fef607eb1c339b2508c06a8c54c7a0bfcc187becfa3b4a040df54240ba3c	Apache-2.0 | Project Lean code
+source/W10EPWitnessFourier.lean	78c73a41dc7ef0b1ddf8dd3a71a74a05f8532e487551546871161b6c58557310	Apache-2.0 | Project Lean code
+source/W8Bernstein.lean	249bad57eb7b4eb80178d3b1af642a1c786afaacd08bf03e320154893b84d9d2	Apache-2.0 | Project Lean code
+source/W8BernsteinCheck.lean	a4d9807bce515dce144ef69c44d099704740ce82e5606ef755f91be5f13e2762	Apache-2.0 | Project Lean code
+source/W8Cost.lean	897b56c78163dc2167076a30cb25737918240112a7ed933dcb548bcd58dfecee	Apache-2.0 | Project Lean code
+source/W8CostMachin.lean	2c6bd16e12a425463954550970c9b9d7275dd549afd0bf2820c57222b577cfbe	Apache-2.0 | Project Lean code
+source/W8CostPrimitive.lean	ee0495a4c3951f8dd2f11bbe2ba769e3ee1a650b83c0219262c35ea9bc907810	Apache-2.0 | Project Lean code
+source/W8GaussianData.lean	51ac8f63768c5469c8eab779d3b8ed4667b8c9ff66af0c133ee396f88020386b	Apache-2.0 | Project proof code with embedded certificate or arithmetic
+source/W8GaussianFourier.lean	e9ec965323e1ac2ffbe7d5e9d65ae2197addbff9a922ec6a560d906f436eb517	Apache-2.0 | Project Lean code
+source/W8GaussianHorner.lean	c5b29f3c3ce9054c8c414428705c1fcfb6f38d1ba7fe42fd3dade7d1820c1d55	Apache-2.0 | Project Lean code
+source/W8GaussianProfile.lean	7520c95c0c778c9f3862520518c4e5939089ad7a9305523a2f2670bd8d6d5fbe	Apache-2.0 | Project Lean code
+source/comparator.json	490c94a59eaefdf01c7610438b65b12fa27b7c15bd90108e270dcc83371e1645	Historical machine-readable build configuration / manifest; author-owned code Apache-2.0; retain upstream terms
+source/direct-public.json	ef30c60ff44cbb62db99eef6bc91ce19e42148f9318e2fa9e8c3dbf29cd58877	Historical machine-readable build configuration / manifest; author-owned code Apache-2.0; retain upstream terms
+source/lake-manifest.json	2393cccb2af0bc850e477b565c016a313f5b328725638fb22d758e943f542adb	Historical machine-readable build configuration / manifest; author-owned code Apache-2.0; retain upstream terms
+source/lakefile.toml	cce2d71d7790875a8759329054b7e0c5e768c0680685c527a7880041529c81b3	Historical machine-readable build configuration / manifest; author-owned code Apache-2.0; retain upstream terms
+source/lean-toolchain	582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a	Historical machine-readable build configuration / manifest; author-owned code Apache-2.0; retain upstream terms
+source/proof-graph.json	19b0f49f546eb5a8705c1c7dde4c7238fb421ce1f4efa06f9d4887613d6811dc	Historical machine-readable build configuration / manifest; author-owned code Apache-2.0; retain upstream terms
+RIGHTS.tsv	SELF	Author-owned explanatory metadata CC BY 4.0
+SHA256SUMS	SELF	Checksum manifest; no change to underlying rights

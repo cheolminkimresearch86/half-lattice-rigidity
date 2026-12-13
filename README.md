@@ -13,6 +13,7 @@ The paper proves finite-order rigidity for stationary half-lattice point process
 - [Manuscript PDF (26 pages)](paper/manuscript.pdf)
 - [Effectivity supplement PDF (16 pages)](paper/supplementary_material.pdf)
 - [LaTeX source and bibliography](paper/)
+- [Lean source browsing mirror](source-kit/) — exact source files and upstream notices; restore the full distribution before building.
 - [Original manuscript archive](archives/RH_Work2_W18R_Final_Manuscript_v1.0.1_20261212.zip)
 - [Theorem–declaration map](verification/w18r/FINAL_THEOREM_DECLARATION_MAP.md)
 - [Complete mapped coverage](verification/r9/COVERAGE_115.csv)

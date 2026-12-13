@@ -1,0 +1,104 @@
+name = "EP1Proof"
+version = "0.1.0"
+defaultTargets = ["Challenge", "Solution"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "EP1Proof"
+roots = [
+  "EP1UpperPublic",
+  "W10CGLActualFourier",
+  "W10CGLData",
+  "W10CGLFourier",
+  "W10CGLGram",
+  "W10CGLGramFourier",
+  "W10CGLIntegralBound",
+  "W10CGLMatrixFourier",
+  "W10CGLMomentData",
+  "W10CGLMomentIntegral",
+  "W10CGLNorm",
+  "W10CGLNormalizedForm",
+  "W10CGLPencil",
+  "W10CGLPhysicalIdentity",
+  "W10CGLRealSigns",
+  "W10CGLSchwartz",
+  "W10CGLSignP",
+  "W10CGLSignPCells00",
+  "W10CGLSignPCells01",
+  "W10CGLSignPCells02",
+  "W10CGLSignPCells03",
+  "W10CGLSignPCells04",
+  "W10CGLSignPCells05",
+  "W10CGLSignPCells06",
+  "W10CGLSignPCells07",
+  "W10CGLSignPCells08",
+  "W10CGLSignPCells09",
+  "W10CGLSignPCells10",
+  "W10CGLSignPCells11",
+  "W10CGLSignPCells12",
+  "W10CGLSignProfile",
+  "W10CGLSignQL",
+  "W10CGLSignQLCells00",
+  "W10CGLSignQLCells01",
+  "W10CGLSignQLCells02",
+  "W10CGLSignQLCells03",
+  "W10CGLSignQLCells04",
+  "W10CGLSignQLCells05",
+  "W10CGLSignQLCells06",
+  "W10CGLSignQLCells07",
+  "W10CGLSignQLCells08",
+  "W10CGLSignQLCells09",
+  "W10CGLSignQLCells10",
+  "W10CGLSignQLCells11",
+  "W10CGLSignQU",
+  "W10CGLSignQUCells00",
+  "W10CGLSignQUCells01",
+  "W10CGLSignQUCells02",
+  "W10CGLSignQUCells03",
+  "W10CGLSignQUCells04",
+  "W10CGLSignQUCells05",
+  "W10CGLSignQUCells06",
+  "W10CGLSignQUCells07",
+  "W10CGLSignQUCells08",
+  "W10CGLSignQUCells09",
+  "W10CGLSignQUCells10",
+  "W10CGLSignQUCells11",
+  "W10CGLSlack",
+  "W10CGLSlackIdentity",
+  "W10CGLSourceCheck",
+  "W10CGLStrictCost",
+  "W10CGLUpper",
+  "W10CGLWave",
+  "W10CGLWitness",
+  "W10CGLWitnessIntegrability",
+  "W10EPApprox",
+  "W10EPBandCost",
+  "W10EPDensity",
+  "W10EPFirstStage",
+  "W10EPFourCore",
+  "W10EPInfimum",
+  "W10EPKernels",
+  "W10EPSecondCost",
+  "W10EPWitnessFourier",
+  "W8Bernstein",
+  "W8BernsteinCheck",
+  "W8Cost",
+  "W8CostMachin",
+  "W8CostPrimitive",
+  "W8GaussianData",
+  "W8GaussianFourier",
+  "W8GaussianHorner",
+  "W8GaussianProfile"
+]
+
+[[lean_lib]]
+name = "Challenge"
+roots = ["Challenge"]
+
+[[lean_lib]]
+name = "Solution"
+roots = ["Solution"]
