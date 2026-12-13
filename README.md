@@ -1,34 +1,37 @@
 # Half-Lattice Rigidity and a Stability Criterion for the Zeros of the Riemann Zeta Function
 
-**Cheolmin Kim — v1.0.1, December 2026**
+**Cheolmin Kim — v1.0.1 (December 2026)**
 
-This repository is the release home of the v1.0.1 manuscript, its effectivity supplement, and the associated Lean formal-verification and reproducibility materials, including the W18-R9 coverage addendum.
+First public distribution of the unchanged mathematical manuscript, effectivity supplement, frozen Lean source and reproducibility records, including the W18-R9 independent-coverage addendum.
 
 ## Mathematical scope
 
-The paper establishes finite-order rigidity for stationary half-lattice point processes, a nonsimple example matching correlations through order three, an ergodic refinement, and quantitative stability. Its arithmetic transfer and effective thresholds assume RH where stated. The density-one essential-simplicity conclusion additionally assumes the stated gap condition (or ordinary AH-Pairs, which supplies that condition). Neither RH nor the simplicity of every zeta zero is proved. The constants are not optimized.
+The paper proves finite-order rigidity for stationary half-lattice point processes, a nonsimple three-order example, an ergodic refinement, and quantitative stability. Arithmetic transfer and effective thresholds assume RH where stated. The density-one essential-simplicity conclusion additionally assumes the stated gap condition (or ordinary AH-Pairs, which supplies that condition). Neither RH nor the simplicity of every zeta zero is proved. Numerical constants are not optimized.
 
-## Download and reproduce
+## Download
 
-The complete distribution is prepared as a single ZIP release asset:
+- [Manuscript and supplement with TeX sources](archives/RH_Work2_W18R_Final_Manuscript_v1.0.1_20261212.zip)
+- [Verification scope](VERIFICATION.md)
+- [Citation](CITATION.cff)
+- [Complete frozen distribution checksum](RELEASE_SHA256.txt)
 
-- [GitHub Releases](https://github.com/cheolminkimresearch86/half-lattice-rigidity/releases)
-- Asset: `RH_Work2_GitHub_Release_v1.0.1_20261213.zip`
-- SHA-256: see [RELEASE_SHA256.txt](RELEASE_SHA256.txt).
+The complete original 22,812,792-byte distribution is stored as 20 consecutive binary parts under [release-parts/](release-parts/). This transport layout preserves the original ZIP byte for byte. It is not a GitHub Release asset.
 
-If the asset is not yet listed, release publication is pending. The archive contains the 26-page article, the 16-page effectivity supplement, LaTeX sources, the frozen Lean source restoration kit, verification records, and license notices. Extract the distribution before running its instructions.
+## Reproduce
+
+Clone this repository or download its GitHub-generated source archive and extract it. With Python 3.11 or later, run:
 
 ```sh
+python3 assemble_release.py --extract release-v1.0.1
+cd release-v1.0.1
 python3 scripts/verify_release.py
-python3 scripts/restore_release.py /path/to/new-workdir
+python3 scripts/restore_release.py ../work2-restored
 ```
 
-The first command checks the package's checksums; it is not a fresh kernel verification. The second restores the frozen source tree into a new directory. Follow the included QUICKSTART.md and archived build guides for the pinned Lean 4.36.0 toolchain and independent checkers. The two large raw proof streams are not redistributed in this release and can be regenerated from the archived source workflows.
+The first command reconstructs the exact original ZIP and verifies every transport part and the complete SHA-256. The second checks the original 64-file manifest, all three archived manifests and unchanged paper copies. The third restores the exact W17 source kit. Follow the included QUICKSTART.md and the restored guides for the pinned Lean 4.36.0 environment and W17/R9 kernel runs. These integrity checks are not a new kernel verification. The two large proof streams are excluded and can be regenerated with the archived workflows.
 
-## Verification
+The recorded W17 and R9 exports cover all 115 specified manuscript-mapped declarations (66 theorems, 49 definitions), including 82 explicit export targets. See VERIFICATION.md for the precise scope, assumptions, and limitations. No independent human reproduction or journal acceptance is claimed.
 
-See [VERIFICATION.md](VERIFICATION.md) for the recorded verification scope and limitations. The union of the checked exports covers the specified 115 manuscript-mapped declarations (66 theorems and 49 definitions), with 82 explicit export targets. This is not a claim of independent human reproduction, journal acceptance, or verification of every project declaration by every checker.
+## License
 
-## Licensing and citation
-
-Author-owned original Lean code and reproduction programs: **Apache-2.0**. Author-owned manuscript and explanatory text: **CC BY 4.0**. Third-party materials retain their original terms. See [LICENSE.md](LICENSE.md) and [CITATION.cff](CITATION.cff). Full license texts and upstream notices accompany the distribution archive. No DOI is asserted until an actual deposit is registered.
+Author-owned licensable proof code and reproduction programs: Apache-2.0. Author-owned licensable paper and explanatory documentation: CC BY 4.0. Third-party materials retain their original licenses and notices. See LICENSE.md and the license texts and notices inside the reconstructed distribution. No DOI is asserted until an actual deposit is registered.

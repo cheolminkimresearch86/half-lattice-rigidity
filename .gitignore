@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.olean
+.lake/
+fresh17/
+*.ndjson
+*.ndjson.zst
+.DS_Store
+RH_Work2_GitHub_Release_v1.0.1_20261213.zip
+release-v1.0.1/

@@ -1,0 +1,3 @@
+release-parts/*.bin -text
+*.zip -text
+*.pdf -text
