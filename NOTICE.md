@@ -1,0 +1,7 @@
+# Attribution and provenance
+
+Half-Lattice Rigidity and a Stability Criterion for the Zeros of the Riemann Zeta Function — Cheolmin Kim, 2026.
+
+The proof project uses work and tools attributed in the original [third-party notices](verification/w18r/THIRD_PARTY_NOTICES.md), including the Apache-2.0 Zeta23 development (Anthropic, PBC), Salvatore Mercuri's zeta formalization, PrimeNumberTheoremAnd and Mathlib contributions. The notice-bearing archive preserves 73 explicit source-port modification notices, original headers, license texts and upstream attribution. The two earlier A/B rights documents are preserved under `LICENSES/`; the original external CGL `Z-40.txt` is not included. See the full frozen archives for exact pins and change records. No endorsement by the upstream developers, cited authors or publishers is implied.
+
+Lean, Lake, Mathlib caches and checker executables are not bundled as binaries. They retain their own licenses. For exact provenance use the source restoration route. The `paper/` files are byte-for-byte copies of the final v1.0.1 manuscript archive. The W18-R and R9 evidence ZIPs are unmodified historical records, including their existing AI review responses and execution-host paths. They are not all newly licensed as author-owned works. Separate private working directories and the two large raw proof-stream ZIPs are not copied into the release. The original archive contents have not been rewritten or redacted, so that their published checksums remain meaningful.

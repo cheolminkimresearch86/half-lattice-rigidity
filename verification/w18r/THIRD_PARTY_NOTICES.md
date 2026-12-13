@@ -1,0 +1,18 @@
+# Redistribution and attribution
+
+The source kit is a collection of separately attributed works. Keep its license files, copyright and attribution notices, change notices, and historical provenance with the sources. The package creates no new grant over third-party works and does not select a blanket license for the author's original article or code. Preparation of this private candidate is separate from the author's decision about a public host and any license for original material. This inventory is an engineering review of recorded terms, not legal advice.
+
+## Included ports
+
+* Anthropic, PBC, Zeta23 in [formal-math](https://github.com/anthropics/formal-math/tree/6bb031d7ecd6f25331359cd20e5d4333f389da9b/zeta23). Apache License 2.0. The selected tree under external/zeta436 retains LICENSE, NOTICE, the FromPNTPlus acknowledgments and upstream headers. This includes material derived from PrimeNumberTheoremAnd and Mathlib. The W11 port changed imports and compatibility proofs. Read provenance/w16/records/ZETA436_PATCH.diff alongside ZETA436.md.
+* Salvatore Mercuri, [zeta](https://github.com/smmercuri/zeta/tree/4704234df2d97563936adcaf0b89e2f8955389f9). Apache License 2.0. The four sources and LICENSE appear in external/realzeros436. See provenance/w16/records/realzeros436.patch for the change to the Euler–Maclaurin continuation file.
+* The kit uses the two existing port diffs to identify modified source files. The 72 Zeta23 paths and one Mercuri path are listed in PORT_NOTICES.tsv. Each is carried in source-kit.zip with a prominent change notice at the beginning of its .with-notice container. The enclosed payload after the separator has exactly its W17 content. restore.py checks the notices and the original hashes before materializing build inputs. Use the notice-bearing kit for distribution. The reconstructed historical ZIP is for byte comparison. The Lean proofs have not been edited to add notices.
+* Earlier EP1 and Dirichlet work is represented by audit files, attribution and lock records in external/b. Preserve the respective LICENSE, NOTICE, RIGHTS.md and notices subdirectories and the upstream restrictions in them. The historical midpoint probe external/pnt419/CentralValue.lean is outside the integrated source set. No result of a nonprincipal L-function is substituted for a zeta theorem.
+
+## External tools and packages
+
+The [Apache License 2.0](https://www.apache.org/licenses/LICENSE-2.0) addresses source redistribution and derivative notices in section 4. The license text, Zeta23 notice and selected records are also collected under licenses/. The upstream attribution for Nanoda and Con-Ron comes from the Lean Linux distribution's LICENSES. That distribution lists both under Apache 2.0. The kit does not bundle the toolchain, checker executables, an operating system, a TeX installation, or the external Lake binary cache.
+
+Mathlib, batteries, Qq, aesop, ProofWidgets, importGraph, LeanSearchClient and plausible have Apache-2.0 records. Cli uses MIT. licenses/DEPENDENCY-LICENSES.tsv is the earlier comparison inventory. For the current exact pins use port/lake-manifest.json and DEPENDENCY_PROVENANCE.md after restoration. External downloads retain their upstream terms. Lean and third-party components of the distribution have their own LICENSE and LICENSES files. No redistribution of the optional common proof stream is required to build from source.
+
+Cited articles and preprint PDFs are linked, not bundled. The manuscript PDFs use embedded Latin Modern and mathematical fonts provided through the TeX installation. No endorsement from a software project, checker author, cited researcher or publisher is implied.

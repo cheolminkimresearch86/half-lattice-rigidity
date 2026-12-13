@@ -1,0 +1,51 @@
+manuscript 64 distinct labels and 51 distinct referenced labels
+16 keys ['ADR', 'AF', 'BGST', 'BH', 'BHhalf', 'BW', 'CN', 'GLL', 'GLSS', 'LR', 'LRmimic', 'Mont', 'RS', 'RodgersCLT', 'Tao', 'Zerodata']
+c44024544be10a89df8173116c23de1a8e891dc3949353b43c93e88e0c59e4c9 manuscript.tex
+fc46cbb4b6d1a7ae98566c53842fccf15885b1caf1f1964b53a62cf041b79aef manuscript.pdf
+01 nonblank chars 3083 ink clearance LTRB pixels 135 209 133 65
+02 nonblank chars 2953 ink clearance LTRB pixels 135 131 133 65
+03 nonblank chars 2980 ink clearance LTRB pixels 135 130 134 64
+04 nonblank chars 3498 ink clearance LTRB pixels 135 130 135 65
+05 nonblank chars 3416 ink clearance LTRB pixels 135 125 134 64
+06 nonblank chars 3005 ink clearance LTRB pixels 135 131 134 64
+07 nonblank chars 3372 ink clearance LTRB pixels 135 131 133 64
+08 nonblank chars 3022 ink clearance LTRB pixels 135 128 134 64
+09 nonblank chars 3424 ink clearance LTRB pixels 135 130 134 64
+10 nonblank chars 4413 ink clearance LTRB pixels 135 127 133 64
+11 nonblank chars 3222 ink clearance LTRB pixels 136 131 133 65
+12 nonblank chars 3873 ink clearance LTRB pixels 135 130 134 65
+13 nonblank chars 3438 ink clearance LTRB pixels 135 130 133 64
+14 nonblank chars 4648 ink clearance LTRB pixels 135 131 133 65
+15 nonblank chars 2796 ink clearance LTRB pixels 135 131 133 64
+16 nonblank chars 2167 ink clearance LTRB pixels 135 128 134 64
+17 nonblank chars 3738 ink clearance LTRB pixels 135 130 134 64
+18 nonblank chars 3131 ink clearance LTRB pixels 135 130 133 64
+19 nonblank chars 3287 ink clearance LTRB pixels 135 130 134 64
+20 nonblank chars 3641 ink clearance LTRB pixels 135 130 133 64
+21 nonblank chars 3936 ink clearance LTRB pixels 135 128 133 65
+22 nonblank chars 3975 ink clearance LTRB pixels 135 130 134 65
+23 nonblank chars 3581 ink clearance LTRB pixels 135 130 133 64
+24 nonblank chars 4093 ink clearance LTRB pixels 135 130 135 65
+25 nonblank chars 3839 ink clearance LTRB pixels 135 130 135 64
+26 nonblank chars 2737 ink clearance LTRB pixels 137 126 133 64
+26 pages 26 embedded font resources
+supplementary_material 13 distinct labels and 11 distinct referenced labels
+f41686d009540491964e92da9b23e5dfd531036bb275517612e982eddb4de094 supplementary_material.tex
+7eadd944359a07c0d2a8ac8f6f36648910433bab70f90f7cbd3cd6f1bc93eb68 supplementary_material.pdf
+01 nonblank chars 1881 ink clearance LTRB pixels 140 220 139 77
+02 nonblank chars 2313 ink clearance LTRB pixels 140 141 139 77
+03 nonblank chars 3048 ink clearance LTRB pixels 140 142 139 76
+04 nonblank chars 3204 ink clearance LTRB pixels 140 137 139 77
+05 nonblank chars 2846 ink clearance LTRB pixels 140 142 139 76
+06 nonblank chars 2430 ink clearance LTRB pixels 140 141 139 76
+07 nonblank chars 2960 ink clearance LTRB pixels 141 142 139 76
+08 nonblank chars 2641 ink clearance LTRB pixels 140 142 139 76
+09 nonblank chars 3334 ink clearance LTRB pixels 141 139 139 76
+10 nonblank chars 3017 ink clearance LTRB pixels 141 139 139 76
+11 nonblank chars 2692 ink clearance LTRB pixels 141 137 139 77
+12 nonblank chars 2987 ink clearance LTRB pixels 141 138 139 77
+13 nonblank chars 3149 ink clearance LTRB pixels 141 141 139 76
+14 nonblank chars 2703 ink clearance LTRB pixels 141 141 139 77
+15 nonblank chars 2950 ink clearance LTRB pixels 141 137 139 76
+16 nonblank chars 2891 ink clearance LTRB pixels 141 136 140 76
+16 pages 28 embedded font resources

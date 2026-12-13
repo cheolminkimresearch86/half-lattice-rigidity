@@ -1,0 +1,175 @@
+stage,symbol,bound_or_reason,definition_and_proof,source_location,dependencies_log_line,export_line
+S1 §2,J_j and E_j,Three derivative branches per step and the bump normalizer 18.,Work2.Cutoffs.jetSumQ,port/Work2/W14BumpRate.lean:15,5134,9072274
+S1 §2,J_j and E_j,Three derivative branches per step and the bump normalizer 18.,Work2.Cutoffs.decayBudgetQ,port/Work2/W14BumpRate.lean:72,27550,9072304
+S1 §2,J_j and E_j,Three derivative branches per step and the bump normalizer 18.,Work2.Cutoffs.chi_budget,port/Work2/W14BumpRate.lean:92,20959,9515062
+S1 §2,b_B,Add frequencies and taper powers in a block. Triangle inequality preserves the original width.,Work2.Arithmetic.merged_factor_schwartz,external-checks/W15OccMerge.lean:40,16621,12269474
+S1 §2,b_B,Add frequencies and taper powers in a block. Triangle inequality preserves the original width.,Work2.Arithmetic.merged_factor_envelope,external-checks/W15OccMerge.lean:62,15412,12269860
+S1 §2,b_B,Add frequencies and taper powers in a block. Triangle inequality preserves the original width.,Work2.Arithmetic.uniform_taper_bundle,external-checks/W15OccFiber.lean:60,19108,10133469
+S1 §2,K C C1,Fourth power envelope and Fourier integral bounds. Second derivative support length at most four.,Work2.Arithmetic.Rate.budget,external-checks/W15Code.lean:12,14647,10126045
+S1 §2,K C C1,Fourth power envelope and Fourier integral bounds. Second derivative support length at most four.,Work2.Arithmetic.effective_l1,external-checks/W15Fourier.lean:38,20353,10088958
+S1 §2,K C C1,Fourth power envelope and Fourier integral bounds. Second derivative support length at most four.,Work2.Arithmetic.effective_fourier,external-checks/W15Fourier.lean:52,2032,10088987
+S1 §2,K C C1,Fourth power envelope and Fourier integral bounds. Second derivative support length at most four.,Work2.Arithmetic.effective_deriv_fourier,external-checks/W15Fourier.lean:76,4696,10089147
+S1 §2,K C C1,Fourth power envelope and Fourier integral bounds. Second derivative support length at most four.,Work2.Arithmetic.effective_second_fourier,external-checks/W15Fourier.lean:82,15526,9480042
+S1 §2,K C C1,Fourth power envelope and Fourier integral bounds. Second derivative support length at most four.,Work2.Arithmetic.effective_second_fourier_l1,external-checks/W15FourierWeil.lean:11,12592,9480515
+S1 §2.1,36 and 1200K,Two poles and gamma density. 2 times 512 plus 2 times 41 is 1106.,Work2.Arithmetic.actual_digamma_bound,port/Work2/W9Digamma.lean:42,5896,9123757
+S1 §2.1,36 and 1200K,Two poles and gamma density. 2 times 512 plus 2 times 41 is 1106.,Work2.Arithmetic.gammaOmega_log_error,port/Work2/W9Digamma.lean:96,23143,9127035
+S1 §2.1,36 and 1200K,Two poles and gamma density. 2 times 512 plus 2 times 41 is 1106.,Work2.Arithmetic.Weil.Native.actual_weil_local_bound,port/Work2/W12WeilEffective.lean:12,28489,9472530
+S1 §2.1,36 and 1200K,Two poles and gamma density. 2 times 512 plus 2 times 41 is 1106.,Work2.Arithmetic.effective_weil_constant,external-checks/W15FourierWeil.lean:53,20149,9856230
+S1 §2.1,36 and 1200K,Two poles and gamma density. 2 times 512 plus 2 times 41 is 1106.,Work2.Arithmetic.effective_weil,external-checks/W15FourierWeil.lean:62,5371,9856950
+S1 §2.2,10 log X +128,First moment and floor error followed by prime powers.,Work2.Arithmetic.mangoldt_first_explicit,port/Work2/MangoldtMertens.lean:33,8440,9559871
+S1 §2.2,10 log X +128,First moment and floor error followed by prime powers.,Work2.Arithmetic.weighted_mangoldt_explicit,port/Work2/WeightedMangoldt.lean:64,18154,9567255
+S1 §2.2,10 log X +128,First moment and floor error followed by prime powers.,Work2.Arithmetic.mangoldt_square_explicit,port/Work2/PrimePowerCorrection.lean:152,16990,9584917
+S1 §2.2,10 log X +128,First moment and floor error followed by prime powers.,Work2.Arithmetic.mangoldt_square_real,port/Work2/PrimeStieltjes.lean:14,4531,9587792
+S1 §2.2,L_r R D,Geometric prime-power sum and 2^64 relation count bound.,Work2.Arithmetic.diagLargeQ,external-checks/W15DiagConstants.lean:9,24490,9072343
+S1 §2.2,L_r R D,Geometric prime-power sum and 2^64 relation count bound.,Work2.Arithmetic.diagRowQ,external-checks/W15DiagConstants.lean:12,9727,9072372
+S1 §2.2,L_r R D,Geometric prime-power sum and 2^64 relation count bound.,Work2.Arithmetic.diagCapQ,external-checks/W15DiagConstants.lean:15,24187,9072383
+S1 §2.2,P2 Q,Partial summation and prime collision correction. Each pairing telescopes.,Work2.Arithmetic.diagPairQ,external-checks/W15DiagConstants.lean:17,7249,9826561
+S1 §2.2,P2 Q,Partial summation and prime collision correction. Each pairing telescopes.,Work2.Arithmetic.diagErrorQ,external-checks/W15DiagConstants.lean:19,14734,9826588
+S1 §2.2,P2 Q,Partial summation and prime collision correction. Each pairing telescopes.,Work2.Arithmetic.primeDiagonal_two_covariance,port/Work2/W9PrimeBalancedPair.lean:118,24865,10081009
+S1 §2.2,P2 Q,Partial summation and prime collision correction. Each pairing telescopes.,Work2.Arithmetic.diag_wick_rate,external-checks/W15DiagWick.lean:63,23698,10063228
+S1 §3,A8 4200A8,Width enlarged to one half for the pole estimate alone. Second derivative interval length one.,Work2.Arithmetic.momentEightA,external-checks/W15FourierMoment.lean:11,6619,9084460
+S1 §3,A8 4200A8,Width enlarged to one half for the pole estimate alone. Second derivative interval length one.,Work2.Arithmetic.CountBridge.narrowWeilQ,external-checks/W15MomentConstants.lean:9,8389,9072322
+S1 §3,A8 4200A8,Width enlarged to one half for the pole estimate alone. Second derivative interval length one.,Work2.Arithmetic.moment_eight_weil_constant,external-checks/W15FourierMoment.lean:47,3982,9518255
+S1 §3,P,Narrow unsmoothed integral and absolute diagonal bound at C=32.,Work2.Arithmetic.CountBridge.hardPrimeQ,external-checks/W15MomentConstants.lean:7,19954,9072403
+S1 §3,P,Narrow unsmoothed integral and absolute diagonal bound at C=32.,Work2.Arithmetic.CountBridge.effective_prime_eighth,external-checks/W15Moment.lean:12,1666,9654316
+S1 §3,E,Eighth power triangle bound over a window of relative length less than four.,Work2.Arithmetic.CountBridge.broadEighthQ,external-checks/W15MomentConstants.lean:11,13495,9072418
+S1 §3,E,Eighth power triangle bound over a window of relative length less than four.,Work2.Arithmetic.CountBridge.effective_broad_eighth,external-checks/W15Moment.lean:33,2260,9655582
+S1 §3,H,Shifted cells and Minkowski. This is independent of the later zero-frequency probe.,Work2.Arithmetic.CountBridge.momentBoundQ,external-checks/W15MomentConstants.lean:13,26104,9707572
+S1 §3,H,Shifted cells and Minkowski. This is independent of the later zero-frequency probe.,Work2.Arithmetic.CountBridge.effective_physical_moment,external-checks/W15Moment.lean:60,8398,9826501
+S1 §3,H,Shifted cells and Minkowski. This is independent of the later zero-frequency probe.,Work2.Arithmetic.weighted_moment_sum,port/Work2/W9PhysicalSum.lean:18,8419,9812189
+S1 §4,j J,Rational integration depth computed from the original bandwidth and finite jet cost.,Work2.Arithmetic.integrationDepth,port/Work2/EffectiveBounds.lean:14,27619,9826627
+S1 §4,j J,Rational integration depth computed from the original bandwidth and finite jet cost.,Work2.Arithmetic.integrationDepth_spec,port/Work2/EffectiveBounds.lean:16,24226,9866346
+S1 §4,j J,Rational integration depth computed from the original bandwidth and finite jet cost.,Work2.Arithmetic.EffectiveCutoff.jetCost,external-checks/W15Smooth.lean:12,18061,9826657
+S1 §4,j J,Rational integration depth computed from the original bandwidth and finite jet cost.,Work2.Arithmetic.EffectiveCutoff.jet_bound,external-checks/W15Smooth.lean:174,12892,10120931
+S1 §4,j J,Rational integration depth computed from the original bandwidth and finite jet cost.,Work2.Arithmetic.prime_off_diagonal_rational,port/Work2/W9PrimeOffDiagonal.lean:159,26227,9868036
+S1 §4.1,L B,"Telescope products, sum at most 16 subsets and carry cutoff mass.",Work2.Arithmetic.Rate.transfer,external-checks/W15Envelope.lean:12,27580,9826549
+S1 §4.1,L B,"Telescope products, sum at most 16 subsets and carry cutoff mass.",Work2.Arithmetic.Rate.logCost,external-checks/W15Envelope.lean:13,27394,9826616
+S1 §4.1,L B,"Telescope products, sum at most 16 subsets and carry cutoff mass.",Work2.Arithmetic.primeOrdinaryQ,external-checks/W15PrimeConstants.lean:8,26620,9826602
+S1 §4.1,L B,"Telescope products, sum at most 16 subsets and carry cutoff mass.",Work2.Arithmetic.primeOffQ,external-checks/W15PrimeConstants.lean:10,3487,9826648
+S1 §4.1,L B,"Telescope products, sum at most 16 subsets and carry cutoff mass.",Work2.Arithmetic.Rate.offCost,external-checks/W15Code.lean:17,448,9826670
+S1 §4.1,L B,"Telescope products, sum at most 16 subsets and carry cutoff mass.",Work2.Arithmetic.CountBridge.effective_smoothed_ordinary,external-checks/W15Ordinary.lean:15,14617,10122579
+S1 §4.1,R0 S0,Ordinary products bounded by independent weight moments through degree eight.,Work2.Arithmetic.Rate.rough,external-checks/W15Envelope.lean:14,12295,9826697
+S1 §4.1,R0 S0,Ordinary products bounded by independent weight moments through degree eight.,Work2.Arithmetic.Rate.square,external-checks/W15Envelope.lean:15,6886,9826680
+S1 §4.1,R0 S0,Ordinary products bounded by independent weight moments through degree eight.,Work2.Arithmetic.Rate.absorb,external-checks/W15Envelope.lean:85,15268,10124910
+S1 §4.1,R0 S0,Ordinary products bounded by independent weight moments through degree eight.,Work2.Arithmetic.CountBridge.effective_ordinary_error,external-checks/W15Ordinary.lean:52,22708,10126022
+S1 §4.2,F* τ α η,Equality partitions only on labels. 1+2^16 per descent. Four errors of at most τ/8.,Work2.Arithmetic.occLoss,external-checks/W15OccBase.lean:12,6418,10126051
+S1 §4.2,F* τ α η,Equality partitions only on labels. 1+2^16 per descent. Four errors of at most τ/8.,Work2.Arithmetic.Rate.tol,external-checks/W15Code.lean:13,6868,10126059
+S1 §4.2,F* τ α η,Equality partitions only on labels. 1+2^16 per descent. Four errors of at most τ/8.,Work2.Arithmetic.Rate.alpha,external-checks/W15Code.lean:14,23068,9826692
+S1 §4.2,F* τ α η,Equality partitions only on labels. 1+2^16 per descent. Four errors of at most τ/8.,Work2.Arithmetic.Rate.width,external-checks/W15Code.lean:15,3028,9826721
+S1 §4.2,F* τ α η,Equality partitions only on labels. 1+2^16 per descent. Four errors of at most τ/8.,Work2.Arithmetic.tensor_factorial_error,external-checks/W15Occ.lean:8,18205,10607377
+S1 §4.2,F* τ α η,Equality partitions only on labels. 1+2^16 per descent. Four errors of at most τ/8.,Work2.Arithmetic.CountBridge.effective_factorial_error,external-checks/W15Final.lean:13,11071,10607889
+S1 §4.2,N_rate,Logarithmic and reciprocal-height floors plus 3^8. Invalid inputs return the latter.,Work2.Arithmetic.Rate.height,external-checks/W15Code.lean:19,13738,9826524
+S1 §4.2,N_rate,Logarithmic and reciprocal-height floors plus 3^8. Invalid inputs return the latter.,Work2.Arithmetic.Rate.ordinaryFloor,external-checks/W15Code.lean:21,3514,9826743
+S1 §4.2,N_rate,Logarithmic and reciprocal-height floors plus 3^8. Invalid inputs return the latter.,Work2.Arithmetic.CountBridge.effectiveTensorModulus,external-checks/W15Code.lean:28,6943,10126108
+S1 §4.2,N_rate,Logarithmic and reciprocal-height floors plus 3^8. Invalid inputs return the latter.,Work2.Arithmetic.CountBridge.effectiveTensorModulus_spec,external-checks/W15Final.lean:29,29281,10608010
+S2 §5.1,I_n U_n B_n,Use S1 after its independent proof. Central factorial bound then translated cells.,Work2.Arithmetic.CountBridge.physicalFloor,external-checks/W14SingleRate.lean:16,27106,10610085
+S2 §5.1,I_n U_n B_n,Use S1 after its independent proof. Central factorial bound then translated cells.,Work2.Arithmetic.CountBridge.cellProbeCap,external-checks/W14CellProbe.lean:12,23134,10610050
+S2 §5.1,I_n U_n B_n,Use S1 after its independent proof. Central factorial bound then translated cells.,Work2.Arithmetic.zeroCellCap,external-checks/W14CellIntegral.lean:42,16606,10610036
+S2 §5.1,I_n U_n B_n,Use S1 after its independent proof. Central factorial bound then translated cells.,Work2.Arithmetic.CountBridge.physicalCapQ,external-checks/W14SingleRate.lean:13,18841,10610066
+S2 §5.1,I_n U_n B_n,Use S1 after its independent proof. Central factorial bound then translated cells.,Work2.Arithmetic.CountBridge.physical_cap_from_tensor,external-checks/W14SingleRate.lean:19,15133,12267684
+S2 §5.1,h b0 s0 p,Integral of transform bounded by cube volume and envelope. Error target e/4.,Work2.Arithmetic.tensorH,port/Work2/W14TensorBounds.lean:16,13162,10609509
+S2 §5.1,h b0 s0 p,Integral of transform bounded by cube volume and envelope. Error target e/4.,Work2.Arithmetic.tensorB,port/Work2/W14TensorBounds.lean:17,2236,10609518
+S2 §5.1,h b0 s0 p,Integral of transform bounded by cube volume and envelope. Error target e/4.,Work2.Arithmetic.tensorS,port/Work2/W14TensorBounds.lean:18,6871,10609572
+S2 §5.1,h b0 s0 p,Integral of transform bounded by cube volume and envelope. Error target e/4.,Work2.Arithmetic.tensorPrecision,port/Work2/W14TensorGrid.lean:28,8461,10609762
+S2 §5.1,h b0 s0 p,Integral of transform bounded by cube volume and envelope. Error target e/4.,Work2.Arithmetic.gridPrecisionQ,port/Work2/W14TensorProbes.lean:14,22369,10609775
+S2 §5.1,D P,Taper error and midpoint error each below 1/(2p) in the weighted norm.,Work2.Cutoffs.chiDecayBound,port/Work2/W8TaperRates.lean:69,18391,9495277
+S2 §5.1,D P,Taper error and midpoint error each below 1/(2p) in the weighted norm.,Work2.Arithmetic.physicalTaper,port/Work2/W14TensorRates.lean:14,1033,10609592
+S2 §5.1,D P,Taper error and midpoint error each below 1/(2p) in the weighted norm.,Work2.Arithmetic.physicalMesh,port/Work2/W14TensorRates.lean:17,25795,10609626
+S2 §5.1,D P,Taper error and midpoint error each below 1/(2p) in the weighted norm.,Work2.Arithmetic.physical_product_rate,port/Work2/W14TensorRates.lean:109,1591,12248622
+S2 §5.1,q and retained maximum,Midpoint of each integer cell. Use the same D and p in all retained calls.,Work2.Arithmetic.centerQ,port/Work2/GridPartition.lean:18,14833,10609641
+S2 §5.1,q and retained maximum,Midpoint of each integer cell. Use the same D and p in all retained calls.,Work2.Arithmetic.tensorGridQ,port/Work2/W14TensorGrid.lean:14,13831,10609703
+S2 §5.1,q and retained maximum,Midpoint of each integer cell. Use the same D and p in all retained calls.,Work2.Arithmetic.tensorGridFloor,port/Work2/W14TensorFloor.lean:11,19483,10609746
+S2 §5.1,q and retained maximum,Midpoint of each integer cell. Use the same D and p in all retained calls.,Work2.Arithmetic.tensor_grid_floor_spec,port/Work2/W14TensorFloor.lean:17,9634,12231068
+S2 §5.1,16nb0,Fourier inversion on the support cube gives the sup norm Lipschitz bound.,Work2.Arithmetic.CountBridge.strictLip,external-checks/W14StrictCutoff.lean:12,21877,10609528
+S2 §5.1,16nb0,Fourier inversion on the support cube gives the sup norm Lipschitz bound.,Work2.Arithmetic.CountBridge.strict_lipschitz,external-checks/W14StrictCutoff.lean:14,3172,12209192
+S2 §5.1,C* u ν,"Local derivative, chord bound and density change. 3^ν enforces both log constraints.",Work2.Arithmetic.CountBridge.strictCostQ,external-checks/W14StrictCutoff.lean:56,18145,10609486
+S2 §5.1,C* u ν,"Local derivative, chord bound and density change. 3^ν enforces both log constraints.",Work2.Arithmetic.CountBridge.strictScale,external-checks/W14StrictCutoff.lean:130,17299,10609505
+S2 §5.1,C* u ν,"Local derivative, chord bound and density change. 3^ν enforces both log constraints.",Work2.Arithmetic.CountBridge.strictExponent,external-checks/W14StrictCutoff.lean:133,2443,10609552
+S2 §5.1,C* u ν,"Local derivative, chord bound and density change. 3^ν enforces both log constraints.",Work2.Arithmetic.global_unfolding,port/Work2/W9Unfolding.lean:33,25249,12218136
+S2 §5.1,C* u ν,"Local derivative, chord bound and density change. 3^ν enforces both log constraints.",Work2.Arithmetic.local_unfolding,port/Work2/W9Unfolding.lean:55,10144,12213184
+S2 §5.1,C* u ν,"Local derivative, chord bound and density change. 3^ν enforces both log constraints.",Work2.Arithmetic.CountBridge.strict_unfolding,external-checks/W14StrictCutoff.lean:85,5263,12224307
+S2 §5.1,N_dy,"Maximum of physical floor, grid maximum and unfolding floor.",Work2.Arithmetic.CountBridge.strictDyadicFloor,external-checks/W14StrictCutoff.lean:137,8998,10609568
+S2 §5.1,N_dy,"Maximum of physical floor, grid maximum and unfolding floor.",Work2.Arithmetic.CountBridge.strict_dyadic_floor_spec,external-checks/W14StrictCutoff.lean:140,19606,12226565
+S2 §5.1,N_dy,"Maximum of physical floor, grid maximum and unfolding floor.",Work2.Arithmetic.CountBridge.tensorDyadicBound,external-checks/W14TensorThreshold.lean:20,8917,10609811
+S2 §5.1,N_dy,"Maximum of physical floor, grid maximum and unfolding floor.",Work2.Arithmetic.CountBridge.tensor_dyadic_bound_spec,external-checks/W14TensorThreshold.lean:25,15088,12256280
+S2 §5.2,C0 c*,"Local strip and closed cells, low labels, summable weight.",Work2.Arithmetic.CountBridge.actual_strip_unit,external-checks/W14ExplicitEndpoint.lean:13,23764,9799432
+S2 §5.2,C0 c*,"Local strip and closed cells, low labels, summable weight.",Work2.Arithmetic.CountBridge.signedCellBoundQ,external-checks/W14ExplicitEndpoint.lean:40,15220,10608286
+S2 §5.2,C0 c*,"Local strip and closed cells, low labels, summable weight.",Work2.Arithmetic.CountBridge.explicit_signed_cells,external-checks/W14ExplicitEndpoint.lean:42,13570,10859949
+S2 §5.2,C0 c*,"Local strip and closed cells, low labels, summable weight.",Work2.Arithmetic.CountBridge.actual_weight_constant,external-checks/W14PeriodDecay.lean:37,4018,12043555
+S2 §5.2,U* R* N_cum,Residual on the first segment and telescoping lengths. The Lean tolerance argument is 2e.,Work2.Arithmetic.CountBridge.cumulativeScaleQ,external-checks/W14Cumulative.lean:48,12847,10609397
+S2 §5.2,U* R* N_cum,Residual on the first segment and telescoping lengths. The Lean tolerance argument is 2e.,Work2.Arithmetic.CountBridge.cumulativeResidualQ,external-checks/W14Cumulative.lean:50,25930,10609420
+S2 §5.2,U* R* N_cum,Residual on the first segment and telescoping lengths. The Lean tolerance argument is 2e.,Work2.Arithmetic.CountBridge.cumulativeSignedFloor,external-checks/W14Cumulative.lean:54,1924,10609438
+S2 §5.2,U* R* N_cum,Residual on the first segment and telescoping lengths. The Lean tolerance argument is 2e.,Work2.Arithmetic.CountBridge.cumulative_residual_spec,external-checks/W14Cumulative.lean:82,5761,12172322
+S2 §5.2,U* R* N_cum,Residual on the first segment and telescoping lengths. The Lean tolerance argument is 2e.,Work2.Arithmetic.CountBridge.cumulative_signed_floor_spec,external-checks/W14Cumulative.lean:105,16195,12174871
+S2 §5.2,D_n,Cancel the core. Extract one squared tail and integrate both ends for both laws.,Work2.Arithmetic.CountBridge.actual_low_radius,external-checks/W14PeriodDecay.lean:27,2776,12044283
+S2 §5.2,D_n,Cancel the core. Extract one squared tail and integrate both ends for both laws.,Work2.Arithmetic.overlap_pointwise,port/Work2/W9SchwartzOverlap.lean:38,8788,12068683
+S2 §5.2,D_n,Cancel the core. Extract one squared tail and integrate both ends for both laws.,Work2.Arithmetic.CountBridge.endWeight_mass,external-checks/W14PeriodDecay.lean:45,10987,12044942
+S2 §5.2,D_n,Cancel the core. Extract one squared tail and integrate both ends for both laws.,Work2.Arithmetic.CountBridge.periodD,external-checks/W14PeriodDecay.lean:54,23614,10609061
+S2 §5.2,D_n,Cancel the core. Extract one squared tail and integrate both ends for both laws.,Work2.Arithmetic.CountBridge.actual_period_decay,external-checks/W14PeriodDecay.lean:60,3676,12078145
+S2 §5.2,P_n,Power series bound for the log factor gives a square-root envelope.,Work2.Arithmetic.logNumerator,port/Work2/W9SchwartzThreshold.lean:14,25951,10608441
+S2 §5.2,P_n,Power series bound for the log factor gives a square-root envelope.,Work2.Arithmetic.schwartzCutoffQ,port/Work2/W9SchwartzThreshold.lean:36,15073,10608459
+S2 §5.2,P_n,Power series bound for the log factor gives a square-root envelope.,Work2.Arithmetic.schwartz_cutoff_spec,port/Work2/W9SchwartzThreshold.lean:39,18169,10868656
+S2 §5.2,B,Two wrap rectangles plus one true-partner rectangle. 32 times 3 gives 96.,Work2.Arithmetic.sharp_endpoint_with_constant,port/Work2/W9SharpLimit.lean:27,9385,10839668
+S2 §5.2,B,Two wrap rectangles plus one true-partner rectangle. 32 times 3 gives 96.,Work2.Arithmetic.endpointCutoffQ,port/Work2/W9EndpointThreshold.lean:45,25780,10608280
+S2 §5.2,B,Two wrap rectangles plus one true-partner rectangle. 32 times 3 gives 96.,Work2.Arithmetic.CountBridge.actualEndpointCutoff,external-checks/W14ExplicitEndpoint.lean:60,8014,10608295
+S2 §5.2,B,Two wrap rectangles plus one true-partner rectangle. 32 times 3 gives 96.,Work2.Arithmetic.CountBridge.actual_endpoint_cutoff_spec,external-checks/W14ExplicitEndpoint.lean:62,21619,10860026
+S2 §5.2,B,Two wrap rectangles plus one true-partner rectangle. 32 times 3 gives 96.,Work2.Arithmetic.CountBridge.actual_defect_upper,external-checks/W14ExplicitPeriod.lean:82,3277,11746819
+S2 §5.2,A,"2.4 times 10^12 anchors times 2 times 10^9 partners, then split a in half.",Work2.Arithmetic.CountBridge.prefix_below_five,external-checks/W14ExplicitEndpoint.lean:18,8041,10794774
+S2 §5.2,A,"2.4 times 10^12 anchors times 2 times 10^9 partners, then split a in half.",Work2.Arithmetic.CountBridge.actual_low_card,external-checks/W14ExplicitPeriod.lean:12,13282,9800557
+S2 §5.2,A,"2.4 times 10^12 anchors times 2 times 10^9 partners, then split a in half.",Work2.Arithmetic.CountBridge.actual_low_partner_count,external-checks/W14ExplicitPeriod.lean:21,23515,10794923
+S2 §5.2,A,"2.4 times 10^12 anchors times 2 times 10^9 partners, then split a in half.",Work2.Arithmetic.CountBridge.actualLowCutoff,external-checks/W14ExplicitPeriod.lean:29,24016,10608252
+S2 §5.2,A,"2.4 times 10^12 anchors times 2 times 10^9 partners, then split a in half.",Work2.Arithmetic.CountBridge.actualShortCutoff,external-checks/W14ExplicitPeriod.lean:46,23566,10608305
+S2 §5.2,A,"2.4 times 10^12 anchors times 2 times 10^9 partners, then split a in half.",Work2.Arithmetic.CountBridge.actual_short_cutoff_spec,external-checks/W14ExplicitPeriod.lean:48,25765,10863580
+S2 §5.2,H(u),"Explicit cumulative count, physical-to-unfolded main term and T squared.",Work2.Arithmetic.CountBridge.actual_explicit_cumulative,external-checks/W12ExplicitCount.lean:96,8650,12102483
+S2 §5.2,H(u),"Explicit cumulative count, physical-to-unfolded main term and T squared.",Work2.Arithmetic.CountBridge.countExponent,external-checks/W12RationalThreshold.lean:11,20602,10609069
+S2 §5.2,H(u),"Explicit cumulative count, physical-to-unfolded main term and T squared.",Work2.Arithmetic.CountBridge.countHeightCutoff,external-checks/W12RationalThreshold.lean:12,21067,10609084
+S2 §5.2,H(u),"Explicit cumulative count, physical-to-unfolded main term and T squared.",Work2.Arithmetic.CountBridge.countPeriodCutoff,external-checks/W12RationalThreshold.lean:13,14260,10609091
+S2 §5.2,H(u),"Explicit cumulative count, physical-to-unfolded main term and T squared.",Work2.Arithmetic.CountBridge.height_cutoff_accuracy,external-checks/W12RationalThreshold.lean:21,3913,12110295
+S2 §5.2,H(u),"Explicit cumulative count, physical-to-unfolded main term and T squared.",Work2.Arithmetic.CountBridge.period_cutoff_accuracy,external-checks/W12RationalThreshold.lean:77,337,12111094
+S2 §5.2,N1,Tiling identity and the order-one reference integral.,Work2.Arithmetic.CountBridge.per_one_formula,external-checks/W14OnePoint.lean:13,27109,12112215
+S2 §5.2,N1,Tiling identity and the order-one reference integral.,Work2.Arithmetic.CountBridge.signedOneCutoff,external-checks/W14OnePoint.lean:10,11116,10609111
+S2 §5.2,N1,Tiling identity and the order-one reference integral.,Work2.Arithmetic.CountBridge.signed_one_cutoff_spec,external-checks/W14OnePoint.lean:57,28714,12114827
+S2 §6.1,t a l k b v,Triple regularization by central and tail errors times 501.,Work2.W8.accuracyQ,port/Work2/W8RationalParameters.lean:12,5803,10608978
+S2 §6.1,t a l k b v,Triple regularization by central and tail errors times 501.,Work2.W8.tripleAccuracyIndex,port/Work2/W8RationalParameters.lean:16,8299,10609176
+S2 §6.1,t a l k b v,Triple regularization by central and tail errors times 501.,Work2.W8.tripleCutoffIndex,port/Work2/W8TripleParameters.lean:19,3241,10609192
+S2 §6.1,t a l k b v,Triple regularization by central and tail errors times 501.,Work2.W8.tripleDenominator,port/Work2/W8TripleParameters.lean:20,12040,10609213
+S2 §6.1,t a l k b v,Triple regularization by central and tail errors times 501.,Work2.W8.triple_parameters_at,port/Work2/W8TripleParameters.lean:27,6004,10671527
+S2 §6.1,t a l k b v,Triple regularization by central and tail errors times 501.,Work2.W8.triple_accuracy_lower,port/Work2/W8RationalAccuracy.lean:26,19393,11410981
+S2 §6.1,w,"Cell suprema sum and four taper factors, bounded by 40000 times the fourth power.",Work2.W8.envelopeQ,port/Work2/W8RationalParameters.lean:14,6547,10609255
+S2 §6.1,w,"Cell suprema sum and four taper factors, bounded by 40000 times the fourth power.",Work2.W8.windowTaperQ,port/Work2/W8RationalParameters.lean:15,6115,10609264
+S2 §6.1,w,"Cell suprema sum and four taper factors, bounded by 40000 times the fourth power.",Work2.W8.windowTaperQ_error,port/Work2/W8RationalParameters.lean:38,9613,11413082
+S2 §6.1,w,"Cell suprema sum and four taper factors, bounded by 40000 times the fourth power.",Work2.W8.effective_taper_error,port/Work2/W8EffectiveTaper.lean:76,22795,11628832
+S2 §6.1,17 envelopes and margins,"Unit anchor, four cell rows, triple, central and ten window rows.",Work2.W8.certificateTags,port/Work2/W8RationalProbes.lean:33,25942,10608971
+S2 §6.1,17 envelopes and margins,"Unit anchor, four cell rows, triple, central and ten window rows.",Work2.W8.rationalProbeK,port/Work2/W14ProbeDecay.lean:13,26257,10609333
+S2 §6.1,17 envelopes and margins,"Unit anchor, four cell rows, triple, central and ten window rows.",Work2.W8.rationalProbeMargin,port/Work2/W14ProbeMargin.lean:15,27397,10609959
+S2 §6.1,17 envelopes and margins,"Unit anchor, four cell rows, triple, central and ten window rows.",Work2.W8.rationalProbe_decay,port/Work2/W14ProbeDecay.lean:102,26362,12126595
+S2 §6.1,17 envelopes and margins,"Unit anchor, four cell rows, triple, central and ten window rows.",Work2.W8.rationalProbe_margin,port/Work2/W14ProbeMargin.lean:149,5851,12189544
+S2 §6.1,17 envelopes and margins,"Unit anchor, four cell rows, triple, central and ten window rows.",Work2.W8.family_accuracy_budgets,port/Work2/W8RationalAccuracy.lean:38,27211,11408107
+S2 §6.1,17 envelopes and margins,"Unit anchor, four cell rows, triple, central and ten window rows.",Work2.W8.rational_certificate,port/Work2/W8RationalCertificate.lean:14,3634,11743657
+S2 §6.1,T_i and small V0,Two order-one rows. Fifteen dyadic allowances a/4. Every periodic cost a/2.,Work2.Arithmetic.CountBridge.smallTensorBound,external-checks/W14TensorThreshold.lean:46,22537,10609990
+S2 §6.1,T_i and small V0,Two order-one rows. Fifteen dyadic allowances a/4. Every periodic cost a/2.,Work2.Arithmetic.CountBridge.dyadicSmallCutoff,external-checks/W14DyadicRows.lean:13,9886,10609455
+S2 §6.1,T_i and small V0,Two order-one rows. Fifteen dyadic allowances a/4. Every periodic cost a/2.,Work2.Arithmetic.CountBridge.selectedSignedCutoff,external-checks/W14SmallProbe.lean:9,5617,10609134
+S2 §6.1,T_i and small V0,Two order-one rows. Fifteen dyadic allowances a/4. Every periodic cost a/2.,Work2.Arithmetic.certificateCutoffQ,port/Work2/W9CertificateCutoff.lean:20,22003,10608522
+S2 §6.1,T_i and small V0,Two order-one rows. Fifteen dyadic allowances a/4. Every periodic cost a/2.,Work2.Arithmetic.CountBridge.smallPeriodFloor,external-checks/W14CertificateBridge.lean:18,15091,10609040
+S2 §6.1,T_i and small V0,Two order-one rows. Fifteen dyadic allowances a/4. Every periodic cost a/2.,Work2.Arithmetic.CountBridge.small_corollary_of_decay,external-checks/W14SmallProbe.lean:27,10810,12115821
+S2 §6.2,large V0,"ε above 25. Signed allowance 1/2, periodic 1/2, short endpoint 1.",Work2.Arithmetic.CountBridge.largePaperK,external-checks/W14LargeProbe.lean:40,24709,10609361
+S2 §6.2,large V0,"ε above 25. Signed allowance 1/2, periodic 1/2, short endpoint 1.",Work2.Arithmetic.CountBridge.largeTensorBound,external-checks/W14TensorThreshold.lean:51,22078,10610005
+S2 §6.2,large V0,"ε above 25. Signed allowance 1/2, periodic 1/2, short endpoint 1.",Work2.Arithmetic.CountBridge.dyadicLargeCutoff,external-checks/W14DyadicRows.lean:16,22840,10609462
+S2 §6.2,large V0,"ε above 25. Signed allowance 1/2, periodic 1/2, short endpoint 1.",Work2.Arithmetic.CountBridge.largePeriodFloor,external-checks/W14CertificateBridge.lean:23,8947,10609356
+S2 §6.2,large V0,"ε above 25. Signed allowance 1/2, periodic 1/2, short endpoint 1.",Work2.Arithmetic.CountBridge.large_corollary_of_signed,external-checks/W14LargeProbe.lean:84,14707,12163425
+S2 §§6–7,V0,Per-precision maximum independent of d. RH discharges the modulus premise.,Work2.Arithmetic.CountBridge.singleRateFloor,external-checks/W14SingleRate.lean:48,26590,10610098
+S2 §§6–7,V0,Per-precision maximum independent of d. RH discharges the modulus premise.,Work2.Arithmetic.CountBridge.rational_corollary_from_single_rate,external-checks/W14SingleRate.lean:52,17671,12267766
+S2 §§6–7,V0,Per-precision maximum independent of d. RH discharges the modulus premise.,Work2.Arithmetic.CountBridge.effectiveV0,external-checks/W15Code.lean:33,22162,10610104
+S2 §§6–7,V0,Per-precision maximum independent of d. RH discharges the modulus premise.,Work2.Arithmetic.CountBridge.effectiveV0_spec,external-checks/W15Final.lean:34,15319,12267810
+S1 and S2 §7,Reference programs,Structural sums and coordinate scan with the same retention predicate.,Work2.Arithmetic.CountBridge.effectiveTensorModulusSafe,external-checks/W16SafeN.lean:75,6271,13198782
+S1 and S2 §7,Reference programs,Structural sums and coordinate scan with the same retention predicate.,Work2.Arithmetic.CountBridge.effectiveTensorModulusSafe_eq,external-checks/W16SafeN.lean:80,28918,13199584
+S1 and S2 §7,Reference programs,Structural sums and coordinate scan with the same retention predicate.,Work2.Arithmetic.CountBridge.effectiveTensorModulusSafe_spec,external-checks/W16SafeV.lean:52,18274,13199612
+S1 and S2 §7,Reference programs,Structural sums and coordinate scan with the same retention predicate.,Work2.Arithmetic.tensorGridFloorSafe,external-checks/W16SafeGrid.lean:86,15295,13199824
+S1 and S2 §7,Reference programs,Structural sums and coordinate scan with the same retention predicate.,Work2.Arithmetic.tensorGridFloorSafe_eq,external-checks/W16SafeGrid.lean:92,21565,13203025
+S1 and S2 §7,Reference programs,Structural sums and coordinate scan with the same retention predicate.,Work2.Arithmetic.CountBridge.singleRateFloorSafe,external-checks/W16SafeV.lean:36,4072,13199886
+S1 and S2 §7,Reference programs,Structural sums and coordinate scan with the same retention predicate.,Work2.Arithmetic.CountBridge.singleRateFloorSafe_eq,external-checks/W16SafeV.lean:40,3439,13203626
+S1 and S2 §7,Reference programs,Structural sums and coordinate scan with the same retention predicate.,Work2.Arithmetic.CountBridge.effectiveV0Safe,external-checks/W16SafeV.lean:46,7297,13199892
+S1 and S2 §7,Reference programs,Structural sums and coordinate scan with the same retention predicate.,Work2.Arithmetic.CountBridge.effectiveV0Safe_eq,external-checks/W16SafeV.lean:49,25102,13203715
+S1 and S2 §7,Reference programs,Structural sums and coordinate scan with the same retention predicate.,Work2.Arithmetic.CountBridge.effectiveV0Safe_spec,external-checks/W16SafeV.lean:57,5632,13203761
+S1 and S2 §7,Contract comparisons,Order of quantifiers and conjunction restored by explicit logical equivalences.,Work2.W16.Effective.accuracy_iff,external-checks/W16EffectiveMatch.lean:42,13180,13197437
+S1 and S2 §7,Contract comparisons,Order of quantifiers and conjunction restored by explicit logical equivalences.,Work2.W16.Effective.uniform_iff,external-checks/W16EffectiveMatch.lean:55,8377,13198505

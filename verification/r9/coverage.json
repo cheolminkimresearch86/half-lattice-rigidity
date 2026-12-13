@@ -1,0 +1,16 @@
+{
+  "direct_mapped": 57,
+  "direct_rows": 406,
+  "distinct_component_names": 79069,
+  "distinct_targets": 82,
+  "mapped": 115,
+  "mapped_R9": 11,
+  "mapped_W17": 108,
+  "mapped_kinds": {
+    "def": 49,
+    "thm": 66
+  },
+  "mapped_overlap": 4,
+  "named_only_R9": 44,
+  "named_overlap": 75516
+}

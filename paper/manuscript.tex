@@ -1,0 +1,754 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools}
+\usepackage[top=22mm,bottom=22mm,left=24mm,right=24mm]{geometry}
+\usepackage[hidelinks]{hyperref}
+\usepackage{microtype,needspace}
+\hypersetup{pdftitle={Half-Lattice Rigidity and a Stability Criterion for the Zeros of the Riemann Zeta Function},pdfauthor={Cheolmin Kim}}
+\setlength{\emergencystretch}{1em}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\newtheorem{corollary}{Corollary}
+\newtheorem{proposition}{Proposition}
+\theoremstyle{remark}\newtheorem*{remark}{Remark}
+\newcommand{\R}{\mathbb R}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\E}{\mathbb E}
+\newcommand{\PP}{\mathbb P}
+\newcommand{\calS}{\mathcal S}
+\newcommand{\sinc}{\operatorname{sinc}}
+\newcommand{\supp}{\operatorname{supp}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\dist}{\operatorname{dist}}
+\title{Half-Lattice Rigidity and a Stability Criterion\protect\\[2pt]
+for the Zeros of the Riemann Zeta Function}
+\author{Cheolmin Kim\\[2pt]\small Independent researcher, Republic of Korea}
+\date{12 December 2026 \quad $\cdot$ \quad v1.0.1}
+\begin{document}
+\maketitle
+\begin{abstract}
+How many restricted correlations force a counting process to be simple? For a stationary process of intensity one supported on a random translate of $\frac12\Z$, agreement with the sine process through order four suffices, assuming finite local fourth moments. The tests have compact Fourier support in $\sum_j|\xi_j|<2$. We also determine the reduced pair measure. An explicit nonsimple law agrees through order three, whereas for ergodic laws agreement through order three suffices with finite local third moments. The proof combines a parity restriction on collisions with self-averaging of a quadratic statistic. We give a polynomial stability estimate without exact lattice support. Under the Riemann hypothesis this estimate transfers to zeta zeros, with a computable starting height uniform in the short-gap radius for each positive rational tolerance. If, in addition, the proportion of consecutive gaps a fixed positive distance from $\frac12\Z$ tends to zero for every such distance, then the zeros are simple in density one and satisfy the Essential Simplicity Hypothesis. Ordinary AH-Pairs suffices for this gap condition, which permits zero gaps.
+\end{abstract}
+\noindent\small\textbf{Keywords:} Riemann zeta function, zero multiplicity, restricted correlations, point processes, half-lattice, Alternative Hypothesis.\\
+\textbf{2020 MSC:} 11M26 (primary); 60G55, 11M06 (secondary).
+\normalsize
+
+\section{Introduction and main results}\label{sec:intro}
+Montgomery's pair correlation theorem \cite{Mont} and the higher correlations of Rudnick and Sarnak \cite{RS} identify sine statistics of zeta zeros under the Riemann hypothesis (RH) on a restricted Fourier region. Lagarias and Rodgers \cite{LR} constructed a simple half-lattice process reproducing the restricted correlations at every order. We ask a converse question. If the law is allowed to put several occurrences at one location, how many correlation orders force simplicity?
+
+The half-lattice arises in the Alternative Hypothesis (AH), which proposes half-integer normalized spacings for zeta zeros. The possible existence of Landau--Siegel zeros is a historical motivation \cite{BGST}. For a stationary law, frequencies contribute on $\sum_j\xi_j=0$. At order two our restriction there becomes $|\xi_1|<1$, reaching the Nyquist boundary for lattice spacing $a=1/2$. The uniqueness theorem of Lagarias and Rodgers \cite[Theorem 1.4]{LRmimic} uses all orders and a coordinate bandwidth strictly greater than $1/(2a)$. At the boundary, pair information leaves an undetermined spectral atom. We eliminate it using orders three and four.
+
+The rigidity here concerns simplicity and the pair measure. We do not determine the full law. Number rigidity concerns a different question, recovery of the number of points in a region from its exterior \cite{CN}. Gon\c{c}alves, de Laat and Leijenhorst \cite{GLL} use higher correlations to bound multiplicities without a lattice hypothesis.
+
+We use $\widehat f(\xi)=\int_{\R^n}f(x)e^{-2\pi i x\cdot\xi}\,dx$ and write
+\[
+ S(x)=\frac{\sin\pi x}{\pi x},\quad S(0)=1,
+ \qquad \rho_n(x_1,\ldots,x_n)=\det[S(x_i-x_j)]_{i,j=1}^n.
+\]
+A counting process means a random locally finite integer-valued measure $X=\sum_i\delta_{x_i}$; the labels distinguish occurrences, not necessarily locations. For a test $F$ on $\R^n$, put $X^{[n]}(F)=\sum_{i_1,\ldots,i_n\,\mathrm{distinct}}F(x_{i_1},\ldots,x_{i_n})$. Denote by $\mathcal B_n$ the set of Schwartz functions on $\R^n$ whose Fourier transforms have compact support contained in $\{\xi:\sum_i|\xi_i|<2\}$. The sine process is the stationary determinantal process of intensity one with factorial densities $\rho_n$; these densities are in $[0,1]$ by positivity and Hadamard's inequality.
+
+\Needspace{11\baselineskip}
+\begin{theorem}[Half-lattice simplicity]\label{thm:lattice}
+Let $X$ be stationary under real translations, with intensity one and $\E X(I)^4<\infty$ for each bounded interval $I$. Suppose that almost surely its support is contained in a translate of $a\Z$, where $a=1/2$. If
+\begin{equation}\label{eq:match}
+ \E X^{[n]}(F)=\int_{\R^n} F(x)\rho_n(x)\,dx\qquad(F\in\mathcal B_n,\ n=2,3,4),
+\end{equation}
+then $X$ is simple almost surely. Moreover the reduced pair measure (with the same-occurrence diagonal included) is
+\begin{equation}\label{eq:pairconclusion}
+ \mu=\delta_0+\frac12\sum_{j\in\Z}\bigl(1-S(j/2)^2\bigr)\delta_{j/2}.
+\end{equation}
+\end{theorem}
+The theorem allows nonergodic laws and makes no independence assumption on a choice of lattice translate. Proposition~\ref{prop:sharp} establishes sharpness in this class by constructing a nonsimple mimic through order three, with collision intensity $1/16$ per unit length (ordered pairs of distinct occurrences at the same point). For ergodic laws, Corollary~\ref{cor:ergodic} establishes simplicity using only the pair and triple correlations and finite local third moments.
+
+\paragraph{The mechanism.} Let $c$ be the intensity of coincident distinct-occurrence pairs and $p$ the probability that the configuration is supported on a translate of $\Z$. The pair correlations leave a single possible spectral atom, of mass $c/2$ in the covariance normalization of Section~\ref{sec:pair}. The three-point test confines all collisions to the configurations counted by $p$. A finite alternating sum gives $c\ge p/2$, whereas four-point self-averaging and two frequency cutoffs determine the conditional collision intensity and yield $c=p/4$. The incompatibility of these two relations forces $p=c=0$. Sections~\ref{sec:pair}--\ref{sec:contradiction} establish these steps; the construction in Section~\ref{sec:sharp} shows how a collision atom can survive without the fourth-order constraint.
+
+\subsection{Quantitative stability}\label{sec:quantmain}
+The same argument gives a stability principle: replace the alternating sum by a weighted frequency average, exact parity support by alignment in a finite window, and self-averaging by a variance estimate. Both arguments use the same construction of an inner and an edge frequency cutoff. For a stationary counting process $X$, let $\kappa_2$ be its reduced factorial pair measure: anchor the first occurrence in $[0,1)$, count distinct occurrence labels, and record their signed differences in expectation. Define
+\[
+ A_d(X)=\kappa_2([-d,d]),\qquad
+ D_{M,\delta}(X)=\kappa_2\{u:|u|\le M,\ \dist(u,\tfrac12\Z)\ge\delta\}.
+\]
+Both quantities are ordered distinct-occurrence pair intensities per unit length; in particular a double point contributes two ordered pairs at gap zero. The following bound gives an explicit modulus of stability.
+
+\Needspace{10\baselineskip}
+\begin{theorem}[Quantitative half-lattice stability]\label{thm:quant}
+Let $X$ satisfy the stationarity, unit-intensity, local fourth-moment and correlation hypotheses of Theorem~\ref{thm:lattice}, without assuming lattice support. Fix $0<d<1/2$ and $M\ge1$, and set
+\[
+ \delta_M=\min\{M^{-1},(1/2-d)/2\}.
+\]
+Then
+\begin{equation}\label{eq:quantitative}
+ D_{M,\delta_M}(X)\le M^{-2}\quad\Longrightarrow\quad A_d(X)\le 2\cdot10^8M^{-1/4}.
+\end{equation}
+\end{theorem}
+Appendix~\ref{app:quantitative} makes the parity argument quantitative through a triple test and two quadratic Fourier tests. On a translated half-lattice $D_{M,\delta}=0$ for every positive $\delta$, so $M\to\infty$ gives $A_d=0$, an alternative proof of simplicity in Theorem~\ref{thm:lattice}. Section~\ref{sec:pair} then gives the pair measure. The exact-lattice argument also identifies the spectral obstruction underlying the ergodic refinement and the sharpness construction.
+
+\subsection{Arithmetic consequences}\label{sec:arithmetic} Let $\gamma_i$ be the positive ordinates of the nontrivial zeros of $\zeta$, counted with multiplicity, and set $y_i=\gamma_i\log\gamma_i/(2\pi)$. The arithmetic results use RH to obtain the restricted correlations of these real unfolded ordinates; the point-process results above are independent of RH.
+
+For $0<d<1/2$, $M>0$, and $\delta>0$, define the following ordered distinct-occurrence pair counts per unit unfolded length (the partner index ranges over all positive ordinates):
+\begin{align}
+ A_d(V)&=\frac1V\#\{(i,j):i\ne j,\ 0<y_i\le V,\ |y_i-y_j|\le d\},\label{eq:shortdensity}\\
+ D_{M,\delta}(V)&=\frac1V\#\{(i,j):i\ne j,\ 0<y_i\le V,\ |y_i-y_j|\le M,\notag\\
+ &\hspace{42mm}\dist(y_i-y_j,\tfrac12\Z)\ge\delta\}.\label{eq:defectdensity}
+\end{align}
+The intensities are normalized by unfolded length. The Riemann--von Mangoldt formula gives $N(\phi^{-1}(V))\sim V$ for $\phi(t)=t\log t/(2\pi)$ at large positive $t$, so normalization by the number of zero occurrences gives the same asymptotic criterion. Coincident occurrences are included in $A_d$.
+
+\Needspace{11\baselineskip}
+\begin{corollary}[Arithmetic stability]\label{cor:stability}
+Assume RH. Fix $d\in(0,1/2)$ and $\varepsilon>0$, and choose
+\begin{align*}
+ M&=\max\{1,(4\cdot10^8/\varepsilon)^4\},\qquad \delta_M=\min\{M^{-1},(1/2-d)/2\},\\
+ M_*&=2M,\qquad \delta_*=\delta_M/2,\qquad \eta=M^{-2}.
+\end{align*}
+There exists $V_0$ such that, for every real $V\ge V_0$,
+\begin{equation}\label{eq:stability}
+ A_d(V)\ge\varepsilon\quad\Longrightarrow\quad \min\{D_{M,\delta_M}(V),D_{M_*,\delta_*}(V)\}\ge\eta.
+\end{equation}
+For positive rational $\varepsilon$ one can compute a natural number $V_0(\varepsilon)$ from $\varepsilon$ alone. This single threshold works simultaneously for every real $0<d<1/2$. No gap hypothesis is imposed. In particular, if along a sequence $V_l\to\infty$ the defect intensity tends to zero for every fixed $M,\delta>0$, then $A_d(V_l)\to0$ for each fixed $d\in(0,1/2)$.
+\end{corollary}
+The two conclusions in \eqref{eq:stability} are nested. The anchor and the denominator $V$ are unchanged, while the window grows and the distance cutoff decreases. Hence $D_{M,\delta_M}(V)\le D_{2M,\delta_M/2}(V)$. We display both bounds to retain the two scales of the transfer.
+
+Appendix~\ref{app:effective} proves both assertions by the same periodic transfer, using the finite-test stability estimate of Appendix~\ref{app:quantitative}. The criterion is particularly relevant near gap zero: for $0<r<d<1/2$, the pairs counted by $A_d-A_r$ are already counted by $D_{d,\min(r,1/2-d)}$.
+
+For the application to simplicity, it suffices to control consecutive gaps rather than all pairs in a bounded window. List the positive unfolded ordinates in nondecreasing order, including multiplicities, and write
+\begin{equation}\label{eq:gapdefect}
+ B_\tau(V)=\#\{i:0<y_i\le V,\ \dist(y_{i+1}-y_i,\tfrac12\Z)\ge\tau\}.
+\end{equation}
+The gap hypothesis below requires $B_\tau(V)=o(V)$ for every fixed $\tau>0$. It allows zero gaps and imposes no rate as $\tau$ decreases. For example, the abstract sequence $y_{2k-1}=y_{2k}=2k$ for $k\ge1$ has density one and no exceptional gaps, yet every occurrence has a coincident partner. This example concerns the gap condition alone and makes no claim about zeta zeros. The restricted correlations provide the additional input in the arithmetic argument. The hypothesis is a consecutive-gap formulation of the idea of permitting exceptional zeros in Baluyot et al.\ \cite[Remark 2]{BGST}.
+
+\Needspace{8\baselineskip}
+\begin{theorem}[Arithmetic consequence under a density-one gap condition]\label{thm:zeta}
+Assume RH and $B_\tau(V)=o(V)$ for every fixed $\tau>0$. For each fixed $0<d<1/2$,
+\begin{equation}\label{eq:short}
+ \#\{(i,j):i\ne j,\ 0<y_i\le V,\ |y_i-y_j|\le d\}=o(V).
+\end{equation}
+In particular the pair density $P_0(T)$ of \cite{BGST} tends to one and the Essential Simplicity Hypothesis (ESH) holds.
+\end{theorem}
+The second index ranges over all positive ordinates. The estimate controls both coincident occurrences and small nonzero gaps. By contraposition, under RH a positive upper limit of the multiplicity-counted nonsimple fraction forces a positive upper density of consecutive gaps at some fixed positive distance from the half-integers. The passage from consecutive gaps to pair defects is the content of Section~\ref{sec:gaptransfer}; it also shows that ordinary AH-Pairs, and hence Strong AH-Pairs, imply the density condition. The latter permits zero and exceptional gaps, unlike the strong asymptotic law for gaps near \emph{positive} half-integers excluded by Bondarenko and Heap \cite[Corollary 2]{BH} under RH and their exceptional-sequence assumption.
+
+\paragraph{Scope of the hypotheses.} RH enters through the arithmetic correlation input. We keep it explicit in all arithmetic conclusions. Only Theorem~\ref{thm:zeta} and its consequences require the additional gap assumption. The results for stationary processes are unconditional.
+
+\section{Reduced correlations and the covariance spectrum}\label{sec:pair}
+\subsection{Stationary measures and frequency pairings}
+For a stationary process of intensity $\lambda$ and finite local $n$th moments, $\kappa_n$ records the differences from the first occurrence anchored in $[0,1)$, with distinct labels. Stationarity and uniqueness of Lebesgue measure give
+\begin{equation}\label{eq:anchor}
+ \E X^{[n]}(F)=\int_{\R}\int_{\R^{n-1}} F(x,x+u_2,\ldots,x+u_n)\,d\kappa_n(u)\,dx.
+\end{equation}
+Indeed, on each bounded Borel set of differences the anchor measure is locally finite and translation invariant; its unit-interval mass defines $\kappa_n$. The identity holds for nonnegative or absolutely integrable tests. Permuting labels gives evenness of $\kappa_2$ and invariance of $\kappa_3$ under $(u,v)\mapsto(v,u)$ and $(u,v)\mapsto(-u,v-u)$. The raw reduced pair measure is $\mu=\kappa_2+\lambda\delta_0$; the added atom records identical occurrences. With finite local second moments, stationarity and Cauchy--Schwarz bound its cell masses uniformly, using the unit anchor interval and a partner interval of length two.
+
+For a relative Schwartz test $h$, set $F(x)=w(x_1)h(x_2-x_1,\ldots,x_n-x_1)$ with a Schwartz anchor $w$ of integral one. The frequencies on the zero-sum slice are $(-\sum_{i=2}^n\xi_i,\xi_2,\ldots,\xi_n)$. If their $\ell^1$ norm is uniformly less than two on $\supp\widehat h$, a sufficiently narrow compact support for $\widehat w$ ensures $F\in\mathcal B_n$. By \eqref{eq:anchor}, matching at order $n$ implies
+\begin{equation}\label{eq:reduced}
+ \kappa_n(h)=\int h(u_2,\ldots,u_n)\rho_n(0,u_2,\ldots,u_n)\,du_2\cdots du_n.
+\end{equation}
+Conversely, integrating the anchor in any $F\in\mathcal B_n$ gives a relative Schwartz test with Fourier transform equal to the zero-sum slice of $\widehat F$, so the relative identities imply the full ones. Local moments, stationarity and Schwartz decay justify the integrals.
+
+Write $\check b$ for the inverse Fourier transform. For a continuous compactly supported real frequency weight $b$ whose inverse transform has summable cell suprema, define
+\[
+ \mathcal L_X(b)=\int\check b(u)\,d\mu(u).
+\]
+It is real and invariant under reflection of $b$, by evenness of $\mu$. If $b\ge0$, then $\mathcal L_X(b)\ge0$: for $B>0$, expansion of the finite ordinary square and the anchor identity give
+\begin{equation}\label{eq:positivepairing}
+ \frac1B\E\int b(\xi)\left|\sum_{x_a\in[0,B)}e^{2\pi i\xi x_a}\right|^2d\xi
+ =\int (1-|u|/B)_+\check b(u)\,d\mu(u).
+\end{equation}
+The diagonal has coefficient $\lambda$, and the intersection length of the two anchor intervals is $(B-|u|)_+$. Dominated convergence as $B\to\infty$ proves positivity. In particular, these pairings are monotone on real frequency weights in this class. For the sine process, $\mu_s=\delta_0+(1-S^2)\,du$ and Fourier inversion give
+\begin{equation}\label{eq:qspec}
+ \mathcal L_s(b)=b(0)+\int b(\xi)\min(|\xi|,1)\,d\xi.
+\end{equation}
+For example, $\int \check b(u)S(u)^2du=\int b(\xi)(1-|\xi|)_+d\xi$ by the Fourier integral of $S^2$. For a unit-intensity process satisfying the second-order matching, \eqref{eq:reduced} and the identical-occurrence atom give $\mathcal L_X(b)=\mathcal L_s(b)$ for every smooth real weight compactly supported in $(-1,1)$. We will use positivity even for conditional stationary laws, for which the matching itself need not hold.
+
+\subsection{The half-lattice covariance}
+At spacing $1/2$, lattice periodicity extends the known pair spectrum to the whole frequency circle except for one boundary point. Write $X=\sum_{j\in\Z}N_j\delta_{\theta+aj}$ with $a=1/2$, $0\le\theta<a$, $N_j\in\Z_{\ge0}$. On a nonempty configuration $\theta$ is the residue of any occupied location, and is measurable (for instance choose the occupied location closest to zero, breaking ties to the left). Set $\theta=0$ on the empty configuration. Translation by $a$ shifts the occupation sequence by one and leaves the phase fixed. Thus the sequence is stationary, and its local moments are finite since $N_0\le X([0,a])$.
+
+The unit anchor interval contains exactly the two lattice sites indexed by $0$ and $1$. Shift invariance therefore gives the mass of $\kappa_n$ at $(aj_2,\ldots,aj_n)$ as $a^{-1}\E\prod_j(N_j)_{m_j}$, where $m_j$ counts how often site $j$ occurs among $0,j_2,\ldots,j_n$ and $(N)_r=N(N-1)\cdots(N-r+1)$. This distinguishes coincident locations from repeated labels, and H\"older bounds the coefficients uniformly at each available moment order. In particular $\E N_0=a$ by unit intensity. No independence of $\theta$ is needed. Conversely, a lattice-stationary occupation process of mean $a$ with these reduced correlations becomes a real-stationary law by adding an independent uniform phase on $[0,a)$, and the anchor identity gives \eqref{eq:match}.
+
+Let $r_j=\Cov(N_0,N_j)$, and write its Herglotz representation
+\[
+ r_j=\int_{\R/2\Z}e^{\pi i j\alpha}\,d\sigma(\alpha),\qquad \sigma\ge0.
+\]
+The sequence $r_j$ is real and even, hence $\sigma$ is an even measure on the circle. The raw reduced pair measure is $\mu=2\sum_j(r_j+1/4)\delta_{j/2}$. Its Fourier transform is the periodization $4\sigma$ plus $\sum_{k\in\Z}\delta_{2k}$, where $\sigma$ is viewed as a measure on one period. Indeed the constant mean term is the normalized lattice comb, and Poisson summation, or the Fourier coefficients of the periodized measure, gives the factor $4$ for the covariance term. The pair identity \eqref{eq:reduced} fixes $\widehat\mu$ on $(-1,1)$ to be $\delta_0+|\alpha|\,d\alpha$, because $\widehat{S^2}(\alpha)=(1-|\alpha|)_+$. Consequently
+\begin{equation}\label{eq:sigma}
+ \sigma=\tfrac14|\alpha|\,d\alpha+\tfrac c2\delta_1\quad\text{on }\R/2\Z,
+ \qquad c=2\E(N_0)_2.
+\end{equation}
+Here $|\alpha|$ is evaluated on $[-1,1]$, with the endpoints identified. The boundary coefficient follows by taking total mass, since $r_0=1/4+\E(N_0)_2$, and the continuous part has mass $1/4$. Direct integration of the Fourier coefficients gives
+\begin{equation}\label{eq:cov}
+ r_j=r_j^0+\tfrac c2(-1)^j,\qquad
+ r_j^0=\tfrac12\mathbf1_{j=0}-\tfrac14S(j/2)^2.
+\end{equation}
+The nonnegative masses of the raw pair measure therefore satisfy
+\[
+ \mu(\{0\})=1+c,\qquad
+ \mu(\{j/2\})=\begin{cases}
+ \tfrac12+c,&j\ne0\text{ even},\\
+ \tfrac12-\tfrac{2}{\pi^2j^2}-c,&j\text{ odd}.
+ \end{cases}
+\]
+In particular $0\le c\le 1/2-2/\pi^2$, by the mass at $j=1$. These are the point-process analogues of the pair-density relations and bound in \cite[Theorem 1, (1.5)--(1.6)]{BGST}, with $1+c$ corresponding to the limiting density at zero. They do not by themselves force $c=0$.
+
+The summability $\sum_j|r_j^0|<\infty$ gives a direct interpretation of the atom. Put
+\[
+ Z_m(\alpha)=\frac1m\sum_{j=0}^{2m-1}N_j e^{\pi i j\alpha}.
+\]
+The mean of $Z_m(0)$ is one, and that of $Z_m(1)$ is zero. In the double sum for each variance the contribution from $r^0$ is bounded in absolute value by $(2/m)\sum_j|r_j^0|$. The alternating covariance term cancels at $\alpha=0$ and contributes exactly $2c$ at $\alpha=1$. Consequently
+\begin{equation}\label{eq:parityaverages}
+ Z_m(0)\longrightarrow1\quad\text{in }L^2,\qquad \E|Z_m(1)|^2\longrightarrow2c.
+\end{equation}
+In particular, the empty configuration has probability zero.
+
+\Needspace{8\baselineskip}
+\section{A three-point collision test}\label{sec:triple}
+The pair spectrum allows a positive collision intensity. To locate the configurations carrying it, we use a product of three sinc factors, one for each pair of a triple. On the half-lattice three distinct sites include two of the same parity, so one factor vanishes; repeated sites instead give a nonnegative value. Its expectation under the sine correlations is zero, yielding the following constraint.
+\begin{lemma}\label{lem:triple}
+Assume stationarity, unit intensity and half-lattice support as in Theorem~\ref{thm:lattice}, finite local third moments and \eqref{eq:match} at $n=3$. Almost surely $N_j\le2$ for all $j$, and if any $N_j=2$ then all sites of the opposite parity are empty.
+\end{lemma}
+\begin{proof}
+Use the relative test $\mathcal H(x,y)=S(x)S(y)S(x-y)$. The Fourier integral representation $S(x)=\int_{-1/2}^{1/2}e^{2\pi i tx}\,dt$ gives Fourier support in $|u|,|v|,|u+v|\le1$. This is the closure of the three-point relative region, since $|u|+|v|+|u+v|=2\max(|u|,|v|,|u+v|)$. To justify the boundary and the non-Schwartz test, use $\mathcal H_r(x,y)=S(rx)S(ry)S(r(x-y))$ with $1/2\le r<1$, multiplied by $\chi(\epsilon x,\epsilon y)$, where $\chi\in\calS(\R^2)$ has compact Fourier support and $\chi(0,0)=1$. As $r\uparrow1$, choose $\epsilon=\epsilon(r)>0$ tending to zero and small enough relative to $1-r$ that the Fourier support of the product remains strictly inside the required region. The tests are Schwartz (all derivatives of $\mathcal H_r$ are bounded). Uniformly in $r$ the absolute values are bounded by a constant times
+\[
+ [(1+|x|)(1+|y|)(1+|x-y|)]^{-1}.
+\]
+This envelope is integrable on $\R^2$ and summable on $(\tfrac12\Z)^2$: convolution of two factors $(1+|x|)^{-1}$ is $O(\log(2+|x|)/(1+|x|))$, as follows by splitting at distances $|x|/2$ from the two centers and bounding the remaining tail. The same argument works for the discrete sum. Since $\rho_3\le1$ and the lattice coefficients of $\kappa_3$ are uniformly bounded, dominated convergence in \eqref{eq:reduced} gives equality for $\mathcal H$ itself.
+
+The continuous sine integral is zero. In fact
+\[
+ \rho_3(0,x,y)=1-S(x)^2-S(y)^2-S(x-y)^2+2\mathcal H(x,y).
+\]
+Using $S*S=S$ (the convolution at each point is the $L^2$ pairing of two translates), one has $\iint \mathcal H=\int S^2=1$ and $\iint \mathcal H S(x)^2=\int S^4=2/3$. The other two subtractions give the same integral by changes of variables of determinant one. Also, by Plancherel with the triangular Fourier transform of $S^2$,
+\[
+ \iint \mathcal H^2=\int_{-1}^1(1-|t|)^3\,dt=\tfrac12.
+\]
+The envelope above justifies the integrals of all terms. Hence $\kappa_3(\mathcal H)=1-3(2/3)+2(1/2)=0$.
+
+At three distinct half-lattice locations there is a pair of the same parity, so its difference is a nonzero integer and $\mathcal H=0$. When two locations coincide the value is $S$ of the remaining difference squared; when all coincide it is one. Thus all contributions to $\kappa_3(\mathcal H)$ are nonnegative. The terms at $(0,0)$ and $(0,j/2)$ for odd $j$ give $\E(N_0)_3=0$ and $\E[(N_0)_2N_j]=0$, respectively. These nonnegative integer-valued quantities vanish almost surely, and a countable intersection over shifts proves the lemma.
+\end{proof}
+
+\section{Four-point self-averaging}\label{sec:selfavg}
+Lemma~\ref{lem:triple} leaves open a mixture with a component supported on a unit lattice. The unconditional pair identity alone does not determine that component's pair correlations. A spatial average of a pair statistic resolves this: its second moment involves at most four distinct labels, and the sine-process variance tends to zero. The resulting conditional mean is therefore fixed on every event of positive probability.
+\begin{lemma}\label{lem:avg}
+Let $X$ satisfy the stationarity, intensity, moment and correlation assumptions of Theorem~\ref{thm:lattice}, without the lattice-support assumption. Take a real even Schwartz function $f$ with $\supp\widehat f\subset(-b,b)$, $b<1/2$, and a nonnegative real Schwartz $w$ of integral one with compact Fourier support in $[-B_w,B_w]$. Then
+\begin{equation}\label{eq:avg}
+ \mathcal P_L=\frac1L\sum_{i\ne j}w(x_i/L)f(x_j-x_i)\ \longrightarrow\ I_f:=\int f(u)(1-S(u)^2)\,du
+ \quad\text{in }L^2.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Such a $w$ can be obtained by taking a normalized squared modulus of a Schwartz function with smooth compactly supported Fourier transform. Local fourth moments and stationarity imply integrability of all the Schwartz factorial sums below by H\"older and summation over unit cubes. For sufficiently large $L$, the first-moment test has Fourier $\ell^1$ support bounded by $2b+B_w/L<2$, so $\E \mathcal P_L=I_f$. The four-variable test in the square is
+\[
+ w(x_1/L)w(x_3/L)f(x_2-x_1)f(x_4-x_3)/L^2.
+\]
+It is Schwartz, with Fourier $\ell^1$ support bounded by $4b+2B_w/L<2$. Expand the square according to the partition of its four labels into identical occurrences, retaining $1\ne2$ and $3\ne4$. For a partition with $n$ blocks, the test is the restriction of this product to the corresponding identification diagonal in $\R^n$. The restriction is Schwartz and its Fourier support is contained in the image under summation of the frequencies within each block. This follows by Fourier inversion and integration along the fibers of that linear map. The $\ell^1$ norm cannot increase under this summation. Thus every term of the square, including all repeated-label terms, has order $n\in\{2,3,4\}$ and is eligible for \eqref{eq:match}. The entire second moment agrees exactly with that of the sine process, denoted $X_{\rm sin}$, for large $L$.
+
+For the sine process the contribution of four distinct labels, after setting $x_1=Lt$, $x_2=Lt+u$, $x_3=Ls$, $x_4=Ls+v$, is
+\[
+ \int w(t)w(s)f(u)f(v)\rho_4(Lt,Lt+u,Ls,Ls+v)\,dt\,ds\,du\,dv.
+\]
+For $s\ne t$ the cross-block entries tend to zero. Thus the determinant tends to $\rho_2(0,u)\rho_2(0,v)$, and its bound by one gives the limit $I_f^2$ by dominated convergence.
+
+In a three-label term the two edges share a vertex. Use an anchor and the two edge differences as coordinates, with Jacobian of absolute value one. Bound one $w$ by its supremum and integrate the other over the anchor. This yields a bound $L^{-1}\|w\|_\infty\|f\|_1^2$, since the density is at most one. The two-label terms obey the same estimate, using $\|f\|_2^2$. Summing the finitely many partitions gives $\E \mathcal P_L^2\to I_f^2$. The first-moment identity now proves \eqref{eq:avg}.
+\end{proof}
+In particular for any event of positive probability, conditioning on that event preserves the limit of the mean in \eqref{eq:avg}, by Cauchy--Schwarz. This assertion does not require the conditioned law to be real-stationary.
+
+\section{Parity averages and collision exclusion}\label{sec:contradiction}
+Let $E$ be the event that all occupied locations lie in a translate of $\Z$, and put $p=\PP(E)$. It is measurable by the integer-difference criterion and invariant under real translations. Almost surely on $E$ only one parity of the half-lattice can be occupied; by Lemma~\ref{lem:triple}, every collision lies in this event up to a null set. On $E$ we have $|Z_m(1)|=Z_m(0)$. Thus \eqref{eq:parityaverages} gives
+\begin{equation}\label{eq:lower}
+ 2c=\lim_{m\to\infty}\E|Z_m(1)|^2
+ \ \ge\ \lim_{m\to\infty}\E[\mathbf1_E Z_m(0)^2]=p.
+\end{equation}
+The last limit follows from $L^2$ convergence and hence $L^1$ convergence of the squares. The inequality uses only orders one and two.
+
+Suppose $p>0$. The conditioned process $X_E$ is stationary by invariance of $E$ and inherits finite local fourth moments. Its intensity is one: $X([0,m))=mZ_m(0)$, so $\E[Z_m(0)\mid E]$ equals its intensity and tends to one. By \eqref{eq:anchor}, its reduced factorial pair measure satisfies $\E(\mathcal P_L\mid E)=\kappa_{2,E}(f)$ for every $L$. Lemma~\ref{lem:avg} gives convergence of this conditional mean, with error at most $p^{-1/2}\|\mathcal P_L-I_f\|_2$. Thus
+\begin{equation}\label{eq:conditionalpair}
+ \kappa_{2,E}(f)=I_f\qquad(\supp\widehat f\subset(-b,b),\ b<1/2),
+\end{equation}
+for the real even Schwartz tests of Lemma~\ref{lem:avg}.
+
+For the collision mass we use two cutoffs shared with the quantitative argument. For $0<\gamma<1/8$ let $\rho_\gamma$ be an even probability density supported in $[-\gamma,\gamma]$, and set
+\begin{align}\label{eq:twocutoffs}
+ g_e&=\mathbf1_{[-1/2,1/2]}*\rho_\gamma,&
+ g_i&=\mathbf1_{[-1/2+2\gamma,\,1/2-2\gamma]}*\rho_\gamma,\notag\\
+ f_e&=\check g_e,& f_i&=\check g_i.
+\end{align}
+Then $g_e\ge g_i\ge0$, $g_i(0)=1$, and $g_i$ is supported in $[-1/2+\gamma,1/2-\gamma]$. Moreover $f_e(u)=S(u)\check\rho_\gamma(u)$, so $f_e(k)=\mathbf1_{\{k=0\}}$ for all $k\in\Z$. The difference $b_\gamma^*=g_e-g_i$ vanishes near zero, is supported in $(-1,1)$ and has integral $4\gamma$.
+
+Choose $\rho_\gamma$ smooth here, so the inverse transforms are Schwartz. Since $\kappa_{2,E}$ is supported on $\Z$, $\kappa_{2,E}(f_e)=\kappa_{2,E}(\{0\})$. Positivity of the pairings for the stationary laws on $E$ and its complement gives
+\[
+ 0\le p\,\mathcal L_{X_E}(b_\gamma^*)\le \mathcal L_X(b_\gamma^*)
+ =\mathcal L_s(b_\gamma^*)\le4\gamma.
+\]
+Here the complement is omitted if $p=1$; strict matching and \eqref{eq:qspec} give the equality and bound. Subtract the conditional same-occurrence contribution $4\gamma$ to get
+\[
+ -4\gamma\le\kappa_{2,E}(f_e)-\kappa_{2,E}(f_i)
+ \le4\gamma/p-4\gamma.
+\]
+By \eqref{eq:conditionalpair} and \eqref{eq:qspec},
+\[
+ \kappa_{2,E}(f_i)=g_i(0)-\int (1-|\xi|)g_i(\xi)\,d\xi
+ \longrightarrow\int_{-1/2}^{1/2}|\xi|\,d\xi=\tfrac14
+ \qquad(\gamma\downarrow0).
+\]
+Indeed $g_i$ converges almost everywhere to $\mathbf1_{[-1/2,1/2]}$ and is bounded by this indicator, so dominated convergence applies. The previous bound now gives $\kappa_{2,E}(\{0\})=1/4$. By the triple constraint,
+\[
+ c=\kappa_2(\{0\})=p\,\kappa_{2,E}(\{0\})=p/4,
+\]
+contradicting \eqref{eq:lower}. Thus $p=0$. Lemma~\ref{lem:triple} then gives $c=0$ directly, without conditioning on a null event. Since $c=2\E(N_0)_2$, stationarity and countability give simplicity almost surely. Substitution in \eqref{eq:cov} gives the pair measure \eqref{eq:pairconclusion}, completing the proof of Theorem~\ref{thm:lattice}.
+
+\Needspace{7\baselineskip}
+\begin{corollary}[Ergodic half-lattice simplicity]\label{cor:ergodic}
+Let $X$ satisfy the stationarity, intensity and half-lattice support assumptions of Theorem~\ref{thm:lattice}, with ergodicity under real translations. If $\E X(I)^3<\infty$ for every bounded interval $I$ and \eqref{eq:match} holds for $n=2,3$, then $X$ is simple almost surely.
+\end{corollary}
+\begin{proof}
+The pair calculation, Lemma~\ref{lem:triple}, and the finite-average inequality \eqref{eq:lower} use only moments through order three and the pair and triple identities. The event $E$ is invariant under every real translation, including translations that change $\theta$. Ergodicity gives $p=\PP(E)\in\{0,1\}$. If $p=1$, \eqref{eq:lower} implies $c\ge1/2$, contradicting $c\le1/2-2/\pi^2$ from Section~\ref{sec:pair}. Hence $p=0$, and Lemma~\ref{lem:triple} excludes all collisions. No fourth-order identity is used.
+\end{proof}
+
+\Needspace{12\baselineskip}
+\subsection{Sharpness of the order cutoff}\label{sec:sharp}
+The obstruction identified in Section~\ref{sec:pair} suggests a way to test sharpness: retain a Nyquist atom while reproducing the required diffuse spectrum. The mixture below has a component with double points; its moment differences from the discrete sine law alternate in a free lattice index through order three, making them invisible to the strict Fourier tests.
+\begin{proposition}[A nonsimple mimic through order three]\label{prop:sharp}
+There exists a real-stationary unit-intensity counting process on a random translate of $\frac12\Z$, with at most two occurrences at each site, satisfying \eqref{eq:match} for $n=2,3$ (and the one-point intensity identity) but having collision intensity $c=1/16$. In particular Theorem~\ref{thm:lattice} cannot be obtained from just the first three restricted correlation orders in the class of stationary processes used there.
+\end{proposition}
+\begin{proof}
+\emph{Construction.} Work first on the integer index lattice (physical site $j/2$). The following stationary laws have common mean $1/2$ per site. All block choices are independent conditional on the indicated uniform phase.
+\begin{itemize}
+\item $\mathsf{C}$: choose $P$ uniformly modulo four; in each pair $\{4k+P,4k+P+2\}$ put two particles at one of its sites, fairly, leaving all other sites empty.
+\item $\mathsf{B}$: choose $P$ uniformly modulo four; on each block $4k+P,\ldots,4k+P+3$ choose $(1,0,1,0)$ or $(0,1,0,1)$ fairly.
+\item $\mathsf{P}$: choose a uniform parity and occupy it once per site.
+\item $\mathsf{J}_d$ for positive odd $d$: choose a uniform parity $P$ and put one particle fairly at one end of every pair $\{2k+P,2k+P+d\}$. These pairs partition $\Z$.
+\end{itemize}
+\emph{Pair correlations.} Uniform phase makes each law invariant under one-site shifts. Only $\mathsf{C}$ has collisions; its collision intensity is one. Denote by $s(\alpha)$ four times the density of the continuous part of the centered covariance measure on $\R/2\Z$, and put $x=\pi\alpha$. Direct covariance calculation gives
+\begin{align*}
+ s_{\mathsf{C}}&=1-\cos(2x), & s_{\mathsf{B}}&=\tfrac12-\tfrac34\cos x+\tfrac12\cos(2x)-\tfrac14\cos(3x),\\
+ s_{\mathsf{P}}&=0, & s_{\mathsf{J}_d}&=\tfrac12(1-\cos(dx)).
+\end{align*}
+For clarity, the conditional centered fluctuations of $\mathsf{C}$ have phase-averaged covariances $1/2$ at lag zero and $-1/4$ at lags $\pm2$, zero elsewhere. Its conditional mean is one on the active parity and zero on the other, giving an atom $\frac14\delta_1$ in the covariance measure. For $\mathsf{B}$, the covariance is $\frac14(1-|h|/4)(-1)^h$ at $|h|<4$ and zero otherwise: the two sites must lie in the same block. For $\mathsf{J}_d$, the variance is $1/4$, and at either of lags $\pm d$ the probability of being matched is $1/2$, giving covariance $-1/8$; other nonzero lags have zero covariance. Both $\mathsf{B}$ and $\mathsf{J}_d$ have no covariance atoms. For $\mathsf{P}$ the entire covariance measure is $\frac14\delta_1$.
+
+The absolutely convergent Fourier expansion of the periodic triangle $|\alpha|$ on $[-1,1]$ is
+\[
+ |\alpha|=\sum_{d\ge1,\ d\ \mathrm{odd}}b_d(1-\cos(dx)),\qquad b_d=\frac{4}{\pi^2d^2},\quad \sum_d b_d=\frac12.
+\]
+Moreover $s_{\mathsf{C}}+2s_{\mathsf{B}}=\frac32(1-\cos x)+\frac12(1-\cos3x)$. Set $p_*=1/16$ and $v_d=2b_d-3p_*\mathbf1_{d=1}-p_*\mathbf1_{d=3}$. The weights $v_d$ are positive (at $d=1,3$ this follows already from $\pi^2<10$) and sum to $1-4p_*$. Form the mixture by choosing $\mathsf{C},\mathsf{B},\mathsf{P}$ with probabilities $p_*,2p_*,p_*$ respectively, and $\mathsf{J}_d$ with probability $v_d$. Since all the component means agree, their covariance measures mix linearly. The diffuse spectrum is exactly $|\alpha|$ in the normalization above and the total covariance measure is
+\[
+ \sigma_* = \tfrac14|\alpha|\,d\alpha+\tfrac{p_*}{2}\delta_1,
+ \qquad c_*=p_*.
+\]
+Thus the mean agrees with that of the half-discrete sine process with kernel $K_{ij}=\frac12 S((i-j)/2)$; the ordinary second moments differ from its second moments only by $\frac{p_*}{2}(-1)^{i-j}$, by \eqref{eq:cov}.
+
+\emph{Triple correlations.} Write $U_j=N_j-1/2$. The binary laws $\mathsf{B},\mathsf{P},\mathsf{J}_d$ are invariant under complementing every occupation, so their centered third moments vanish, including at repeated sites. The same holds for the reference: inclusion--exclusion gives the complement kernel $I-K$, and $I-K=DKD^*$ with $D_{jj}=(-1)^j$. The finite inclusion probabilities are unchanged by this diagonal conjugation and determine the binary law. For $\mathsf{C}$ condition on $P$. Write $U_j=b_j(P)+e_j$, with $b_j(P)=\frac12(-1)^{j-P}$ and $e_j=0$ on the inactive parity, $\pm1$ with opposite signs within each active pair. Conditional simultaneous sign reversal annihilates every odd product of the $e_j$. Also $\E b_i b_j b_k=0$ by parity averaging. The remaining terms in $\E U_iU_jU_k$ are $\E[b_i e_j e_k]$ and the two permutations. Each has the form $(-1)^i C(j,k)$ (or its permuted form) with $C$ bounded. This is true also when some indices coincide. Expanding $N_j=U_j+1/2$, the differences of ordinary moments of degrees two and three from the reference are consequently sums of bounded terms alternating in one free index, with coefficient independent of that index.
+
+\emph{Admissible tests.} Suspend the mixture and the reference by an independent uniform phase on $[0,1/2)$. To verify matching for every $F\in\mathcal B_n$, first integrate along the common translation to obtain
+\[
+ h(u_2,\ldots,u_n)=\int_\R F(t,t+u_2,\ldots,t+u_n)\,dt.
+\]
+The resulting expectations (ordinary or factorial) depend only on $h$, by lattice stationarity and integration of the phase as in Section~\ref{sec:pair}. Its Fourier transform is the zero-total-frequency slice of $\widehat F$; on that slice $\sum_i|\xi_i|<2$ implies $|\xi_i|<1$ for every coordinate. Compactness permits a Schwartz anchor $w$ of integral one and sufficiently narrow Fourier support so that $F_0(x)=w(x_1)h(x_2-x_1,\ldots,x_n-x_1)$ has each coordinate frequency strictly in $(-1,1)$ and belongs to $\mathcal B_n$. Replacing $F$ by $F_0$ leaves its expectation unchanged. For fixed values of the other coordinates, the one-dimensional Fourier transform of the corresponding slice of $F_0$ is supported in $(-1,1)$, by Fourier inversion in the other coordinates. Thus for any fixed phase and other indices, Poisson summation in the alternating index gives zero: the shifted sampling frequencies are the odd integers, outside that coordinate's support. The sums converge absolutely by bounded occupations and Schwartz decay. Hence all ordinary moment differences through order three integrate to zero. Passing from ordinary to occurrence-factorial moments subtracts the repeated-label terms: for order three these are the three pair terms on identification diagonals, with the single-index term added twice. Each such test lies in the corresponding strict class because identifying coordinates adds their frequencies and cannot increase the $\ell^1$ norm. Thus the factorial expectations match as well. 
+For completeness, one can see the comparison with the continuous sine process \cite[Theorem 4.7]{LR} directly on $F_0$. At a fixed phase, the reference factorial expectation is $2^{-n}$ times the sum of $F_0\rho_n$ on the translated product lattice of mesh $1/2$. The determinant vanishes at repeated sites. Each coordinate occurs in at most two sinc factors of a determinant term, so $\rho_n$ has coordinate bandwidth at most one and bounded derivatives of every order. Thus $F_0\rho_n$ is Schwartz with Fourier support in $(-2,2)^n$. Only the zero mode survives Poisson summation, giving $\int F_0\rho_n=\int F\rho_n$ by the common anchor integral. This proves the claim for the full admissible test classes.
+
+The mixture has positive probability $p_*$ of the component with all occurrences doubled and is nonergodic (the event of having any double is invariant). It has bounded local moments of every order and cannot satisfy the entire fourth-order test class, by Theorem~\ref{thm:lattice}.
+\end{proof}
+Corollary~\ref{cor:ergodic} explains why any such nonsimple mimic must be nonergodic. Sharpness here refers to the consecutive orders through four, not to fourth-order data alone.
+
+\section{Transfer to zeta zeros}\label{sec:transfer}
+The arithmetic application uses the same finite-test stability estimate as Theorem~\ref{thm:quant}. We recall the required correlation limit, obtain local moment bounds from it, and then use periodization for both parts of Corollary~\ref{cor:stability}. Appendix~\ref{app:effective} gives the common correlation and transfer argument, including its effective version.
+
+\subsection{Correlation input and local moments}
+Extend the sequence to both signs with multiplicities and put $y_j=\phi(\gamma_j)$, where $\phi(t)=t\log|t|/(2\pi)$. The first positive ordinate exceeds $14$ (see \cite{Zerodata}), so $\phi$ preserves signs and is increasing on the ordinates. Write $Y_V=\sum_j\delta_{y_j-U}$ with $U$ uniform on $[0,V]$. The translated form of the restricted correlation theorem of Rudnick and Sarnak \cite[Theorem 1.2]{RS}, related to \cite[Theorems 2.3--2.4]{LR}, is
+\begin{equation}\label{eq:lrinput}
+ \lim_{V\to\infty}\E Y_V^{[n]}(F)=\int_{\R^n}F(x)\rho_n(x)\,dx.
+\end{equation}
+\begin{lemma}[Translated correlations]\label{lem:rsbridge}
+Under RH, \eqref{eq:lrinput} holds for every fixed $n\ge2$ and all $F\in\mathcal B_n$ (in particular for $n=2,3,4$), and for $n=1$ and every Schwartz $F$.
+\end{lemma}
+\begin{proof}
+The ordinary-moment argument of Section~\ref{app:effcorr}, followed by the unfolding and cumulative averaging of Section~\ref{app:efftransfer}, proves \eqref{eq:lrinput} for arbitrary fixed order in the strict band. It gives effective convergence for the explicit tests used in the stability argument. For $n=1$ with arbitrary Schwartz $F$, integrate the sum of translates over $[0,V]$. Replacing this integral by $N(\phi^{-1}(V))\int F$ costs $O_F(\log(2+V))$. Indeed the error for a given occurrence $y$ is bounded by $C_F(1+\dist(y,\{0,V\}))^{-2}$, by integrating the Schwartz tails on the part of the center interval that was omitted or added. Summing this bound with the unit-count estimate $O(\log(2+|y|))$ gives the asserted error. Divide by $V$ and use Riemann--von Mangoldt. All sums count occurrences, including multiplicities.
+\end{proof}
+
+Let $Q(u)=\#\{j:y_j\in[u,u+1]\}$. For every fixed integer $m\ge1$ we have
+\begin{equation}\label{eq:moment}
+ \int_{-Z}^{Z}Q(u)^m\,du\ll_m Z+1\qquad(Z\ge1).
+\end{equation}
+Indeed, the nonnegative Schwartz majorant $\varphi_m$ of Section~\ref{app:effcorr} is at least one on $[-1/2,1/2]$ and has $m$-fold bandwidth less than two. Expand the ordinary $m$th moments of $Y_Z(\varphi_m(\cdot-1/2))$ and $Y_Z(\varphi_m(\cdot+1/2))$ into factorial terms. Lemma~\ref{lem:rsbridge} bounds both uniformly, since every identification preserves strict bandwidth. They bound the integrals of $Q(u)^m$ over $[0,Z]$ and of $Q(u-1)^m$ over $[0,Z]$, after division by $Z$. Conjugation symmetry gives $Q(-u)=Q(u-1)$. Bounded $Z$ causes only a bounded contribution by local finiteness and the unit-count estimate. This proves \eqref{eq:moment}; it is the local-moment input needed below (compare the Fujii bound in \cite[Corollary 35]{ADR}).
+
+\subsection{The stability criterion}
+The periodic law $X_V^{\mathrm{per}}$ defined in Section~\ref{app:efftransfer} has, for every fixed strict test, the same limiting expectation as $Y_V$. The seven bounds of Appendix~\ref{app:quantitative} require only finitely many such tests at fixed parameters. The endpoint estimate also compares its sharp reduced pair counts with \eqref{eq:shortdensity}--\eqref{eq:defectdensity}. Thus the robust estimate applies directly to the stationary periodic law at large finite $V$. Section~\ref{app:efftransfer} proves Corollary~\ref{cor:stability} for real parameters. For positive rational $\varepsilon$ it supplies a computable threshold uniform in $d$.
+
+\subsection{Consecutive gaps and vanishing short-pair density}\label{sec:gaptransfer}
+To apply Corollary~\ref{cor:stability} we must pass from exceptional consecutive gaps to exceptional pairs. We separate pairs by index distance: local moments control pairs with many intervening occurrences, while a bounded index distance lets us sum the errors of the consecutive gaps. This shows that the density-one hypothesis of Theorem~\ref{thm:zeta} implies $D_{M,\delta}(V)\to0$ for every fixed $M,\delta>0$. Let $C_i$ count all other positive occurrences within distance $M$ of $y_i$. The moment bound \eqref{eq:moment} gives
+\[
+ \sum_{0<y_i\le V} C_i^2\ll_M V+1.
+\]
+Indeed, for $u\in[y_i-1,y_i]$, the interval $[u-M,u+M+1]$ contains $y_i$ and every such partner. Its count (including both signs if desired) is denoted by $C(u)$. Integrating over these unit anchor intervals gives a bound by $\int_{-1}^V C(u)^3\,du$: at most $C(u)$ of the anchor intervals contain any $u$. Covering the moving interval by a fixed number of unit cells, using $(\sum a_j)^3\le k^2\sum a_j^3$ for $k$ nonnegative summands, and applying \eqref{eq:moment} proves the estimate. Thus pairs with $|j-i|>K$ and $|y_j-y_i|\le M$ have density $O_M(1/K)$ for each integer $K\ge1$, since they require $C_i>K$ and contribute at most $C_i$ per anchor.
+
+For $|j-i|\le K$, a defect requires at least one intervening consecutive gap of distance at least $\delta/K$ from the half-integers. Otherwise addition of the nearest half-integers gives total distance strictly below $\delta$. A specified gap index $m$ can be crossed by at most $K(K+1)/2$ forward pairs with index difference at most $K$, and hence at most $K(K+1)$ ordered pairs. Both endpoints of every pair counted here are at most $V+M$, so the intervening gaps have left endpoints at most $V+M$. Consequently
+\begin{equation}\label{eq:gaptransfer}
+ D_{M,\delta}(V)\le \frac{C_M}{K}+K(K+1)\frac{B_{\delta/K}(V+M)}{V}\qquad(V\ge1),
+\end{equation}
+where $C_M$ is independent of $V,K,\delta$. For fixed $K$, the second term tends to zero by the assumed density condition; then let $K\to\infty$. Corollary~\ref{cor:stability} gives $A_d(V)\to0$ for each $0<d<1/2$, proving \eqref{eq:short}. In particular under RH, if $\limsup_{V\to\infty}A_d(V)>0$ for some such $d$, then $\limsup_{V\to\infty}B_\tau(V)/V>0$ for at least one fixed $\tau>0$. The same implication holds if the multiplicity-counted nonsimple fraction has positive upper limit, by the inequality below. This contrapositive does not assert a positive limiting density in the absence of a limit.
+
+We use the ordinary AH-Pairs hypothesis of \cite[\S1, (1.2)--(1.3)]{BGST}: for every fixed $M>0$, with a positive decreasing error function $R(T)\to0$, all pairs in $T/\log^2T<\gamma,\gamma'\le T$ with $|\gamma-\gamma'|\log T/(2\pi)\le M$ have normalized difference $k/2+O_M((|k|+1)R(T))$ for an integer $k$. The error is uniform over the indicated pairs, including repeated ordinates with difference zero. Strong AH-Pairs \cite{BGST} implies this condition: for fixed $M,\mathcal M>0$, the ordinary window lies in the strong window once $2\pi M/\log T\le\mathcal M$, and $R(T)\log T\to0$ implies $R(T)\to0$. The bound $k=O_M(1)$ follows by absorbing the $O(|k|R(T))$ error for large $T$.
+
+To verify that ordinary AH-Pairs implies the density condition, we first bound its defect pairs in every fixed window. On a dyadic unfolded anchor block $[B,2B]$ write $H=\phi^{-1}(B)$ for large $B$. If $|y_i-y_j|\le M$ and the anchor is in this block, both ordinates lie in $[H/2,3H]$ for all sufficiently large $B$. The derivative $\phi'(t)=(\log t+1)/(2\pi)$ differs from $\log(4H)/(2\pi)$ by $O(1)$ there; the physical difference is $O_M(1/\log H)$. Therefore
+\[
+ y_i-y_j=(\gamma_i-\gamma_j)\frac{\log(4H)}{2\pi}+O_M(1/\log H).
+\]
+The ordinary hypothesis at cutoff $4H$ applies with a sufficiently large fixed normalized window depending only on $M$; the lower cutoff $4H/\log^2(4H)$ is below $H/2$. It implies uniformly on these pairs that $\dist(y_i-y_j,\frac12\Z)=o_M(1)$. For any fixed $\delta>0$ there are thus no defect pairs on any sufficiently large dyadic anchor block, and the remaining bounded-height anchors have only finitely many partners at bounded unfolded distance. In particular $D_{M,\delta}(V)=o(1)$. Consecutive gaps of length at most $M$ violating tolerance $\tau$ are counted by $V D_{M,\tau}(V)$. The number of longer consecutive gaps with left endpoint at most $V$ is at most $V/M+1$, by disjointness of their interiors up to $V$ and the possible last gap crossing $V$. Thus $\limsup B_\tau(V)/V\le1/M$ for every fixed $M$, proving the asserted density condition.
+
+\paragraph{Consequence for AH-Pairs.}
+Thus under RH, ordinary AH-Pairs in the sense of \cite{BGST}
+suffices for Theorem~\ref{thm:zeta}, including ESH. No additional
+Strong AH-Pairs assumption is needed. The implications just proved
+do not establish strict separation of the hypotheses. In particular
+we make no assertion that the zeta zeros satisfy the gap condition.
+
+\paragraph{The two counts in essential simplicity.}
+Put $L_T=\log T/(2\pi)$. Following \cite[(1.2), (1.4), (1.7)]{GLSS},
+write $m_\rho$ for analytic multiplicity and
+$M_\gamma=\sum_{\Im\rho=\gamma}m_\rho$, summing over distinct zeros.
+The two counts are
+\[
+ N^*(T)=\sum_{\substack{\rho\ \mathrm{distinct}\\0<\Im\rho\le T}}m_\rho^2,
+ \qquad
+ N^{\circledast}(T)=\sum_{\substack{\gamma\ \mathrm{distinct}\\0<\gamma\le T}}M_\gamma^2 .
+\]
+The second counts all ordered equal-height pairs, including the
+identical occurrence. Off the critical line, different zeros at one
+height contribute cross terms to the second sum. Under RH there is
+only one possible zero at each occupied height, so the counts agree.
+By \eqref{eq:short} at $V=\phi(T)$,
+\[
+ 0\le N(T)-N_{\rm simple}(T)
+ \le\sum_{\substack{\rho\ \mathrm{distinct}\\0<\Im\rho\le T}}m_\rho(m_\rho-1)
+ =N^{\circledast}(T)-N(T)=o(\phi(T)).
+\]
+Indeed the sum counts the coincident pairs of distinct labels,
+up to a bounded initial segment. Since $N(T)\sim TL_T=\phi(T)$,
+we have both $N^{\circledast}(T)=TL_T+o(TL_T)$ (ES1) and density-one
+simplicity. The latter alone would not control this quadratic sum.
+
+For (ES2), let $N(T,\lambda)$ count the pairs with
+$0<\gamma_i,\gamma_j\le T$ and $0<(\gamma_i-\gamma_j)L_T\le\lambda$.
+Fix $0<\lambda<d<1/2$. Outside a bounded initial range the mean
+value theorem gives $|y_i-y_j|\le(1+1/\log T)\lambda<d$
+for large $T$. The omitted pairs contribute $O(1)$ by local
+finiteness and the shrinking physical window. Hence even the
+two-sided count of distinct labels with
+$|\gamma_i-\gamma_j|L_T\le\lambda$ is $o(N(T))$.
+For every positive $\lambda_0(T)\to0$ use
+$N(T,\lambda_0(T))\le N(T,\lambda)$ eventually. This proves
+$N(T,\lambda_0(T))=o(TL_T)$ (ES2). Both parts precede any
+restriction to the narrower height window below.
+
+For $P_0(T)$ in \cite[(1.2), (1.4)]{BGST}, fix $0<\Delta\le1/2$ (their $\delta$) and $M\ge1$. Count ordered labels, including $i=j$, with $T/\log^2 T<\gamma_i,\gamma_j\le T$ and
+\[
+ z=(\gamma_j-\gamma_i)\log T/(2\pi),\qquad |z|\le M,\qquad -\Delta/2<z\le\Delta/2.
+\]
+Divide this count by $\phi(T)$. The sign convention for $z$ is immaterial by interchange of the two labels. Pairs with $i\ne j$ in this bin have $|\gamma_i-\gamma_j|\log T/(2\pi)\le\Delta/2\le1/4$. Both ordinates are between $T/\log^2T$ and $T$, so the mean value theorem yields $|y_i-y_j|\le(1+1/\log T)/4<d$ for any fixed $1/4<d<1/2$ and large $T$. Their number is $o(\phi(T))$ by \eqref{eq:short}. The identical-label diagonal contributes $N(T)-N(T/\log^2T)\sim\phi(T)$, so $P_0(T)\to1$. This proves the remaining claim of Theorem~\ref{thm:zeta}. If ordinary AH-Pairs also holds, \cite[Theorem 1]{BGST} and $P_0(T)\to1$ give their Corollary 2 pair-density values for every fixed half-integer (with a sufficiently large fixed pair window). These agree with the masses in \eqref{eq:pairconclusion}.
+
+\section{Discussion}\label{sec:discussion}
+The constructions of Lagarias and Rodgers \cite{LR} and Tao \cite{Tao} establish compatibility of the half-lattice with the restricted correlations. Theorem~\ref{thm:lattice} forces simplicity and determines the pair measure at this boundary of the Fourier region. Proposition~\ref{prop:sharp} and Corollary~\ref{cor:ergodic} distinguish the roles of the third and fourth orders. Full-law uniqueness is a separate question.
+
+For zeta zeros, Baluyot et al.\ \cite[Theorems 1--2]{BGST} derive pair-density relations and obtain ESH under RH and Strong AH-Pairs. Goldston et al.\ \cite[Theorems 1 and 4, arXiv v1]{GLSS} obtain ESH without RH from AH-Pairs together with AH-Weak Density, a condition on sums of neighboring bin densities and partial sums over half-integer bins. Our argument retains RH. It derives the vanishing of short-pair density from restricted higher correlations and \eqref{eq:gaptransfer}, with no prescribed rate for exceptional consecutive gaps. The hypotheses in these comparisons matter. In particular, the upper bound $1/2$ for the lower limit of normalized gaps under RH \cite{BHhalf} concerns a subsequence. It is compatible with \eqref{eq:short}. Unconditional positive-proportion estimates for simple critical-line zeros \cite{AF} address another question.
+
+\paragraph{Computing the threshold.}
+The polynomial estimate in Theorem~\ref{thm:quant} gives a sufficient modulus. Appendix~\ref{app:effective} explains the transfer, following the prime-moment method of Rodgers \cite{RodgersCLT}. The accompanying supplement details the finite calculation behind Corollary~\ref{cor:stability}. For orders $2\le n\le4$ the basic probes are products of $e^{2\pi i q_j x_j}\chi(x_j/D)$ with rational $q_j$, positive integral $D$ and $\sum_j(|q_j|+1/D)<2$, where $\chi$ is defined in Section~\ref{app:certificate}. An independent eighth-moment bound controls the removal of smoothing. The smoothing width is fixed from the target accuracy before the height is chosen. Merging equal labels costs a factor at most $(1+2^{16})^4$ in passing from ordinary to factorial errors. The resulting finite list of height bounds, including the endpoint errors, is independent of $d$. A second implementation evaluates finite sums and grid maxima by structural recursion and agrees with the original for every rational input. No attempt was made to optimize the constants or to evaluate the resulting integer. Computability here gives no guarantee of a practical starting height.
+
+\begin{remark}[Why the statistical conclusion is density-one]
+Fix a realization in the full-measure set of \cite[Theorem 5.3 and \S5, arXiv v3]{LR}. The discrete sine kernel tends to zero at large separations, so the block determinants for two separated inclusion events factor in the limit. Inclusion--exclusion gives mixing for cylinder events and hence ergodicity for the half-step shift. The one-site mean $1/2$ gives density one per unit length. The cited theorem gives simultaneous empirical limits for Schwartz tests on discrete shifts. Integrate over one half-step to pass to continuous translation: bounded site counts give a summable product envelope uniform in this shift. The resulting limits agree with the sine values in the restricted band by \cite[Theorem 4.7, arXiv v3]{LR}. Choose disjoint consecutive occupied pairs of bounded gap (infinitely many exist by density one), at positive locations increasing at least geometrically. Move one occurrence of each pair onto the other. All gaps remain half-integers, counts are at most two per site, and infinitely many double points have density zero. For each fixed rapidly decreasing relative test, reanchoring at a changed label bounds its contribution uniformly by summable cell envelopes. For a direct error bound telescope over slots of an ordered tuple, keeping its labels distinct. For a changed label originally at $y$, integration over centers in $[0,V]$ costs at most $C(1+\dist(y,[0,V]))^{-2}$, using cubic decay in this slot and summable decay in the other slots. Bounded displacements only change $C$. There are $O(\log(2+V))$ changed labels inside, and the sum outside is $O(1)$ by bounded cell counts. The restricted correlation limits therefore persist. For a full-coordinate Schwartz test, integrate out the anchor as in Section~\ref{sec:pair}. Replacing the resulting sum with the cumulative translated-test integral costs only $O(1)$ before normalization: a differing tuple has a coordinate at distance at least $\dist(u,\{0,V\})$ from the center $u$, and bounded cell counts with a Schwartz envelope give an integrable boundary tail. The same limits therefore hold in the translated formulation. The statistical conditions admit model sequences with infinitely many double points of density zero.
+\end{remark}
+
+\paragraph{Formal verification.}
+The accompanying archive contains the Lean~4.36.0 proofs and separately stated specifications with checked connecting theorems. The project was rebuilt from source (637 modules) in a fresh working directory with a separate home and caches, using pinned external dependencies. This was a same-host run, with prebuilt dependencies. The official kernel replay and \texttt{leanchecker} checks were supplemented by Nanoda~0.4.17 and Con-Ron~0.1.0 in verified mode on a common export for 75 selected declarations and their dependencies. The export matched the preceding audit byte for byte. The transitive axiom audit allowed only \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. The checks cover the formal statements and proofs, including threshold correctness. The supplement identifies the comparison proofs and checker versions. The translation from prose, export interface and execution environment remain open to independent review.
+
+\paragraph{Disclosure.}
+AI tools assisted with the mathematical arguments, formalization, checks and writing. The verification record describes machine checks. The manuscript has not undergone independent peer review.
+
+\appendix
+\section{A common quantitative stability estimate}\label{app:quantitative}
+The finite averages and two cutoffs of Section~\ref{sec:contradiction} have quantitative counterparts: a weighted alternating phase detects local parity alignment, and a weighted pair statistic measures its near-zero pairs. Throughout this appendix $X$ is stationary under real translations. Its intensity $\lambda$ may differ from one. Write $q=10^{-24}$ and, for $0<t\le1/16$, put $M=q^{-1}t^{-4}$, $\delta=\delta_M$. We shall prove $A_d(X)\le200t$ from $D=D_{M,\delta}(X)\le2M^{-2}$ and seven bounds on a few correlation statistics. The main estimates are $p\le20A/9+6t$ and $A\le5p/16+50t$, where $A$ counts near-zero pairs and $p$ is the probability of local parity alignment. Their leading coefficients have product $25/36<1$. Section~\ref{app:certificate} obtains the seven bounds from finite strict-band tests and deduces Theorem~\ref{thm:quant}, including small $M$.
+
+\subsection{Moment bounds and quadratic statistics}\label{app:moments}
+We use the reduced measures and positive frequency pairings of Section~\ref{sec:pair}, with intensity $\lambda$ and with subscript $s$ for the reference sine process. Under the unit-cell bound $\|X(J)\|_4\le5$, intervals of length two or three have norms at most $10$ or $15$ by Minkowski. For $I_i=[i,i+1)$, H\"older gives
+\begin{equation}\label{eq:qmombound}
+ \kappa_2(I_i)\le50,\qquad \kappa_3(I_i\times I_j)\le500.
+\end{equation}
+Here partners of anchors in $[0,1)$ lie in $[i,i+2)$ and $[j,j+2)$. In particular $\mu$ has uniformly bounded cell masses.
+
+For a continuous integrable window $g$ with summable cell suprema, the inverse transform of $|\widehat g|^2$ is the autocorrelation $g*\widetilde g$, $\widetilde g(x)=\overline{g(-x)}$, whenever $\widehat g$ is compactly supported. The cell suprema of this autocorrelation are summable: if $a_j=\sup_{I_j}|g|$, they are bounded by the discrete convolution of $(a_j)$ with a reflection and two adjacent shifts of $(a_j)$. Expansion of the ordinary square therefore gives $\E|X(g)|^2=\mathcal L_X(|\widehat g|^2)$ by absolute integration and evenness of $\mu$, including the identical-occurrence diagonal.
+
+\subsection{Windows and test statistics}\label{app:windows}
+Use the fixed windows and scales
+\begin{align*}
+ v(s)&=\frac{S(s/16)^8}{(\int S(r/16)^{16}\,dr)^{1/2}},\qquad w=v^2,\qquad \gamma=t,\\
+ L&=10^4t^{-9/8},\qquad R=16L t^{-3/16}=160000t^{-21/16},\qquad I=[-R,R].
+\end{align*}
+The denominator of $v$ exceeds one, since on $[-1,1]$ Bernoulli's inequality and the sinc Taylor bound give $S(s/16)^{16}\ge 1-16\pi^2/(6\cdot16^2)>1/2$. Therefore $0\le v\le1$, $\|v\|_2=1$, $\|v\|_1\le16$ (use $S^8\le S^2$), and $\supp\widehat v\subset[-1/4,1/4]$; Plancherel gives $\|v'\|_2\le\pi/2<2$. In particular $\int w=1$ and $\supp\widehat w\subset[-1/2,1/2]$. All window inequalities $M\ge12$, $2R\le M$, $L\ge10/\gamma$, and $R\ge16L$ follow from the choices and $0<t\le1/16$.
+
+For integral comparison we use the even, nonincreasing-in-$|s|$ majorant $U(s)=\min(1,(6/|s|)^8)$, not monotonicity of $v$ itself. It follows that
+\begin{align*}
+ \sum_j\sup_{x\in I_j}v(x/L)&\le 2+2L\int_0^\infty U(s)\,ds
+ =2+2L\frac{48}{7}\le16L,\\
+ T_v:=\int_{|s|>R/L}v(s)\,ds&\le \frac{2\cdot6^8}{7\cdot16^7}t^{21/16}<0.002t^{21/16},\\
+ T_w:=\int_{|s|>R/L}w(s)\,ds&\le T_v.
+\end{align*}
+Let $\rho(z)=\frac{15}{16}(1-z^2)^2\mathbf1_{[-1,1]}(z)$, and $\rho_\gamma(z)=\gamma^{-1}\rho(z/\gamma)$. This is an even probability kernel, of supremum at most $1/\gamma$; the weak second derivative of $\rho$ has $L^1$ norm at most 15. Inverse Fourier transformation and two integrations by parts give $|\check\rho(s)|\le\min(1,|s|^{-2})$. Define the envelope (with value one at zero)
+\[
+ m_\gamma(u)=\min(1,|u|^{-1})\min(1,|\gamma u|^{-2}).
+\]
+It is even and decreasing in $|u|$. The sum of its suprema on unit cells is at most $2(1+\int_0^\infty m_\gamma)=5+2\log(1/\gamma)$. Under the unit-cell hypothesis in \eqref{eq:robustbounds} we obtain
+\begin{equation}\label{eq:qJ}
+ A:=\kappa_2((-\delta,\delta))\le100,\qquad
+ J:=\int m_\gamma\,d\kappa_2\le50(5+2\log(1/\gamma)).
+\end{equation}
+
+Use the frequency cutoffs $g_e,g_i,f_e,f_i$ from \eqref{eq:twocutoffs} with this polynomial kernel. In particular $f_e(u)=S(u)\check\rho(\gamma u)$ and $f_e(k)=\mathbf1_{\{k=0\}}$ for integers $k$. Both inverse transforms have absolute value at most $m_\gamma$ (integrate the interval indicator explicitly). Also $\|f_e'\|_\infty\le 2\pi(1/2+\gamma)<4$. For a real even test $f$, write
+\[
+ Q(f)=\frac1L\sum_{a\ne b}v(x_a/L)v(x_b/L)f(x_b-x_a).
+\]
+Write $H(u,v)=S(u)S(v)S(u-v)$, $N_w=L^{-1}X(w(\cdot/L))$, $m_i=\E_s Q(f_i)$, and
+\[
+ O(f)=Q(f)+f(0)L^{-1}\sum_a v(x_a/L)^2.
+\]
+The statistic $O(f)$ includes the identical-occurrence diagonal. Choose an even nonnegative smooth probability density $\beta$ supported in $[-1,1]$, and let $\beta_a(x)=a^{-1}\beta(x/a)$. Set
+\[
+ b_\gamma=\mathbf1_{[-1+5\gamma/4,\,1-5\gamma/4]}*\beta_{\gamma/4},\qquad h_*=\frac{t}{5120R^2}.
+\]
+Suppose that $D=D_{M,\delta}(X)\le2M^{-2}$ and that the following bounds hold (the interval $J$ is any unit cell):
+\begin{equation}\label{eq:robustbounds}\begin{aligned}
+ |\lambda-1|&\le t/100, &\|X(J)\|_4&\le5,\\
+ |\kappa_3(H)|&\le h_*, &|\mathcal L_X(b_\gamma)-\mathcal L_s(b_\gamma)|&\le t/100,\\
+ \E(N_w-1)^2&\le (4L^2)^{-1}+t^2/100,\\
+ \E(Q(f_i)-m_i)^2&\le 8t+t/4, &\E O(f_e-f_i)&\le4t+t/4.
+\end{aligned}\end{equation}
+These are the seven sufficient bounds. The following sections prove $A_d(X)\le200t$ under them. Their finite strict-test justification is given in Section~\ref{app:certificate}.
+
+\subsection{Control of the negative part of the triple test}\label{app:triple}
+Write $h_i=(1+|i|)^{-1}$ and $C_i=\sum_j h_jh_{i-j}$. If $\mathsf H_k=\sum_{m=1}^k m^{-1}$, then for $i\ge1$ summing over $0\le j\le i$ and the two outer rays gives
+\[
+ C_i=\frac{2\mathsf H_{i+1}}{i+2}+\frac{2(\mathsf H_{i+1}-1)}{i}.
+\]
+Also $C_{-i}=C_i$ and $C_0\le3$. Thus $C_i\le 6(1+\log(1+|i|))/(1+|i|)$. Integral comparison of the decreasing function $(1+\log x)/x^2$ gives
+\begin{align*}
+ \sum_{i,j}h_i h_j h_{i-j}&\le30,\\
+ \sum_{\max(|i|,|j|)\ge M/4}h_i h_j h_{i-j}
+ &\le \frac{24(2+\log \lceil M/4\rceil)}{\lceil M/4\rceil}
+ \le \frac{100(2+\log M)}{M}\quad(M\ge12).
+\end{align*}
+For $u\in I_i$, $v\in I_j$, the arguments $u,v,u-v$, also after shifts of $u,v$ of absolute size at most $\delta\le1/16$, are within $9/8$ of the respective indices $i,j,i-j$. In such a range $|S(x)|\le3/(1+|k|)$ and $|S'(x)|\le5/(1+|k|)$ for the corresponding index $k$: for $|k|\le2$ use $|S|\le1$, $|S'|\le\pi/2$ from the Fourier integral, and for $|k|\ge3$ use $|x|\ge |k|-9/8$ and the bounds $1/(\pi |x|)$ and $1/|x|+1/(\pi x^2)$. Hence the cell envelope for $|H|$ is $27h_i h_j h_{i-j}$; a shift of $u,v$ by at most $\delta$ changes $H$ by at most $180\delta h_i h_j h_{i-j}$, by telescoping the three factors (argument shifts at most $\delta,\delta,2\delta$). These bounds also provide absolute integrability of $H$.
+
+Let $H_- = \max(-H,0)$ and $H_+=\max(H,0)$. Restrict first to the symmetric region where all three differences have absolute value at most $M$. Outside it $\max(|u|,|v|)>M/2$, so the envelope, \eqref{eq:qmombound} and the tail estimate give a contribution at most $1350000(2+\log M)/M$. Inside the region, call a triple good when every difference is at distance less than $\delta$ from $\frac12\Z$. Snap $u,v$ to their nearest half-integers. At snapped arguments $H$ is nonnegative: three distinct half-lattice locations have a nonzero integer difference, while coincident locations give a squared sinc or one. The negative part for good triples is consequently at most $2700000\delta$ after summation.
+
+For the remaining triples, by the reanchoring symmetries of $\kappa_3$ and symmetry of $H_-$ and the region, it suffices to bound three times the contribution with the first pair defective. Let $B_i$ count defect pairs anchored in $[0,1)$ and with difference in $I_i$, and let $D_i=\E B_i$ (defects here include the condition $|u|\le M$). Then $\sum_i D_i=D$. With $V_j=X([j,j+2))$ and $B_i\le X([0,1))X([i,i+2))$, Cauchy--Schwarz followed by H\"older gives
+\[
+ \E(B_i V_j)\le \sqrt{D_i}\,\sqrt{\E(B_i V_j^2)}\le\sqrt{5000D_i}.
+\]
+This bounds the triple count even after the restrictions on the third label are dropped. Since $\|(h_i C_i)_i\|_2\le\sum_i h_i C_i\le30$, Cauchy--Schwarz in $i$ bounds this part by $3\cdot27\cdot71\cdot30\sqrt D=172530\sqrt D$. With $|\kappa_3(H)|\le h_*$ from \eqref{eq:robustbounds}, we obtain
+\begin{equation}\label{eq:qe3}
+ e_3:=\int H_+\,d\kappa_3
+ \le 4\cdot10^6\left(\delta+\sqrt D+\frac{2+\log M}{M}\right)+h_*.
+\end{equation}
+In particular no moments beyond order four enter the estimate.
+
+\subsection{The local parity event}\label{app:parity}
+Let $G$ be the event that no pair inside $I$ is a defect. By stationarity and $2R\le M$, $\PP(G^c)\le2RD$. On $G$ and for a nonempty window choose the least occupied location $\theta$, and, since $|x-\theta|\le2R\le M$ for every occupied location $x\in I$, snap each location to $\theta+\frac12\Z$ with error less than $\delta$. Each pair difference is within $2\delta<1/4$ of its snapped difference; the latter must be the unique nearest half-integer. By $G$ the error of the difference itself is therefore less than $\delta$. In particular a gap of absolute value less than $\delta$ is exactly a pair snapped to one site. Let $E\subset G$ be the event that all snapped sites have one parity (include an empty window), and put $p=\PP(E)$. These are measurable events: $G$ excludes defective pairs, and within $G$, $E$ excludes pairs whose nearest half-integer difference is an odd half-integer; both are conditions on finite counts in $I$.
+
+On $G\setminus E$ each near ordered pair inside $I$ has a third occurrence of opposite snapped parity inside $I$. For such a triple, the two differences to the third point are within $\delta$ of the same odd half-integer. The sine numerators have the same sign and magnitude at least $1/2$, and the denominators have the same sign and magnitude at most $2\pi R$. Also $S$ of the near gap is at least $1/2$. Consequently $H_+\ge1/(32\pi^2 R^2)>1/(320R^2)$ for this triple. This pointwise estimate will be used to count near pairs rather than the probability of a mixed window.
+
+\subsection{The frequency bound for parity alignment}\label{app:nyquist}
+Put $G_\gamma=\mathbf1_{[-1,1]}*\rho_\gamma$ and $\Phi_\gamma=\check G_\gamma$. Then
+\[
+ \Phi_\gamma(u)=\frac{\sin(2\pi u)}{\pi u}\check\rho(\gamma u),\qquad \Phi_\gamma(0)=2.
+\]
+The near region contributes at most $2\lambda+2A$ to $\int\Phi_\gamma\,d\mu$, including the same-occurrence atom. At other good differences of absolute value at most $M$, the distance to a nonzero half-integer is less than $\delta$, and $|u|\ge1/2-\delta$. Thus $|\Phi_\gamma(u)|\le5\delta\min(1,|\gamma u|^{-2})$. The cell sum of the latter envelope without $5\delta$ is at most $2(1+2/\gamma)$, and \eqref{eq:qmombound} bounds this contribution by $10^5\delta/\gamma$. Defects cost at most $2D$. Beyond $M$, use $|\Phi_\gamma(u)|\le\gamma^{-2}|u|^{-3}$; summing the cell bound over the two tails, using $M\ge12$ and integral comparison from $\lfloor M\rfloor-1\ge M/2$, costs at most $10^4(\gamma M)^{-2}$. Hence
+\begin{equation}\label{eq:qPhi}
+ \mathcal L_X(G_\gamma)\le 2\lambda+2A+10^5\delta/\gamma+2D+10^4(\gamma M)^{-2}.
+\end{equation}
+Let $J_N=[1-\gamma/20,1+\gamma/20]$ and $W=L^{-1}\sum_a w(x_a/L)e^{2\pi i x_a}$. The weight $B_+(\xi)=|\widehat w(L(\xi-1))|^2$ is bounded by one and supported in $J_N$; put $B_-(\xi)=B_+(-\xi)$. The nonnegative $G_\gamma$ is one on $[-1+\gamma,1-\gamma]$, is $1/2$ at $1$, and has Lipschitz constant at most $1/\gamma$. Therefore, since $b_\gamma$ is between zero and one on the central band and vanishes elsewhere,
+\[
+ G_\gamma\ \ge\ b_\gamma+\tfrac9{20}(B_++B_-).
+\]
+The supports of the central term and the two edge terms are disjoint. The inverse transforms of all weights here have summable cell suprema, by the sinc envelope for $G_\gamma$, smoothness of $b_\gamma$, and the autocorrelation formula for the window terms. Apply positivity \eqref{eq:positivepairing}, reflection invariance and $\E|W|^2=\mathcal L_X(B_+)$. The central weight is one on $[-1+3\gamma/2,1-3\gamma/2]$, so $\mathcal L_s(b_\gamma)\ge1+(1-3\gamma/2)^2\ge2-3\gamma$. Thus \eqref{eq:robustbounds} and \eqref{eq:qPhi} give
+\begin{equation}\label{eq:qmass}
+ \E|W|^2\le\frac{10}{9}\left(2A+2(\lambda-1)+3t+t/100+10^5\delta/t+2D+10^4(tM)^{-2}\right).
+\end{equation}
+On $E$, phases inside $I$ are within $2\pi\delta$ of a common unit phase. Consequently $|W|\ge(1-2\pi\delta)N_w-2N_{w,\rm out}$, where $N_{w,\rm out}$ restricts the density sum to $\R\setminus I$. This includes the empty-window case. Using $1-|W|^2\le2(1-|W|)_+$, stationarity and Cauchy--Schwarz yields
+\[
+ p\le\E|W|^2+2\E|N_w-1|+4\pi\delta\lambda+4\lambda T_w.
+\]
+The density-square hypothesis gives $2\E|N_w-1|\le L^{-1}+t/5$. In \eqref{eq:qmass} the $3t$ term contributes $10t/3$ and the intensity and central-test errors together contribute at most $t/30$. Since $\lambda\le2$, $\delta\le qt^4$, $D\le2q^2t^8$, $(tM)^{-2}=q^2t^6$, $L^{-1}\le10^{-4}t$ and $T_w<0.002t^{21/16}$, the remaining errors are less than $t$. In particular
+\begin{equation}\label{eq:qp}
+ p\le\frac{20}{9}A+6t.
+\end{equation}
+
+\subsection{The weighted quadratic test}\label{app:quadratic}
+The reference bounds needed in \eqref{eq:robustbounds} follow from the sine determinant and \eqref{eq:qspec}. First, $\E_s N_w=1$ and $\E_s(N_w-1)^2\le1/(4L^2)$, by integrating $|\widehat w(L\xi)|^2|\xi|$ over $|\xi|\le1/(2L)$. The tests for $Q(f_i)$ and its square have Fourier $\ell^1$ bandwidth at most $2(1/2-\gamma)+1/(2L)$ and $4(1/2-\gamma)+1/L<2$, respectively. Their occurrence-partition expansion is the one in Lemma~\ref{lem:avg}; the extra partner windows have total bandwidth included in these bounds.
+
+For the reference variance, use the determinant expansion quantitatively. In the four-distinct-label part of the variance, the four block-preserving permutations in the expansion of $\rho_4$ cancel $\rho_2\rho_2$. Each of the other 20 permutations contains at least two cross-block sinc factors. Bound their product using $|ab|\le(a^2+b^2)/2$ and the remaining factors by one. In coordinates consisting of the two anchors and the two within-pair differences, one can integrate a cross-block sinc square in the second anchor (its integral is one); integrate a $v$ weight at the first anchor and bound the other three weights by $\|v\|_\infty$. This costs at most $L^{-1}\|v\|_1\|v\|_\infty^3\|f_i\|_1^2$ per permutation. The four three-label terms have the same bound, by integrating one anchor and the two edge differences; the two two-label terms replace $\|f_i\|_1^2$ by $\|f_i\|_2^2$. As a result
+\[
+ \Var_s Q(f_i)\le\frac{16}{L}\bigl(24\|f_i\|_1^2+2\|f_i\|_2^2\bigr).
+\]
+Here $\|f_i\|_1\le3+2\log(1/\gamma)$ by the envelope, and $\|f_i\|_2^2\le1$ by Plancherel. With $x=\log(1/t)$, elementary differentiation gives $(3+2x)^2e^{-x/8}\le1024e^{-29/16}<200$ for $x\ge0$. Our scales give $\Var_s Q(f_i)\le7.6832t<8t$.
+
+For the reference mean, use the kernel $K_L(z)=L|\widehat v(Lz)|^2$. Its integral is one and its support lies in $[-1/(4L),1/(4L)]$. The autocorrelation identity and Fourier inversion give $\E_s O(f_i)=\mathcal L_s(g_i*K_L)$, while $\E_s[O(f_i)-Q(f_i)]=f_i(0)=1-4\gamma$. All frequencies in the convolution are in $(-1,1)$. The value at zero is one, and the density contribution in \eqref{eq:qspec} is bounded by $\int g_i(\xi)|\xi|d\xi+1/(4L)\le1/4+1/(4L)$; the latter inequality uses $0\le g_i\le\mathbf1_{[-1/2,1/2]}$. Hence
+\[
+ 0\le m_i\le1/4+4\gamma+1/(4L)<1.
+\]
+In fact, $(g_i*K_L)(0)=1$ and the density contribution is nonnegative, so subtracting $1-4\gamma$ leaves $m_i\ge0$. The convolution of $g_e-g_i$ with $K_L$ is supported inside $(-1,1)$ away from zero and has integral $4\gamma$. Thus $\E_s O(f_e-f_i)\le4\gamma$ by \eqref{eq:qspec}. These reference estimates justify the tolerances of the quadratic hypotheses.
+
+For the unknown process, $O(f_e-f_i)\ge0$ pointwise, by writing it as the integral of a squared window sum against the nonnegative weight $g_e-g_i$. Its omitted diagonal is nonnegative, so $Q(f_e)-Q(f_i)\le O(f_e-f_i)$. Apply Cauchy--Schwarz on $E$ with the reference center $m_i$, and use $\sqrt{p(8t+t/4)}\le p/16+33t$. By \eqref{eq:robustbounds},
+\begin{equation}\label{eq:qE}
+ \E[\mathbf1_E Q(f_e)]\le p m_i+p/16+33t+4t+t/4\le5p/16+42t.
+\end{equation}
+
+\subsection{Counting near pairs and closing the constants}\label{app:closure}
+Put $Q_N=Q(\mathbf1_{(-\delta,\delta)})$. The reduced measure formula gives $\E Q_N=\int_{|u|<\delta}R_v(u/L)\,d\kappa_2(u)$, where $R_v(s)=\int v(r)v(r+s)\,dr$. Since $0\le R_v\le1$ and $|1-R_v(s)|\le\|v'\|_2|s|\le2|s|$, we have $A\le\E Q_N+200\delta/L$.
+
+On $E$, for pairs inside $I$, the nearest integer difference is within $\delta$ of the actual gap, by the uniqueness argument in Section~\ref{app:parity}. Hence
+\[
+ |f_e(u)-\mathbf1_{(-\delta,\delta)}(u)|\le4\delta m_\gamma(u).
+\]
+For a gap near zero use the derivative bound; for a nonzero integer gap use $|\sin\pi u|\le\pi\delta$. In the range $1-\delta\le|u|<1$ the factor $1/|u|$ is at most $16/15$, which is absorbed by 4. The expected snapping error is thus at most $4\delta J$ by the reduced measure identity and $R_v\le1$.
+
+On $G^c$ use $\|Q_N\|_2\le1200$: near pairs anchored in $I_j$ are bounded in number by $X(I_j)X([j-1,j+2))$, of $L^2$ norm at most $5\cdot15=75$. Multiply by the supremum of the anchor window, bound the partner window by one, and sum using the cell estimate in Section~\ref{app:windows}. Cauchy--Schwarz bounds the expected contribution on $G^c$ by $1200\sqrt{2RD}$. On $G\setminus E$, for each near pair inside $I$, use the third witness of Section~\ref{app:parity}, whose contribution is at least $1/(320R^2)$. Multiplying by $L^{-1}v(x_a/L)v(x_b/L)\le L^{-1}v(x_a/L)$, summing over triples with distinct labels and using the reduced measure identity bounds the expected contribution by $320 R^2\|v\|_1 e_3\le5120 R^2 e_3$.
+
+For clarity let $Q^I$ denote the same sum with both labels in $I$, and $Q_N^I=Q^I(\mathbf1_{(-\delta,\delta)})$. The decomposition used here is
+\begin{align*}
+ Q_N={}&Q_N-Q_N^I+\mathbf1_E\bigl(Q_N^I-Q^I(f_e)\bigr)
+ +\mathbf1_E\bigl(Q^I(f_e)-Q(f_e)\bigr)\\
+ &+\mathbf1_E Q(f_e)+\mathbf1_{G\setminus E}Q_N^I+\mathbf1_{G^c}Q_N^I.
+\end{align*}
+Removing or restoring pairs outside $I$ in $Q_N$ and $Q(f_e)$ costs in total at most $2(A+J)T_v$: for each outside anchor use the reduced pair measure and bound the partner window by one, then use symmetry for an outside partner. The absolute-value bound works also with event indicators. Combining these estimates with \eqref{eq:qE},
+\begin{align}\label{eq:qAerrors}
+ A\le {}&\frac{5}{16}p+42t+200\delta/L+4\delta J+2(A+J)T_v\notag\\
+ &+1200\sqrt{2RD}+5120R^2 e_3.
+\end{align}
+For the chosen scales, $200\delta/L$ and $4\delta J$ are at most $t$ each; the tail is at most $2t$ since $2(A+J)T_v\le0.2(7+2x)t^{21/16}$, $x=\log(1/t)$, and $(7+2x)e^{-5x/16}\le7$. The bad-event term is at most $1200\sqrt{640000}\,q\,t^{4-21/32}<t$. Finally, by \eqref{eq:qe3},
+\[
+ 5120R^2e_3\le 0.000524288(5+24\log10+4x)t^{11/8}+t<2t.
+\]
+Here $xe^{-3x/8}\le8/(3e)$ and $5+24\log10<61$. The first two bounds use $\delta\le qt^4$, $L\ge1$, \eqref{eq:qJ} and $xe^{-a x}\le1/(ae)$ for $a>0$. Substitution into \eqref{eq:qAerrors} and \eqref{eq:qp} gives
+\[
+ A\le5p/16+50t\le25A/36+(415/8)t,
+ \qquad A\le(3735/22)t<170t.
+\]
+Every gap with $\delta\le|u|\le d<1/2$ is defective, since $\delta\le(1/2-d)/2$ and $M\ge d$. Hence $A_d\le A+D\le200t$, proving the estimate under the seven bounds.
+
+\subsection{Finite strict-band tests and the exact case}\label{app:certificate} We next show that the seven bounds follow from sufficiently accurate agreement with the sine process on a finite list of Schwartz factorial tests in $\mathcal B_n$, $1\le n\le4$. The list and positive tolerances are independent of $d$ and can be constructed effectively for rational $t$. For general real $t$ we use only existence. Fix the smooth bump $b(x)=\exp[-1/(1-4x^2)]$ on $|x|<1/2$, zero elsewhere, and $\chi=|\check b|^2/(\int b)^2$. Use the same type of bump, dilated and normalized, for $\beta$. Then $0\le\chi\le1$, $\chi(0)=1$, $\widehat\chi$ is a probability density supported in $[-1,1]$, and $|1-\chi(x)|\le2\pi|x|$. These bumps have computable derivative bounds: each derivative inside its support is a finite sum of rational functions times the exponential, bounded using $s^j e^{-s}\le(j/e)^j$. Normalizing integrals have positive computable lower bounds on inner subintervals.
+
+First use $\varphi_s(x)=(6/5)S(3x/8)^2\chi(x/1000)\ge1$ for $|x|\le1/2$ since $S(x)\ge1-\pi^2x^2/6$ on this interval after scaling and $\chi(x/1000)\ge1-\pi/1000$. For $1\le j\le4$, the tensor $\varphi_s^{\otimes j}$ is strictly admissible since $4(3/8+1/1000)<2$. With $Y=X([-1/2,1/2))$ we have $(Y)_j\le X^{[j]}(\varphi_s^{\otimes j})$. The sine expectation of the latter is at most $(16/5)^j$ by $\rho_j\le1$ and $\int\varphi_s\le16/5$. Requiring absolute error at most one on each of the four tensors gives
+\[
+ \E Y^4=\E\big[(Y)_4+6(Y)_3+7(Y)_2+(Y)_1\big]
+ \le 244591/625<5^4 .
+\] Stationarity gives the required unit-cell bound without a preliminary uniform moment assumption. A one-point test of integral one gives the intensity tolerance.
+
+For the triple condition choose $H_{r,a}(u,v)=S(ru)S(rv)S(r(u-v))\chi(au)\chi(av)$, with $1/2\le r<1$ and $4a<2(1-r)$. Its relative zero-sum bandwidth is at most $2r+4a<2$. For effective approximation to $H$, use the envelope $432h_j h_k h_{j-k}$ for the difference, uniformly in $r\ge1/2$. By Section~\ref{app:triple}, its sum on $\max(|j|,|k|)\ge K$ is at most $432\cdot24(2+\log K)/K$. Choose $K$ to make this at most $h_*/4000$; on the remaining at most $4K^2$ cells, the derivative bound on $S$ and the bound on $\chi-1$ give a difference at most $2\pi(1-r)K+4\pi aK$. Choose positive rational $1-r,a$ sufficiently small that the inside sum is at most $h_*/4000$, retaining the strict bandwidth margin. The $\kappa_3$ cell bound $500$ and the sine cell bound one now bound the approximation errors by $h_*/4$ and $h_*/2000$, respectively. Require absolute error at most $h_*/2$ for $H_{r,a}$ with a narrow integral-one anchor. This yields the triple condition since $\kappa_{3,s}(H)=0$.
+
+The pairing $\mathcal L_X(b_\gamma)$ uses the narrow anchor and the inverse Fourier transform of $b_\gamma$, plus $\lambda\check b_\gamma(0)$. Split its tolerance between the strict pair test and a sufficiently accurate one-point intensity test. The statistics $N_w,N_w^2,Q(f_i),Q(f_i)^2,O(f_e-f_i)$ have factorial expansions of orders at most four. Their bandwidths are strictly below two by Section~\ref{app:quadratic}; for the edge quadratic the bound is $2(1/2+\gamma)+1/(2L)<2$. Every label coordinate in these tests has a window factor $v(x/L)$ or $w(x/L)$ (possibly raised to a power), and the difference factors are bounded. Identification of labels cannot increase bandwidth. Multiply each coordinate by $\chi(ax)$, choosing $a>0$ small enough to retain the margin. The error of a cutoff test in expectation is at most $5^n$ times the sum of its absolute cell suprema of the difference, since H\"older bounds the full factorial cell masses by $5^n$; the sine case has the same bound. The tails of $v,w$ from Section~\ref{app:windows} give an effective finite cube outside which this error is arbitrarily small. Inside it use $|1-\chi(ax)|\le2\pi a|x|$. Thus all cutoffs and errors can be chosen by terminating searches on explicit bounds, first establishing the fourth-moment bound, then the remaining conditions. For example, accuracy $t^2/400$ in each of $\E N_w,\E N_w^2$ suffices for the centered-square budget $t^2/100$; accuracy $t/16$ in each of $\E Q(f_i),\E Q(f_i)^2$ suffices for $t/4$, since $|m_i|<1$. Use accuracy $t/4$ for the edge quadratic. In each finite expansion split the budget between cutoff error and the factorial-test errors. The reference inequalities are those in Section~\ref{app:quadratic}. The one-point terms are determined by the intensity, since $\E X(g)=\lambda\int g$. In particular the diagonal of $N_w^2$ contributes $\lambda L^{-1}\int w^2$, and that of $O(f_e-f_i)$ contributes $\lambda(f_e(0)-f_i(0))$. Thus seventeen tests suffice, counting repetitions. There are one intensity test, four cell tensors, the triple and central tests, three windowed pair tests and the seven identification patterns in $Q(f_i)^2$. This construction uses no rate of convergence in an infinite class of tests.
+
+\paragraph{Deduction of Theorem~\ref{thm:quant}.} Exact matching and unit intensity give the finite strict-test bounds with zero error. For $M\ge16^4q^{-1}$, take $t=(qM)^{-1/4}\le1/16$; the preceding estimate gives $A_d\le200t=2\cdot10^8M^{-1/4}$. For smaller $M$, the strict relative test $f_0(u)=S(u/2)^2\chi(u/1000)$ majorizes $1/2$ on $[-1/2,1/2]$ and has sine expectation at most $\int S(u/2)^2du=2$. It gives $A_d\le4$, below $2\cdot10^8M^{-1/4}>12.5$. This proves Theorem~\ref{thm:quant}. The same test will settle the large-$\varepsilon$ case of the arithmetic corollary. Exact matching also yields the sharper universal pair bound $A_d\le\pi^2/12$: test $S(ru)^2\chi(a_r u)$ with $1/2\le r<1$ and $0<a_r<1-r$, pass to $r\uparrow1$ by the summable cell envelope, and use $\int S^2(1-S^2)=1/3$ and $S^2\ge4/\pi^2$ on $[-1/2,1/2]$.
+
+Under exact matching the polynomial bound improves on this last estimate only for
+\[
+ M>(24\cdot10^8/\pi^2)^4\simeq3.49660\cdot10^{33}.
+\]
+The point of the bound is its polynomial decay under a quantified defect hypothesis. The constant makes it impractical at moderate scales.
+
+\Needspace{8\baselineskip}
+\section{Arithmetic correlation and periodic transfer}\label{app:effective}
+We use the finite tests of Appendix~\ref{app:quantitative} rather than pass to an infinite limiting law. We follow Rodgers' prime-moment method \cite[Lemmas 3.4--3.5, Corollary 3.6, Theorems 4.1 and 7.4]{RodgersCLT} (corrected arXiv numbering), retaining computable error estimates for the specified tests. This supplies one correlation argument for both the qualitative and the effective arithmetic conclusions.
+
+\subsection{Effective correlations for fixed strict-band tests}\label{app:effcorr}
+Assume RH. We give local correlation convergence at any fixed order in the strict band, effective for the explicit tests constructed above. Ordinary tensor-product moments follow from the explicit formula and prime pairing. A local moment bound permits approximation by finite tensor sums and removal of height smoothing; occurrence inclusion--exclusion then gives factorial expectations. Write $\ell=\log T$, $\alpha=\ell/(2\pi)$, and let $\gamma$ range over both signs with multiplicities. One explicit zero-count bound sufficient here is due to Bellotti and Wong \cite[Theorem 1.1]{BW},
+\[
+ \left|N(T)-\frac{T}{2\pi}\log\frac{T}{2\pi e}\right|
+ \le 0.10076\log T+0.24460\log\log T+8.08344\quad(T\ge e).
+\]
+In particular every physical interval of length one at height $u$ contains at most $C\log(2+|u|)$ occurrences with an effective absolute $C$, by subtraction, symmetry and monotonicity at small heights. The same bound with an enlarged $C$ holds for intervals of unfolded length one, since $\phi'(u)=(1+\log|u|)/(2\pi)$ is bounded below on the positive and negative ordinates, whose absolute values exceed 14. We take $T\ge e^7$ throughout.
+
+\paragraph{Local explicit formula and prime moments.} Let $g$ be Schwartz with smooth Fourier transform supported in $[-b_g,b_g]$. For $s\in[aT,bT]$ with fixed $0<a<b$, the explicit formula \cite[Proposition 2.1, (2.16)]{RS} gives
+\begin{align*}
+ Z_g(s,T)&=\sum_\gamma g(\alpha(\gamma-s))=\int g+P_g(s,T)+O_{g,a,b,\mathrm{eff}}(\ell^{-1}),\\
+ P_g(s,T)&=-\ell^{-1}\sum_{m\ge2}\frac{\Lambda(m)}{\sqrt m}
+ \bigl(\widehat g(\log m/\ell)e^{-is\log m}+\widehat g(-\log m/\ell)e^{is\log m}\bigr).
+\end{align*}
+Here the subscript $\mathrm{eff}$ indicates bounds in terms of known support margins and explicit norms, hence computable for the specified tests. For arbitrary fixed Schwartz tests we use the corresponding finite bounds without claiming an effective presentation of the tests. To verify it, the archimedean integral is $\ell^{-1}\int g(x)\Omega(s+x/\alpha)\,dx$ with $\Omega(u)=\Re\psi(1/4+iu/2)-\log\pi$ ($\psi$ is the logarithmic derivative of the gamma function). The digamma series, split at $\max(1,\lceil|u|/2\rceil)$, gives $|\Omega(u)-\log(2+|u|)|\le C$ effectively: the initial harmonic sum differs from the logarithm by a bounded amount, the initial subtracted terms are bounded by the sum of $(n+1/4)/(u/2)^2$ when $|u|\ge2$, and the tail by sums of $C_1/n^2+(u/2)^2/n^3$. Integral comparison bounds these sums and the case $|u|<2$. For $|x|\le aT\alpha/2$ the logarithm differs from $\ell$ by a bounded constant; on its complement the error is at most $C_{a,b}+2\ell+\log(2+|x|)$, which is controlled by a known Schwartz tail. The polar terms $g(\alpha(\pm i/2-s))$ are bounded by $\|\widehat g^{(j)}\|_1 T^{b_g/2}/(2\pi aT\alpha)^j$ by integration by parts, for any positive integer $j>b_g/2$. In particular $j=2$ suffices for $b_g<2$. These estimates prove the asserted remainder for complex as well as real $g$.
+
+For a fixed smooth compactly supported height weight $h$ in $(0,\infty)$, expand the average $T^{-1}\int h(s/T)\prod_{j=1}^kP_{g_j}(s,T)\,ds$ with $\Delta=\sum_j b_{g_j}<2$. As in \cite[\S3]{RodgersCLT}, the principal terms are determined by equality of the two integer products $U_+$ and $U_-$ of the prime powers on opposite sides of the phase. Their product is at most $T^\Delta$. When unequal, $|\log(U_+/U_-)|\ge (2T^{\Delta/2})^{-1}$: for comparable products use the logarithm mean-value bound and $\max(U_+,U_-)\le\sqrt{2U_+U_-}$, otherwise use $\log2$. Integrating by parts $j$ times in the height weight costs at most $2^j\|h^{(j)}\|_1T^{-j(1-\Delta/2)}$. The sum of absolute coefficients is at most $T^{\Delta/2}\prod_i(4b_{g_i}\|\widehat g_i\|_\infty)$ by $\Lambda(m)\le\log m$ and $\sum_{m\le X}m^{-1/2}\le2\sqrt X$. Choose $j$ with $j(1-\Delta/2)>1+\Delta/2$; the off-diagonal error is therefore effective $O(T^{-1})$.
+
+For equal products group the labels by the common prime. Each group contains at least two labels. The sum of the exponents on each side is the same integer $S_0$. A group of size $r\ge3$ has $S_0\ge2$, and its weight in absolute value is bounded by $\ell^{-r}\prod\|\widehat g_i\|_\infty$ times $(\log p)^r p^{-S_0}$. At most $2^r(2S_0)^r$ exponent/sign choices occur for fixed $S_0$. Their sum over $S_0\ge2$ is bounded by a computable multiple of $p^{-2}$ by $p\ge2$. Summing $(\log p)^r/p^2$ is effective by comparison with the sum over integers and integral tails. Two-label groups require opposite signs and equal powers; dropping the restriction that distinct groups use different primes produces only errors of the same kind, since two coinciding pairs give a group of size at least four. The pair contributions, with the factor $\int h$ in the average, are thus products of
+\[
+ B_{ij}=\ell^{-2}\sum_{m\ge2}\frac{\Lambda(m)^2}{m}
+ \bigl[\widehat g_i(\log m/\ell)\widehat g_j(-\log m/\ell)
+       +\widehat g_i(-\log m/\ell)\widehat g_j(\log m/\ell)\bigr].
+\]
+For completeness, their evaluation needs only an elementary effective estimate. Every prime in $(n,2n]$ divides $\binom{2n}{n}\le4^n$, so dyadic summation bounds $\theta(x)=\sum_{p\le x}\log p$ by $4(\log2)x$ for $x\ge2$. Summing $\theta(x^{1/j})$ gives $\sum_{m\le x}\Lambda(m)\le Cx$ with a computable $C$, using $\sqrt x\log_2 x=O_{\mathrm{eff}}(x)$ for $j\ge2$. The identity $\log N!=\sum_{m\le N}\Lambda(m)\lfloor N/m\rfloor$ and integral comparison give $\sum_{m\le x}\Lambda(m)/m=\log x+O_{\mathrm{eff}}(1)$ (divide by $N=\lfloor x\rfloor$ and use the Chebyshev bound for the floor error). Partial summation and the convergent sum $\sum_{p,j\ge2}(j-1)(\log p)^2/p^j$ give
+\[
+ \sum_{m\le x}\frac{\Lambda(m)^2}{m}=\frac12\log^2x+O_{\mathrm{eff}}(\log x+1).
+\]
+Consequently $B_{ij}=\int |u|\widehat g_i(u)\widehat g_j(-u)\,du+O_{\mathrm{eff}}(1/\ell)$, by Stieltjes integration by parts on the fixed support of the product (the error is controlled by its first derivative). Absolute pair sums are bounded by the same partial-sum estimate with suprema of the transforms. 
+
+\paragraph{From the diagonal to the matching sum.}
+For an even set of slots $I$ let $\mathcal M(I)$ denote the perfect
+matchings, including the empty matching at $I=\varnothing$.
+Each size-two prime group must have equal exponents and opposite
+signs, giving exactly $B_{ij}$ after the prime is summed. For a
+fixed matching first sum each pair independently. To recover
+distinct group primes, bound the difference by a union over two
+pairs assigned the same prime. Each such choice costs
+$O(\ell^{-4}\sum_p(\log p)^4/(p-1)^2)$ times bounded pair masses,
+by summing the exponents geometrically. A partition with a larger
+group already costs $O_{\rm eff}(\ell^{-3})$ by the preceding
+group estimate. Singletons cannot balance. Thus, writing
+$C_{ij}=\int |u|\widehat g_i(u)\widehat g_j(-u)\,du$, the
+zero-frequency coefficient of the product over $I$ is
+\[
+ \sum_{\mathcal J\in\mathcal M(I)}
+     \prod_{\{i,j\}\in\mathcal J} C_{ij}+O_{\rm eff}(\ell^{-1}).
+\]
+For odd $|I|$ the sum is empty. For even $|I|$ replace one
+$B_{ij}$ at a time using the derivative estimate, with all other
+factors bounded. This is the prime calculation. Identification
+with centered sine moments is a separate restricted-support
+identity, used below.
+
+\paragraph{Uniform moment control.} For each integer $m\ge1$ use the real nonnegative Schwartz majorant
+\[
+ \varphi_m(x)=2S(x/(2m))^2\chi(x/(100m)).
+\]
+It is at least one on $[-1/2,1/2]$ by the sinc Taylor bound and the bound for $\chi-1$; its $m$-fold bandwidth is at most $1/2+1/100<2$. For a fixed order $n\ge1$, apply the prime-moment calculation with $k=2n$ to $\varphi_{2n}$ and a fixed nonnegative smooth height weight at least one on $[1/4,4]$, supported in $[1/8,5]$. The real prime even power is nonnegative. The explicit formula and $|a+b|^{2n}\le2^{2n-1}(|a|^{2n}+|b|^{2n})$ give a computable bound for $T^{-1}\int_{T/4}^{4T}Z_{\varphi_{2n}}(s,T)^{2n}ds$, uniform for $T\ge e^7$. Let $C_j(s)$ count the scaled ordinates in $[j,j+1)$ for $s\in[T/2,3T]$. If $|j+1/2|\le\alpha T/4$, shift the center by $(j+1/2)/\alpha$ and use this moment. Otherwise $|j|\ge\alpha T/4-1/2$, the physical interval has length $1/\alpha<1$ and absolute height at most $C(1+|j|)$; use the explicit zero-count bound. Thus $\|C_j\|_{L^{2n}(ds/T)}\le C_n(1+\log(2+|j|))$ uniformly and effectively. For a Schwartz $F$ of $n$ variables, H\"older bounds the $L^2(ds/T)$ norm of its ordinary or factorial sum by $C_n^n\|F\|_{\rm cell}$, where
+\begin{equation}\label{eq:effcell}
+ \|F\|_{\rm cell}=\sum_{\mathbf j\in\Z^n}\sup_{\prod I_{j_i}}|F|\prod_i(1+\log(2+|j_i|)).
+\end{equation}
+This sum has computable tails when explicit Schwartz seminorm bounds are given. The same estimate holds in the sine law, using its ordinary $2n$th cell moment, bounded by occurrence partitions and $\rho_k\le1$. Only $n\le4$ is needed for the finite stability certificate.
+
+Now take $\operatorname{supp}h\subset[1/2,3]$. For a tensor $F=\bigotimes_i g_i$ of total bandwidth $<2$, replace the ordinary factors $Z_{g_i}$ by $\int g_i+P_{g_i}$. In the telescoping difference each replaced pair contributes a remainder $O(1/\ell)$. The other factors have bounded $L^{2n}(ds/T)$ norms by the cell estimate applied to each $g_i$ and the same remainder bound. H\"older therefore gives $O(1/\ell)$ in the smoothed average, effectively for the explicit tests. Expand the product and use the prime moments for every subset. For real Schwartz inputs with transforms supported on $[-b_i,b_i]$ and $\sum_i b_i<2$, the centered sine moment in \cite[Theorem 7.4]{RodgersCLT} equals the same matching sum. This applies to each subset. Expanding around the means $\int g_i$ on both sides then gives the ordinary moments. Complex functions are allowed by multilinearity, separating real and imaginary parts without increasing their symmetric bandwidths. Hence the smoothed ordinary expectation converges effectively to the sine expectation times $\int h$.
+
+\paragraph{Finite tensor approximation.} Let $F$ have compact Fourier support in $\sum|\xi_i|\le2-\sigma$ for some $\sigma>0$. Given a tolerance in \eqref{eq:effcell}, first multiply $F$ by $c_a(x)=\prod_i\chi(ax_i)$ with $a=1/D$ for a large positive integer $D$ such that $na<\sigma/4$. The error tends to zero in the cell norm: outside a finite cube use the Schwartz tail of $F$, and inside use $|1-c_a(x)|\le2\pi a\sum_i|x_i|$. Partition a bounded frequency box containing the support into finitely many rational boxes $B_j$ of $\ell^1$ diameter at most $h<\sigma/4$. Retain those meeting the support, choose rational centers $\omega_j$ and put $c_j=\int_{B_j}\widehat F(\xi)d\xi$ (using disjoint half-open boxes). Then
+\[
+ F_{a,h}(x)=\sum_j c_j\prod_i\bigl(\chi(ax_i)e^{2\pi i\omega_{ji}x_i}\bigr),\qquad
+ |F_{a,h}(x)-c_a(x)F(x)|\le2\pi h\|\widehat F\|_1\max_i|x_i|\,c_a(x).
+\]
+The estimate is the elementary inequality $|e^{iu}-e^{iv}|\le|u-v|$. The right side has finite cell norm for fixed $a$, by Schwartz decay of $\chi$; hence choosing $h$ small gives the remaining error. Each summand is an admissible tensor since $\sum_i(|\omega_{ji}|+a)\le2-\sigma+h+na<2$. For explicit tests with a known support margin, retain all boxes with centers within $\ell^1$ radius $2-\sigma+h$; no support-detection oracle is needed. To choose a threshold we need only an upper bound for $\sum_j|c_j|\le\|\widehat F\|_1$ and the maximum of finitely many tensor thresholds. No exact evaluation of $c_j$ is required. Convolution with the smooth cutoffs gives explicit Fourier derivative bounds, also after integration over bounded fibers for coordinate identifications. These yield effective Schwartz envelopes and bounds on the required norms and tails. For arbitrary fixed $F$ in the strict-band class, the same construction gives qualitative approximation without a computability assertion about $F$. The norm estimate and the tensor convergence now give the desired ordinary expectations. Inclusion--exclusion over partitions removes repeated labels and retains distinct labels at the same ordinate. In a block $B$ the merged factor is
+$\chi(ax)^{|B|}\exp(2\pi i x\sum_{i\in B}\omega_{ji})$.
+Its bandwidth is at most $|B|a+|\sum_{i\in B}\omega_{ji}|$, so the total bandwidth cannot increase. The same contraction of frequencies applies to each identified test. Finally choose a smooth height weight supported in $[1/2,3]$ with $L^2$ distance to $\mathbf1_{[1,2]}$ as small as desired; an explicit mollification supplies such weights. Cauchy--Schwarz and \eqref{eq:effcell} bound the cost of removing the smoothing independently of $T$. On the sine side one also accounts for the factor $\int h$ by the bound $|1-\int h|\le\sqrt{5/2}\,\|h-\mathbf1_{[1,2]}\|_2$. The weight is fixed before choosing $T$. For each fixed strict-band $F$ and each $a_0>0$ this gives $T_F(a_0)\ge e^7$, computable for the explicit tests and rational tolerances, such that for $T\ge T_F(a_0)$,
+\[
+ \left|\frac1T\int_T^{2T}\sum_{i_1,\ldots,i_n\,\mathrm{distinct}}
+ F\bigl(\alpha(\gamma_{i_1}-s),\ldots,\alpha(\gamma_{i_n}-s)\bigr)\,ds-\int F\rho_n\right|\le a_0.
+\]
+The one-variable tests used here have bandwidth $<2$ and are covered by the same argument, including identification of all labels. The construction requires only finite choices, elementary integral tails and explicit smooth-function norms, not a uniform correlation rate over all $F$.
+
+\subsection{Unfolding and periodic transfer}\label{app:efftransfer}
+For $s\in[T,2T]$ put $x_i=\alpha(\gamma_i-s)$ and $z_i=\phi(\gamma_i)-\phi(s)$, where $\phi(u)=u\log|u|/(2\pi)$. When $\gamma_i\in[T/2,3T]$, the mean value theorem gives $|z_i-x_i|\le C|x_i|/\ell$, with the same sign and comparable magnitude. For every ordinate, $|z_i|\ge|x_i|/4$: for $0<\gamma_i<T/2$ use the integral of $\phi'$ on $[s/2,s]$, for larger positive ordinates use its lower bound on $[T/2,\infty)$, and for negative ordinates compare $s\log s+|\gamma_i|\log|\gamma_i|$ with $(s+|\gamma_i|)\ell$, splitting at $|\gamma_i|=T/2$. With all ordinates in $[T/2,3T]$, the derivative Schwartz envelope gives $|F(z)-F(x)|\le C_F\ell^{-1}\prod_i(1+|x_i|)^{-3}$. Otherwise some $|x_i|\ge\alpha T/2$, so one extra decay power in the envelope for $F$ bounds the error by the same product times $C_F/(1+\alpha T)$. By \eqref{eq:effcell} these errors tend to zero in height average, with effective bounds for the explicit tests. Changing uniform physical height to uniform unfolded center on $[\phi(T),\phi(2T)]$ costs $O_{\mathrm{eff}}(1/\ell)$ by derivative comparison and the same moment bound. Split $[0,V]$, $V=\phi(H)$, into these dyadic physical-height blocks with lower height at least the computed threshold, and a residual unfolded interval of bounded length at most $\phi(2T_F)$ (enlarge $T_F$ to accommodate the unfolding error). On the residual interval the unit-count bound and the Schwartz envelope bound the translated test sum; its contribution divided by $V$ tends to zero. Both bounds are computable for the specified tests. This proves the convergence of the cumulative two-sided law $Y_V$ in Lemma~\ref{lem:rsbridge} on strict-band tests, effective for the specified computable tests.
+
+Periodize the positive occurrences in $(0,V]$ with period $V$, retaining labels, and translate by a uniform $U\in[0,V]$. Denote the resulting stationary process by $X_V^{\mathrm{per}}$. It has finite local moments and intensity $\lambda_V=N(\phi^{-1}(V))/V=1-\log(2\pi e)/\log H+O_{\mathrm{eff}}(1/H)$, so the required intensity accuracy is effective also directly from the counting formula. At $U=u$, the periodic configuration agrees with the original shifted sequence in $(-u,V-u]$. A differing factorial tuple must have some coordinate of absolute value at least $r=\min(u,V-u)$. The unfolded unit-count bound gives cell masses at most $C\log(2+V+|j|)$ for the original configuration and $2C\log(2+V)$ for the periodic one, for $V\ge2$. Product Schwartz bounds with an extra tail factor give a difference at most $C_F\log^n(2+V)(1+r)^{-2}$, summing over cells (distinctness can be dropped for this bound). Integrating in $u$ gives $O_{F,\mathrm{eff}}(\log^n(2+V)/V)$. Therefore the finite strict-test conditions of Section~\ref{app:certificate} hold for the stationary periodic law beyond some height. For rational $t$ this height can be computed independently of $d$. In Section~\ref{app:certificate} the strict tests and their error budgets depend on the scale $t$ alone. The parameter $d$ enters through the sharp pair regions, handled separately below. 
+
+For $V>2M$, the reduced pair counts of that law per unit length are the counts with an anchor in the base period, divided by $V$. For gaps of absolute value at most $M$, the difference from the true positive-partner counts is restricted to omitted partners beyond the upper endpoint and artificial wrap-around pairs between the two endpoints. All affected labels lie in endpoint strips of length $O(M+1)$. The same unit-count estimate bounds the absolute error, for either $A_d$ or $D_{M,\delta}$, by
+\[
+ E_M(V)=C(1+M)^2\log^2(2+V+M)/V
+\]
+with a computable absolute $C$. The estimate is uniform in $0<d<1/2$ and $\delta>0$ for $M\ge1$. The endpoint count includes multiplicity and requires no continuity of the gap indicators.
+
+For real $d,\varepsilon$ and $0<\varepsilon\le25$, the $M$ of Corollary~\ref{cor:stability} gives $t=\varepsilon/400\le1/16$. Take the maximum of the finite-test thresholds and a threshold ensuring $V>2M$ and $E_M(V)\le\min(M^{-2},\varepsilon/4)$ thereafter (bound logarithms by positive powers). If $D_{M,\delta_M}(V)<M^{-2}$, then $D_{M,\delta_M}(X_V^{\mathrm{per}})\le2M^{-2}$, so $A_d(X_V^{\mathrm{per}})\le200t$ and $A_d(V)\le3\varepsilon/4<\varepsilon$. For $\varepsilon>25$, the fixed relative test $S(u/2)^2\chi(u/1000)$ majorizes $1/2$ on $[-1/2,1/2]$, has strict relative bandwidth and sine expectation at most $2$. Its anchored version gives periodic expectation at most $3$ beyond a fixed threshold. Requiring also $V>2M$ and $E_M(V)\le1$ then gives $A_d(V)\le 2\cdot3+1=7$. This proves the implication with $M,\delta_M$ for all real inputs, hence also with $M_*,\delta_*$ by inclusion of defect regions. Its sequential consequence follows by applying it for each fixed $\varepsilon>0$. For positive rational $\varepsilon$ all test choices, tolerances and endpoint bounds admit rational estimates independent of $d$. Taking the maximum of integer upper bounds for the corresponding heights gives $V_0(\varepsilon)$ for every real $0<d<1/2$ and every real $V\ge V_0(\varepsilon)$. This construction requires no evaluation of the resulting large integer. \hfill$\square$
+
+\clearpage
+
+\bibliographystyle{abbrv}
+\bibliography{references}
+\end{document}

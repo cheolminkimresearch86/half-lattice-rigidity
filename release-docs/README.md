@@ -1,0 +1,1 @@
+These are unchanged reference copies of documentation and scripts from the frozen ZIP. Run the scripts and original checksum manifest only in the complete directory reconstructed by `assemble_release.py`, not in this convenience-copy directory.
