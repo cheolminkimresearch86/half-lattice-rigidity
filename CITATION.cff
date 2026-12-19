@@ -10,6 +10,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25139613"
     description: "Zenodo archival record of the v1.0.1 paper, supplement, and proof distribution"
+  - type: url
+    value: "https://hexagonmath.org/2612.02620v1"
+    description: "Hexagon preprint hexagon:2612.02620v1 of manuscript v1.0.1, published on 2026-12-16"
 repository-code: "https://github.com/cheolminkimresearch86/half-lattice-rigidity"
 url: "https://github.com/cheolminkimresearch86/half-lattice-rigidity"
 license: Apache-2.0
@@ -31,3 +34,7 @@ preferred-citation:
   version: 1.0.1
   doi: "10.5281/zenodo.25139613"
   url: "https://doi.org/10.5281/zenodo.25139613"
+  identifiers:
+    - type: url
+      value: "https://hexagonmath.org/2612.02620v1"
+      description: "Hexagon preprint identifier: hexagon:2612.02620v1"

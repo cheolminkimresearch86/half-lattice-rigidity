@@ -13,6 +13,7 @@ The paper proves finite-order rigidity for stationary half-lattice point process
 Kim, C. (2026). *Half-Lattice Rigidity and a Stability Criterion for the Zeros of the Riemann Zeta Function* (v1.0.1). Zenodo. [10.5281/zenodo.25139613](https://doi.org/10.5281/zenodo.25139613).
 
 - [Zenodo record](https://zenodo.org/records/25139613)
+- [Hexagon preprint (hexagon:2612.02620v1)](https://hexagonmath.org/2612.02620v1) — published on 16 December 2026; manuscript version 1.0.1.
 - [Concept DOI (all versions)](https://doi.org/10.5281/zenodo.25139612)
 - [Immutable v1.0.1 GitHub snapshot](https://github.com/cheolminkimresearch86/half-lattice-rigidity/tree/c0d12a27d91376a8c1851b61a2c43a5083df6793)
 
